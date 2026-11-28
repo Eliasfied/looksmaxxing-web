@@ -9,7 +9,7 @@ heroImage: "/blog/how-to-fix-hooded-eyes/1.webp"
 heroImageAlt: "Man in his early forties with dark graying hair and stubble studies his eye area in a bathroom mirror, touching his temple near his brow, in soft window light beside a white-tiled wall and a potted plant."
 tags: ["hooded eyes", "eye shape", "eye makeup", "grooming", "eyebrows"]
 readingTime: 9
-related: [how-to-fix-asymmetrical-eyebrows, hunter-eyes-vs-almond-eyes, nasolabial-folds-guide]
+related: [how-to-fix-asymmetrical-eyebrows, canthal-tilt-female, hunter-eyes-vs-almond-eyes]
 faq:
   - q: "Can you fix hooded eyes without surgery?"
     a: "Styling can't remove skin, but you can change how hooded eyes read. Brow grooming, placing shadow slightly above the crease, thin liner close to the lashes, and eye-level front-lit photos all make the eye area look more open. For most people with inherited or mild hooding, that's enough, and we don't recommend cosmetic procedures for appearance."

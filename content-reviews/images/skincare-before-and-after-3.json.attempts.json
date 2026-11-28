@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A tidy bathroom shelf holding three plain, unbranded skincare containers in different shapes and colors: a tall white pump bottle, a short frosted jar, and a slim pale blue tube, beside a folded hand towel. Soft morning light, simple and uncluttered, no text or logos on any item.\",\"alt\":\"Simple three-step skincare routine on a bathroom shelf\",\"purpose\":\"Illustrates the editorial suggestion that a short, consistent routine is easier to stick with long enough for progress photos to mean something.\",\"article\":\"skincare-before-and-after\",\"position\":3},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A tidy bathroom shelf holding three plain, unbranded skincare containers in different shapes and colors: a tall white pump bottle, a short frosted jar, and a slim pale blue tube, beside a folded hand towel. Soft morning light, simple and uncluttered, no text or logos on any item.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Three plain, unbranded skincare containers — a tall white pump bottle, a short frosted jar with a white lid, and a slim pale blue tube — on a light wood bathroom shelf beside a folded gray towel, a potted green plant, and a round mirror in soft morning light."
+      }
+    }
+  ]
+}

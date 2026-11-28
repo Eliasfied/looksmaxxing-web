@@ -9,7 +9,7 @@ heroImage: "/blog/golden-ratio-face/1.webp"
 heroImageAlt: "Classical white marble bust of a woman with an elaborately braided and pinned-up hairstyle and draped, pinned garment, gazing slightly to the side, displayed on a round plinth atop a grey stone pedestal beside a tall window with soft side light against a plain warm-grey wall."
 tags: ["golden ratio", "facial proportions", "face analysis", "attractiveness research", "grooming"]
 readingTime: 8
-related: [how-to-mog-someone, makeup-for-face-shape, how-to-lose-face-fat]
+related: [how-to-get-low-set-eyebrows, how-to-mog-someone, makeup-for-face-shape]
 faq:
   - q: "What is a golden ratio face?"
     a: "It is the idea that a beautiful face has measurements in a ratio of about 1.618, such as face length to width or mouth width to nose width. Most golden ratio face tests are based on Stephen Marquardt's phi mask, a template built from that ratio."

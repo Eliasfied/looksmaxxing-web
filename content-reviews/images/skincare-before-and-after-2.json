@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "7574df78dc876b31ded528cf176d592e706316129a7623cb95cd1bf475e554e4",
+  "brief": {
+    "prompt": "A woman in her late twenties with bare, clean skin and her hair pulled back in a simple headband, facing a window with a relaxed neutral expression, lit evenly by soft daylight from the front. Head-and-shoulders framing against a plain light wall, natural skin texture visible, no makeup.",
+    "alt": "Woman with bare skin facing soft window light for a consistent skin progress photo",
+    "purpose": "Shows what fair comparison conditions look like: front-facing soft light, neutral expression, hair back, and no makeup, as described in the trial-standards section.",
+    "article": "skincare-before-and-after",
+    "position": 2
+  },
+  "sha256": "02aa6b57d8cf1c45b8178756922249d671c7548686920372bc4bdcceb0adadff",
+  "reviewedAt": "2026-11-28T22:01:51.100Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Head-and-shoulders portrait of a woman with dark hair pulled back under a black headband, facing the camera with a relaxed neutral expression, bare skin with visible natural texture, wearing a white scoop-neck top against a plain light wall in soft even light."
+  }
+}

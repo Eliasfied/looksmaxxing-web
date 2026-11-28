@@ -1,0 +1,159 @@
+{
+  "slug": "skincare-before-and-after",
+  "reviewedAt": "2026-11-28T22:02:03.098Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": {
+    "status": "passed",
+    "issues": [
+      "A note on prescription retinoids: drug used for appearance is not clearly advised against. Dermatologists' retinoid timelines and 'weeks to months' guidance read as a routine option, and 'Talk to a professional before considering this' implies a next step. Main risks and non-medical options first are missing.",
+      "Retinoids section: retinoids are framed as a neutral example for timelines ('judge at 8 to 12 weeks', 'expect irritation with retinoids' in the quick reference) without advising against them for appearance or putting non-medical options first.",
+      "Dark marks section: the unsupported figure '22 of the 24 patients' and 'some improvement as early as week 4' are not in the supplied evidence, which says only that evaluations were at weeks 2 and 4 then monthly for 10 months. The '40-week' claim also conflicts with the evidence's 10 months."
+    ],
+    "review": {
+      "pass": true,
+      "issues": []
+    }
+  },
+  "sources": [
+    {
+      "title": "Thursday, October 15, 2009 Part IV Federal Trade Commission 16 CFR 255",
+      "url": "https://www.ftc.gov/sites/default/files/documents/federal_register_notices/guides-concerning-use-endorsements-and-testimonials-advertising-16-cfr-part-255/091015guidesconcerningtestimonials.pdf"
+    },
+    {
+      "title": "Method of treating post-inflammatory hyperpigmentation in black skin with a retinoid, and method of lightening black skin with a retinoid",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6017960"
+    },
+    {
+      "title": "Skin treatment using a new retinoid",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6641824"
+    },
+    {
+      "title": "Retinoids: Dermatologist Approved Skin Care - Dermatology Advisor",
+      "url": "https://www.dermatologyadvisor.com/factsheets/retinoids/"
+    },
+    {
+      "title": "Cosmetic Dermatology Before and After Photos: An Exposé! - Skintour",
+      "url": "https://www.skintour.com/skin-care-product-articles/skin-care-myths/cosmetic-dermatology-before-and-after-photos/"
+    },
+    {
+      "title": "Dermatologists Plastic Surgeons Social Media Photos",
+      "url": "https://www.refinery29.com/en-us/fake-dermatologist-before-after-photos"
+    },
+    {
+      "title": "Before-and-after photos: what they can and can’t show",
+      "url": "https://dermatologyreviewpanel.ca/blog/before-after-photos/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/skincare-before-and-after/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Smartphone with a dark blank screen standing on a silver tabletop stand on a white bathroom counter beside a large frosted window, with a soap dispenser, folded towel and green plants nearby"
+      }
+    },
+    {
+      "image": "/blog/skincare-before-and-after/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Head-and-shoulders portrait of a woman with dark hair pulled back under a black headband, facing the camera with a relaxed neutral expression, bare skin with visible natural texture, wearing a white scoop-neck top against a plain light wall in soft even light."
+      }
+    },
+    {
+      "image": "/blog/skincare-before-and-after/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Three plain, unbranded skincare containers — a tall white pump bottle, a short frosted jar with a white lid, and a slim pale blue tube — on a light wood bathroom shelf beside a folded gray towel, a potted green plant, and a round mirror in soft morning light."
+      }
+    }
+  ],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 28706,
+      "output": 3991,
+      "estimatedUsd": 0.097322,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 32373,
+      "output": 10216,
+      "estimatedUsd": 0.333812,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8275,
+      "output": 297,
+      "estimatedUsd": 0.01952,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 9037,
+      "output": 8159,
+      "estimatedUsd": 0.199328,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8741,
+      "output": 16,
+      "estimatedUsd": 0.017642,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1698,
+      "output": 85,
+      "estimatedUsd": 0.004246,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1728,
+      "output": 360,
+      "estimatedUsd": 0.007056,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1728,
+      "output": 106,
+      "estimatedUsd": 0.004516,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1718,
+      "output": 124,
+      "estimatedUsd": 0.004676,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

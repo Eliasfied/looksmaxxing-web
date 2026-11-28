@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A smartphone mounted on a small tabletop stand on a clean white bathroom counter, angled toward a large frosted window filling the space with soft, even daylight. Calm, minimal scene with neutral tones, no people, no screen content visible.\",\"alt\":\"Phone on a stand by a softly lit window, set up for skincare before and after photos\",\"purpose\":\"Introduces the article's core idea that a consistent, fixed photo setup matters more than any single dramatic comparison.\",\"article\":\"skincare-before-and-after\",\"position\":1},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A smartphone mounted on a small tabletop stand on a clean white bathroom counter, angled toward a large frosted window filling the space with soft, even daylight. Calm, minimal scene with neutral tones, no people, no screen content visible.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Smartphone with a dark blank screen standing on a silver tabletop stand on a white bathroom counter beside a large frosted window, with a soap dispenser, folded towel and green plants nearby"
+      }
+    }
+  ]
+}

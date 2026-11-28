@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "34f9ff1ce3e8749075fc914b497fdccff8b2aaf509c1599d40761159fd093ffe",
+  "brief": {
+    "prompt": "A tidy bathroom shelf holding three plain, unbranded skincare containers in different shapes and colors: a tall white pump bottle, a short frosted jar, and a slim pale blue tube, beside a folded hand towel. Soft morning light, simple and uncluttered, no text or logos on any item.",
+    "alt": "Simple three-step skincare routine on a bathroom shelf",
+    "purpose": "Illustrates the editorial suggestion that a short, consistent routine is easier to stick with long enough for progress photos to mean something.",
+    "article": "skincare-before-and-after",
+    "position": 3
+  },
+  "sha256": "165a72da1a891ffadcb770f706a09945136d7caab8500b8551966156cf36d4cc",
+  "reviewedAt": "2026-11-28T22:02:03.096Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Three plain, unbranded skincare containers — a tall white pump bottle, a short frosted jar with a white lid, and a slim pale blue tube — on a light wood bathroom shelf beside a folded gray towel, a potted green plant, and a round mirror in soft morning light."
+  }
+}
