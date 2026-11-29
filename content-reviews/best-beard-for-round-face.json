@@ -1,0 +1,116 @@
+{
+  "slug": "best-beard-for-round-face",
+  "reviewedAt": "2026-11-29T22:01:50.161Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "Evidence from Meta-Analyses of the Facial Width-to-Height Ratio as an Evolved Cue of Threat",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4504483/"
+    },
+    {
+      "title": "(PDF) Facial Width to Height Ratio and Dominance",
+      "url": "https://www.researchgate.net/publication/313797888_Facial_Width_to_Height_Ratio_and_Dominance"
+    },
+    {
+      "title": "Study: Friend or foe - what the shape of your face says about you",
+      "url": "https://www.unsw.edu.au/news/2015/07/study--friend-or-foe---what-the-shape-of-your-face-says-about-yo"
+    },
+    {
+      "title": "7 Beard Plans for Every Face Shape, Exact Neckline and Guard Lengths",
+      "url": "https://www.manhattanbarbershopny.com/post/beard-for-face-shape"
+    },
+    {
+      "title": "8 Best Beard Styles for Round Faces",
+      "url": "https://www.fadefusionbarbers.co.uk/post/8-best-beard-styles-for-round-faces"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/best-beard-for-round-face/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Man with a round face and full cheeks sitting in a barbershop chair in three-quarter view, wearing a black cape and a neat short boxed beard with clean cheek lines and slightly longer length at the chin, with warm window light and a blurred wood-toned barbershop interior behind him"
+      }
+    },
+    {
+      "image": "/blog/best-beard-for-round-face/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Front-facing portrait of a man with a round face, short dark hair, a groomed moustache separate from a fuller chin beard, and clean-shaven cheeks, wearing a navy crew-neck sweater against a plain light grey background."
+      }
+    },
+    {
+      "image": "/blog/best-beard-for-round-face/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "A barber in a black apron stands beside a seated, caped client with a round face and a short-to-medium tapered beard, trimming along the jaw and neck with an electric trimmer in a bright, modern barbershop with plants and a wood-framed mirror."
+      }
+    }
+  ],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 30885,
+      "output": 3484,
+      "estimatedUsd": 0.09661,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 34711,
+      "output": 11201,
+      "estimatedUsd": 0.362864,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8415,
+      "output": 16,
+      "estimatedUsd": 0.01699,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1734,
+      "output": 114,
+      "estimatedUsd": 0.004608,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1729,
+      "output": 97,
+      "estimatedUsd": 0.004428,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1729,
+      "output": 102,
+      "estimatedUsd": 0.004478,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

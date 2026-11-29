@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A front-facing portrait of a man with a round face wearing a Balbo beard: a groomed moustache separated from a fuller chin beard, with completely clean-shaven cheeks. He stands against a plain light grey studio backdrop in soft, even lighting, wearing a simple navy crew-neck sweater.\",\"alt\":\"Man with a round face wearing a Balbo beard with clear cheeks and hair focused on the chin\",\"purpose\":\"Shows the core principle from the styles section: hair concentrated at the chin and mouth while the cheeks stay lean.\",\"article\":\"best-beard-for-round-face\",\"position\":2},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A front-facing portrait of a man with a round face wearing a Balbo beard: a groomed moustache separated from a fuller chin beard, with completely clean-shaven cheeks. He stands against a plain light grey studio backdrop in soft, even lighting, wearing a simple navy crew-neck sweater.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Front-facing portrait of a man with a round face, short dark hair, a groomed moustache separate from a fuller chin beard, and clean-shaven cheeks, wearing a navy crew-neck sweater against a plain light grey background."
+      }
+    }
+  ]
+}

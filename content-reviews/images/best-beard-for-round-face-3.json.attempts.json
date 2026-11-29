@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A medium-wide shot inside a bright barbershop shows a barber standing beside a seated client with a round face and a medium-length tapered beard. The barber is trimming along the side of the client's jaw with an electric trimmer, and the scene is framed from the waist up so both people and the chair are fully visible.\",\"alt\":\"Barber trimming the sides of a tapered beard shorter than the chin on a client with a round face\",\"purpose\":\"Illustrates the trimming steps, especially keeping the sides tighter than the chin and cleaning up the jaw and cheek lines.\",\"article\":\"best-beard-for-round-face\",\"position\":3},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A medium-wide shot inside a bright barbershop shows a barber standing beside a seated client with a round face and a medium-length tapered beard. The barber is trimming along the side of the client's jaw with an electric trimmer, and the scene is framed from the waist up so both people and the chair are fully visible.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "A barber in a black apron stands beside a seated, caped client with a round face and a short-to-medium tapered beard, trimming along the jaw and neck with an electric trimmer in a bright, modern barbershop with plants and a wood-framed mirror."
+      }
+    }
+  ]
+}
