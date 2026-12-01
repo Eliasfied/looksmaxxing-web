@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "fingerprint": "7240a492de7db749f302494aff9509d808111a1d4bd53ec826904cd2869c8b73",
+  "brief": {
+    "prompt": "A man with a broad, angular square jaw wearing a short full beard with neatly rounded edges and a slightly longer chin, photographed in a three-quarter view in a softly lit barbershop with a blurred background. He has a calm, natural expression, with clear skin and a clean neckline visible below the jaw.",
+    "alt": "Man with a square face wearing a short rounded full beard, a strong beard style for a square face",
+    "purpose": "Hero: shows the core principle of keeping the jaw visible while rounding the corners and adding chin length",
+    "article": "best-beard-for-square-face",
+    "position": 1
+  },
+  "sha256": "8ed3e7e97bf724ca5fdfa3d2b766aaca2d1add14af085fda5c1647219f29d448",
+  "reviewedAt": "2026-12-01T05:22:37.067Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Man with a square jaw in a barbershop, shown in three-quarter view with short textured hair and a short, neatly rounded full beard with slightly longer chin length and a clean neckline",
+    "notes": "Anatomy is natural (ear, eyes, jaw, hair all coherent). The setting is a softly lit, blurred barbershop, which matches the brief. The beard is short and full with rounded edges, a slightly longer chin, and a clean neckline. The jaw structure remains visible. The expression is calm. There are no fabricated UI elements, text, or irrelevant decoration."
+  }
+}

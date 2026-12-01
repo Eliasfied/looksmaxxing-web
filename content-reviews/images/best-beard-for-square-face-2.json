@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "8aeb72e34753662fc281d63dc5b657a69765454621e279a254ddb23657d20daf",
+  "brief": {
+    "prompt": "A front-facing portrait of a man with an angular square jaw and a neat circle beard, a mustache connected to a rounded chin beard with clean-shaven cheeks, against a plain light grey wall. The lighting is even and front-on, so the contrast between the curved beard and the angular jaw is clearly visible.",
+    "alt": "Man with a square face wearing a circle beard with clean-shaven cheeks",
+    "purpose": "Illustrates how a circle beard's curved shape contrasts with an angular jaw and adds length at the chin",
+    "article": "best-beard-for-square-face",
+    "position": 2
+  },
+  "sha256": "65a6ff958502a9e3813f2c147aec1d8c8c79a17f04871e7e355df0c4bc275fe2",
+  "reviewedAt": "2026-12-01T05:22:55.851Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Front-facing portrait of a man with short dark hair, an angular square jaw and a circle beard (mustache joined to a rounded chin beard) with clean-shaven cheeks, wearing a black t-shirt against a plain light grey background"
+  }
+}

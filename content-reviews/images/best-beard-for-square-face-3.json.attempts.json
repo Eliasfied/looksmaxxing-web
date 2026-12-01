@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A medium shot of a barber standing beside a seated client in a bright barbershop, shaping the client's short beard along the jaw with an electric trimmer while the client faces sideways in profile. The client's beard shows short sides blending into a fuller chin, with a soft, rounded transition under the ear.\",\"alt\":\"Barber shaping a short beard with rounded corners at the jaw for a square face\",\"purpose\":\"Demonstrates the trim technique of taking the sides shorter and rounding the corner under the ear, rather than leaving a hard angle\",\"article\":\"best-beard-for-square-face\",\"position\":3},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A medium shot of a barber standing beside a seated client in a bright barbershop, shaping the client's short beard along the jaw with an electric trimmer while the client faces sideways in profile. The client's beard shows short sides blending into a fuller chin, with a soft, rounded transition under the ear.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Barber in a black apron trimming the neckline of a seated, caped client in profile with an electric trimmer in a bright barbershop; the client has a short faded haircut and a full short beard with shorter sides blending into a fuller chin."
+      }
+    }
+  ]
+}

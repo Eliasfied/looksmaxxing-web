@@ -1,0 +1,113 @@
+{
+  "slug": "best-beard-for-square-face",
+  "reviewedAt": "2026-12-01T05:23:08.484Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "DIY treatment for 5 common beard problems",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/face/diy-treatment-common-beard-problems"
+    },
+    {
+      "title": "Itchiness, Acne, and Skin Irritation: How to Solve Your Facial Hair Problems",
+      "url": "https://www.yalemedicine.org/news/beard-mustache-skin-problems"
+    },
+    {
+      "title": "Pseudofolliculitis barbae; current treatment options - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6585396/"
+    },
+    {
+      "title": "Square Face Shape: Your Ticket to Chiseled Perfection",
+      "url": "https://www.fashionbeans.com/article/square-face-shapes/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/best-beard-for-square-face/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Man with a square jaw in a barbershop, shown in three-quarter view with short textured hair and a short, neatly rounded full beard with slightly longer chin length and a clean neckline",
+        "notes": "Anatomy is natural (ear, eyes, jaw, hair all coherent). The setting is a softly lit, blurred barbershop, which matches the brief. The beard is short and full with rounded edges, a slightly longer chin, and a clean neckline. The jaw structure remains visible. The expression is calm. There are no fabricated UI elements, text, or irrelevant decoration."
+      }
+    },
+    {
+      "image": "/blog/best-beard-for-square-face/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Front-facing portrait of a man with short dark hair, an angular square jaw and a circle beard (mustache joined to a rounded chin beard) with clean-shaven cheeks, wearing a black t-shirt against a plain light grey background"
+      }
+    },
+    {
+      "image": "/blog/best-beard-for-square-face/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Barber in a black apron trimming the neckline of a seated, caped client in profile with an electric trimmer in a bright barbershop; the client has a short faded haircut and a full short beard with shorter sides blending into a fuller chin."
+      }
+    }
+  ],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 31624,
+      "output": 4087,
+      "estimatedUsd": 0.104118,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 35924,
+      "output": 9563,
+      "estimatedUsd": 0.334956,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8222,
+      "output": 16,
+      "estimatedUsd": 0.016604,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1718,
+      "output": 210,
+      "estimatedUsd": 0.005536,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1719,
+      "output": 99,
+      "estimatedUsd": 0.004428,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1721,
+      "output": 96,
+      "estimatedUsd": 0.004402,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
