@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "88e00ebd7238e425a69951115db097bd401b5df04558bd8b1ad175c3565c3664",
+  "brief": {
+    "prompt": "Portrait of a man in his early thirties with a broad forehead and a narrow chin, wearing a neatly groomed medium full beard that is fuller at the chin and jaw and kept short and tidy at the sideburns. He sits in a warmly lit barbershop chair facing the camera, with a softly blurred background of wooden shelves.",
+    "alt": "Man with a heart-shaped face wearing a medium full beard, one of the best beard styles for a heart face",
+    "purpose": "Introduces the article's core idea, a beard that carries its fullness low on a heart-shaped face.",
+    "article": "best-beard-for-heart-face",
+    "position": 1
+  },
+  "sha256": "e0556de6c8e38f3f461dca0ad18b0988e030073e34badac2c963971f6b0dc9ca",
+  "reviewedAt": "2026-12-02T12:50:10.720Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Smiling man in his early thirties with short dark hair and a neatly groomed medium full beard, fuller at the chin and jaw, sitting in a barber chair with a black cape in a warmly lit barbershop with wooden shelves and grooming products behind him"
+  }
+}

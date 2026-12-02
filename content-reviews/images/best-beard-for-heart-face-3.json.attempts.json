@@ -1,0 +1,24 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"Wide shot inside a bright barbershop where a barber uses electric clippers along the side of a seated client's short boxed beard, with the client's chin left visibly fuller than his cheeks. The client faces a large mirror and wears a dark cape, and the full figures of both men are visible.\",\"alt\":\"Barber trimming a short boxed beard shorter at the sides and fuller at the chin for a heart-shaped face\",\"purpose\":\"Illustrates the trimming step of grading lengths, shorter at the sides and fuller at the chin and jaw.\",\"article\":\"best-beard-for-heart-face\",\"position\":3},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "rejected",
+      "prompt": "Wide shot inside a bright barbershop where a barber uses electric clippers along the side of a seated client's short boxed beard, with the client's chin left visibly fuller than his cheeks. The client faces a large mirror and wears a dark cape, and the full figures of both men are visible.",
+      "issues": [
+        "Brief requires the client to face the large mirror, but the client is seated in profile/turned away from it; the mirror shows him from the front only as a reflection, so the composition does not match the brief.",
+        "The beard grading is not clearly visible: the client's beard looks fairly uniform in length, and the chin is not noticeably fuller than the cheeks, so the 'shorter at sides, fuller at chin' purpose is not demonstrated.",
+        "Clippers are held near the jaw/neck area rather than clearly along the side of the beard/cheek, weakening the illustration of the trimming step.",
+        "Mirror reflection is inconsistent with the scene: the barber and client appear in a different pose and position than in the room, and the client's body in the reflection does not correspond to the chair orientation."
+      ]
+    },
+    {
+      "status": "passed",
+      "prompt": "Wide shot inside a bright barbershop where a barber uses electric clippers along the side of a seated client's short boxed beard, with the client's chin left visibly fuller than his cheeks. The client faces a large mirror and wears a dark cape, and the full figures of both men are visible.\nEDITORIAL CORRECTION: Regenerate a simpler, accurate illustration of the same purpose. Fix these defects from the rejected image: [\"Brief requires the client to face the large mirror, but the client is seated in profile/turned away from it; the mirror shows him from the front only as a reflection, so the composition does not match the brief.\",\"The beard grading is not clearly visible: the client's beard looks fairly uniform in length, and the chin is not noticeably fuller than the cheeks, so the 'shorter at sides, fuller at chin' purpose is not demonstrated.\",\"Clippers are held near the jaw/neck area rather than clearly along the side of the beard/cheek, weakening the illustration of the trimming step.\",\"Mirror reflection is inconsistent with the scene: the barber and client appear in a different pose and position than in the room, and the client's body in the reflection does not correspond to the chair orientation.\"]. Avoid text, labels and complex comparative diagrams if they caused the defect.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Barber in black apron trimming the side of a seated client's short boxed beard with electric clippers in a bright barbershop, the client caped in black and facing a large mirror that reflects both men."
+      }
+    }
+  ]
+}

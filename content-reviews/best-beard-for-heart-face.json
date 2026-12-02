@@ -1,0 +1,124 @@
+{
+  "slug": "best-beard-for-heart-face",
+  "reviewedAt": "2026-12-02T12:50:55.611Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "Best Beard Styles for Every Face Shape: Oval, Square, Round, and Heart",
+      "url": "https://www.crownandclippers.ca/post/best-beard-styles-for-every-face-shape-oval-square-round-and-heart"
+    },
+    {
+      "title": "Beard Styles for Every Face Shape: The Full Guide",
+      "url": "https://emperorcutlaser.com/beard-styles-for-face-shape/"
+    },
+    {
+      "title": "How to Choose the Right Beard Style for Your Face Shape: A Comprehensive Guide",
+      "url": "https://woodwardbarbers.com/how-to-choose-the-right-beard-style-for-your-face-shape-a-comprehensive-guide/"
+    },
+    {
+      "title": "How to Choose Beard Styles for Your Face",
+      "url": "https://www.giftedbarbers.com/how-to-choose-beard-styles-for-your-face"
+    },
+    {
+      "title": "Pick the Best Beard Styles For Your Face Shape",
+      "url": "https://sg.braun.com/en/male-grooming/facial-hair-styles/face-shapes-and-beard-styles"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/best-beard-for-heart-face/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Smiling man in his early thirties with short dark hair and a neatly groomed medium full beard, fuller at the chin and jaw, sitting in a barber chair with a black cape in a warmly lit barbershop with wooden shelves and grooming products behind him"
+      }
+    },
+    {
+      "image": "/blog/best-beard-for-heart-face/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Three-quarter view of a man with a wide forehead and tapered chin, wearing a Balbo-style beard with a separate trimmed moustache and a shaped beard along the chin and jaw, with clean-shaven cheeks and no sideburns, against a plain light-gray wall"
+      }
+    },
+    {
+      "image": "/blog/best-beard-for-heart-face/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Barber in black apron trimming the side of a seated client's short boxed beard with electric clippers in a bright barbershop, the client caped in black and facing a large mirror that reflects both men."
+      }
+    }
+  ],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 32518,
+      "output": 3349,
+      "estimatedUsd": 0.098526,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 35813,
+      "output": 11005,
+      "estimatedUsd": 0.363352,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8775,
+      "output": 16,
+      "estimatedUsd": 0.01771,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1734,
+      "output": 105,
+      "estimatedUsd": 0.004518,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1743,
+      "output": 125,
+      "estimatedUsd": 0.004736,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1724,
+      "output": 310,
+      "estimatedUsd": 0.006548,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1724,
+      "output": 81,
+      "estimatedUsd": 0.004258,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

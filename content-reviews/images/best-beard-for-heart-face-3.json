@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "3e465d51a1f062a839225e653c974a4ff7b475dbb8a6aa75b73d3b8b13113221",
+  "brief": {
+    "prompt": "Wide shot inside a bright barbershop where a barber uses electric clippers along the side of a seated client's short boxed beard, with the client's chin left visibly fuller than his cheeks. The client faces a large mirror and wears a dark cape, and the full figures of both men are visible.",
+    "alt": "Barber trimming a short boxed beard shorter at the sides and fuller at the chin for a heart-shaped face",
+    "purpose": "Illustrates the trimming step of grading lengths, shorter at the sides and fuller at the chin and jaw.",
+    "article": "best-beard-for-heart-face",
+    "position": 3
+  },
+  "sha256": "d50d370c26f0adddbff38e304593287b37a522036a935fec288ecea4a7f6013e",
+  "reviewedAt": "2026-12-02T12:50:55.610Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Barber in black apron trimming the side of a seated client's short boxed beard with electric clippers in a bright barbershop, the client caped in black and facing a large mirror that reflects both men."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "14c5e04397161bfe8a9c0615f1634e99337cbb59f913bf006a5ee377b8600663",
+  "brief": {
+    "prompt": "Three-quarter view of a man with a wide forehead and tapered chin wearing a Balbo beard, with a separate trimmed moustache and a shaped beard along the chin and jaw while his cheeks are clean-shaven. He stands against a plain light-gray wall in soft natural window light.",
+    "alt": "Balbo beard on a man with a heart-shaped face, with clean cheeks and fullness at the chin and jaw",
+    "purpose": "Shows the weight-low, restraint-high principle in one concrete style, with fullness at the chin and jaw and nothing on the cheeks or sideburns.",
+    "article": "best-beard-for-heart-face",
+    "position": 2
+  },
+  "sha256": "e81a82abd643d444db5e4565e6c47181a29f0cb9a8e195755d34d134aa180ea2",
+  "reviewedAt": "2026-12-02T12:50:22.694Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Three-quarter view of a man with a wide forehead and tapered chin, wearing a Balbo-style beard with a separate trimmed moustache and a shaped beard along the chin and jaw, with clean-shaven cheeks and no sideburns, against a plain light-gray wall"
+  }
+}

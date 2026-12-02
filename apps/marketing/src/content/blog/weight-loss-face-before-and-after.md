@@ -9,7 +9,7 @@ heroImage: "/blog/weight-loss-face-before-and-after/1.webp"
 heroImageAlt: "Man in his early thirties with dark tousled hair and a lean, angular face, wearing a navy crewneck sweater, seated in three-quarter view and gazing calmly toward a large window in soft natural light against a plain light gray wall."
 tags: ["weight loss face", "face fat", "ozempic face", "facial aging", "looksmaxxing", "grooming"]
 readingTime: 9
-related: [how-to-lose-face-fat, best-haircut-for-heart-face-men, clean-shaven-vs-stubble]
+related: [how-to-lose-face-fat, clean-shaven-vs-stubble, eyebrow-maxxing-guide]
 faq:
   - q: "Does losing weight always make your face look better?"
     a: "Not always. In one survey study of bariatric patients, mild weight loss made people look younger but less attractive, while substantial loss made them look older but more attractive. The outcome depends on how much you lose, your age and how your facial fat pads change."
