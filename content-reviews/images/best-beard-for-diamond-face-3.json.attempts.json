@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A medium shot of a barber using electric clippers to tidy the cheek line of a seated client's short beard, viewed from the side in a bright, clean barbershop. The client's beard is visibly shorter on the cheeks and fuller at the chin.\",\"alt\":\"Barber trimming the cheek line of a short beard so the sides stay tighter than the chin\",\"purpose\":\"Demonstrates the trimming routine step of keeping the sides shorter than the chin and setting a low cheek line.\",\"article\":\"best-beard-for-diamond-face\",\"position\":3},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A medium shot of a barber using electric clippers to tidy the cheek line of a seated client's short beard, viewed from the side in a bright, clean barbershop. The client's beard is visibly shorter on the cheeks and fuller at the chin.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Barber in a black apron trimming the sideburn and cheek area of a seated client's short beard with electric clippers in a bright, clean barbershop; the client's beard is tighter on the cheeks and fuller at the chin."
+      }
+    }
+  ]
+}

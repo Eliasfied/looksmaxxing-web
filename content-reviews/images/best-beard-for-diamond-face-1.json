@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "5b428d459bfe9d9b2d9a644a86bb42c84047be9f5dffc677a01d741ab6ca3946",
+  "brief": {
+    "prompt": "A man in his early thirties with high, prominent cheekbones and a narrow chin, wearing a neat short boxed beard with tightly trimmed cheeks and a fuller, squared-off chin. He sits in a classic barbershop chair, photographed from a three-quarter angle in warm natural light, with the background softly blurred.",
+    "alt": "Man with a diamond face shape wearing a short boxed beard with tight cheeks and a fuller chin",
+    "purpose": "Shows the core rule of the best beard style for a diamond face: fullness at the chin and jaw, with clean, tight cheeks.",
+    "article": "best-beard-for-diamond-face",
+    "position": 1
+  },
+  "sha256": "ea1ab2cdbe75b12bf40e7c989f7d039634efe23cebf3f84804cd96fb19692d1a",
+  "reviewedAt": "2026-12-03T17:01:51.331Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Man in a barbershop chair wearing a black cape, photographed in three-quarter view, with short textured dark hair and a neat short boxed beard with tightly trimmed cheeks and a fuller, squared chin, set against a softly blurred barbershop background"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "65d95caf7f6a6f3880a7c6b27803f9438cf042320ef65a3264ecdebc75d46c59",
+  "brief": {
+    "prompt": "A front-facing portrait of a bearded man with a full, rounded Garibaldi-style beard that is broad at the base, with a low, clean cheek line and short sideburns. He stands against a plain light gray wall in soft studio lighting, shown from the shoulders up.",
+    "alt": "Rounded full beard with a wide base and low cheek line suited to a diamond face",
+    "purpose": "Illustrates the Garibaldi and full-beard options, where a rounded base adds volume at the narrow chin while the cheeks stay tidy.",
+    "article": "best-beard-for-diamond-face",
+    "position": 2
+  },
+  "sha256": "559da5699142de500818415e6f18ae0a57c8714f1cccf8e79412c87c32fcfb07",
+  "reviewedAt": "2026-12-03T17:02:02.053Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Front-facing portrait of a man with short dark brown hair and a full, rounded beard that is wide at the base with a clean, low cheek line, wearing a dark gray t-shirt against a plain light gray background."
+  }
+}

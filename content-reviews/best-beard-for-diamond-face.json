@@ -1,0 +1,161 @@
+{
+  "slug": "best-beard-for-diamond-face",
+  "reviewedAt": "2026-12-03T17:02:13.177Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": {
+    "status": "passed",
+    "issues": [
+      "Where the advice disagrees: Names Braun, Russell A, Barbermodel, Grizzly, Hairtrait, and Beard Resource as sources of specific claims. None appears in the sources list or the evidence. Beard Resource evidence only shows 'well trimmed full face beard', not a Garibaldi lean. These attributions are unsupported."
+    ],
+    "review": {
+      "pass": true,
+      "issues": []
+    }
+  },
+  "sources": [
+    {
+      "title": "The Diamond Face Shape: Your Ultimate Style Guide",
+      "url": "https://www.fashionbeans.com/article/diamond-face-shapes/"
+    },
+    {
+      "title": "Beard Style by Face Shape: A Sacramento Barber's Pick Guide",
+      "url": "https://taysbarbershop.com/blog/beard-style-by-face-shape-sacramento"
+    },
+    {
+      "title": "How to Pick a Beard to Suit Your Face Shape",
+      "url": "https://manofmany.com/style/hairstyles-grooming/how-to-pick-beard-suit-face-shape"
+    },
+    {
+      "title": "Beard Styles for Every Face Shape: The Full Guide",
+      "url": "https://emperorcutlaser.com/beard-styles-for-face-shape/"
+    },
+    {
+      "title": "Diamond Face Shape: Best & Worst Beards (Complete Guide)",
+      "url": "https://www.beardresource.com/best-beards-for-diamond-face/"
+    },
+    {
+      "title": "Pick the Best Beard Styles For Your Face Shape",
+      "url": "https://uk.braun.com/en-gb/male-grooming/facial-hair-styles/face-shapes-and-beard-styles"
+    },
+    {
+      "title": "Beard Style for Diamond Face Male: Flattering Picks",
+      "url": "https://russella.co.uk/beard-style-for-diamond-face-male/"
+    },
+    {
+      "title": "Beard Types For Face Shapes: The Complete Styling Guide (Round, Square, Oval, Long, Heart, Diamond)",
+      "url": "https://grizzlygco.com/the-grizzly-blog/beard-styling-for-your-face-shape"
+    },
+    {
+      "title": "Best Beard Styles for Face Shapes: Complete 2026 Guide for Men",
+      "url": "https://hairtrait.com/best-beard-styles-for-face-shapes-2/"
+    },
+    {
+      "title": "Diamond Face Shape Haircuts Men: 17 Best Styles to Try Today",
+      "url": "https://barbermodel.com/2026/04/04/diamond-face-haircut-men/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/best-beard-for-diamond-face/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Man in a barbershop chair wearing a black cape, photographed in three-quarter view, with short textured dark hair and a neat short boxed beard with tightly trimmed cheeks and a fuller, squared chin, set against a softly blurred barbershop background"
+      }
+    },
+    {
+      "image": "/blog/best-beard-for-diamond-face/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Front-facing portrait of a man with short dark brown hair and a full, rounded beard that is wide at the base with a clean, low cheek line, wearing a dark gray t-shirt against a plain light gray background."
+      }
+    },
+    {
+      "image": "/blog/best-beard-for-diamond-face/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Barber in a black apron trimming the sideburn and cheek area of a seated client's short beard with electric clippers in a bright, clean barbershop; the client's beard is tighter on the cheeks and fuller at the chin."
+      }
+    }
+  ],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 30959,
+      "output": 3572,
+      "estimatedUsd": 0.097638,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 35146,
+      "output": 13242,
+      "estimatedUsd": 0.405424,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8653,
+      "output": 132,
+      "estimatedUsd": 0.018626,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 9656,
+      "output": 7616,
+      "estimatedUsd": 0.190944,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 9983,
+      "output": 16,
+      "estimatedUsd": 0.020126,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1743,
+      "output": 105,
+      "estimatedUsd": 0.004536,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1721,
+      "output": 89,
+      "estimatedUsd": 0.004332,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1705,
+      "output": 93,
+      "estimatedUsd": 0.00434,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
