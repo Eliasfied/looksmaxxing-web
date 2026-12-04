@@ -1,4 +1,5 @@
 ---
+import { playStoreLink } from '../lib/config';
 const BRAND_NAME = import.meta.env.PUBLIC_BRAND_NAME ?? 'Aura: Looksmaxxing';
 const APP_URL = import.meta.env.PUBLIC_APP_URL ?? 'https://app.aura-looksmaxxing.com';
 ---
@@ -48,6 +49,7 @@ const APP_URL = import.meta.env.PUBLIC_APP_URL ?? 'https://app.aura-looksmaxxing
           ].map((l) => (
             <li><a href={l.href} class="text-[#555] hover:text-white transition-colors text-sm">{l.label}</a></li>
           ))}
+          <li><a href={playStoreLink('footer')} target="_blank" rel="noopener" class="text-[#555] hover:text-white transition-colors text-sm">Android app (Google Play)</a></li>
         </ul>
       </div>
 
