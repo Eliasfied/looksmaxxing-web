@@ -9,7 +9,7 @@ heroImage: "/blog/best-beard-for-diamond-face/1.webp"
 heroImageAlt: "Man in a barbershop chair wearing a black cape, photographed in three-quarter view, with short textured dark hair and a neat short boxed beard with tightly trimmed cheeks and a fuller, squared chin, set against a softly blurred barbershop background"
 tags: ["beard styles", "diamond face shape", "men's grooming", "face shape", "beard trimming"]
 readingTime: 9
-related: [best-beard-for-round-face, best-beard-for-square-face, best-beard-for-oval-face]
+related: [best-beard-for-oblong-face, best-beard-for-round-face, best-beard-for-square-face]
 faq:
   - q: "What is the single best beard style for a diamond face?"
     a: "There is no single winner, but the most reliable choices are a short boxed beard with a squared bottom and a full beard with tight cheeks. Both add width at the chin and keep bulk off the cheekbones. If you can grow dense hair, a Garibaldi with a rounded base also works well."

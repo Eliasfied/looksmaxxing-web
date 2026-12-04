@@ -1,0 +1,116 @@
+{
+  "slug": "best-beard-for-oblong-face",
+  "reviewedAt": "2026-12-04T22:18:13.202Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "Beard Styles for a Long Face: Adding Width Without Length",
+      "url": "https://www.highgate-cuts.co.uk/blog/post/beard-styles-long-face"
+    },
+    {
+      "title": "Beard Shaping for Your Face Shape: Lines That Flatter",
+      "url": "https://www.gentlemanscuts.sg/journal/beard-shaping-for-your-face-shape"
+    },
+    {
+      "title": "Beard Styles That Work With Your Face Shape",
+      "url": "https://www.fadefusionbarbers.co.uk/post/beard-styles-that-work-with-your-face-shape"
+    },
+    {
+      "title": "Haircuts for Long Faces: Width, Not Height",
+      "url": "https://markcutit.com/hair-guides/haircuts-for-long-face/"
+    },
+    {
+      "title": "Beards for men with long faces: a complete guide to styles and care",
+      "url": "https://en.hombresconestilo.com/the-ideal-type-of-beard-for-men-with-a-long-face/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/best-beard-for-oblong-face/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Man with a long, narrow face and a short, neatly trimmed boxed beard, full at the cheeks and kept short at the chin, sitting in a leather barbershop chair in soft window light."
+      }
+    },
+    {
+      "image": "/blog/best-beard-for-oblong-face/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Man with a long face in three-quarter view wearing a thick chevron mustache and short heavy stubble, in a dark crew-neck sweater on a blurred overcast city street"
+      }
+    },
+    {
+      "image": "/blog/best-beard-for-oblong-face/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Side profile of a man with a full, even-length beard with a flat bottom and neckline just below the jaw, a textured low crop with faded sides blending into the beard, against a plain light grey background"
+      }
+    }
+  ],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 31478,
+      "output": 3635,
+      "estimatedUsd": 0.099306,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 35934,
+      "output": 7885,
+      "estimatedUsd": 0.301436,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8436,
+      "output": 16,
+      "estimatedUsd": 0.017032,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1742,
+      "output": 83,
+      "estimatedUsd": 0.004314,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1728,
+      "output": 78,
+      "estimatedUsd": 0.004236,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1730,
+      "output": 82,
+      "estimatedUsd": 0.00428,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

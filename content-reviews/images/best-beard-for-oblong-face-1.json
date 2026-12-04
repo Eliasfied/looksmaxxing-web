@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "1c273f3daf2e7b4f28f60b34314228f256fc3cedd79a24fe1bb5473ffa84cc3b",
+  "brief": {
+    "prompt": "Head-and-shoulders portrait of a man in his early thirties with a long, narrow face and a neatly groomed short boxed beard, full on the cheeks and trimmed short and flat at the chin, seated in a classic barbershop chair. Soft natural window light, warm wood and leather interior softly blurred behind him, calm confident expression looking slightly off camera.",
+    "alt": "Man with a long face wearing a short boxed beard, the best beard style for an oblong face",
+    "purpose": "Shows the core recommendation: a beard that adds width at the cheeks while keeping the chin short and flat.",
+    "article": "best-beard-for-oblong-face",
+    "position": 1
+  },
+  "sha256": "75ce11991bb4c9a2e705108b70f2c0e30b36c65b52248d2fa31651d03863737d",
+  "reviewedAt": "2026-12-04T22:17:48.423Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Man with a long, narrow face and a short, neatly trimmed boxed beard, full at the cheeks and kept short at the chin, sitting in a leather barbershop chair in soft window light."
+  }
+}

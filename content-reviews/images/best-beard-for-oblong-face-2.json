@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "8938228cac56b88a068ca9c4d7be88e0c01a188cb738552b1e28d95e734b64ac",
+  "brief": {
+    "prompt": "Three-quarter view portrait of a man with a long face wearing a thick chevron mustache covering his upper lip paired with short, even heavy stubble on his cheeks and chin, standing outdoors on a city street in overcast daylight. He wears a simple dark crew-neck sweater, and the background is softly blurred.",
+    "alt": "Man with an oblong face wearing a thick chevron mustache with heavy stubble",
+    "purpose": "Illustrates how a fuller mustache creates a horizontal line across the middle of a long face, paired with short stubble.",
+    "article": "best-beard-for-oblong-face",
+    "position": 2
+  },
+  "sha256": "c6c86ff0d05df219e2f44d135543c1fd62d1890587fcc561e99a12cbd134a7a9",
+  "reviewedAt": "2026-12-04T22:18:00.966Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Man with a long face in three-quarter view wearing a thick chevron mustache and short heavy stubble, in a dark crew-neck sweater on a blurred overcast city street"
+  }
+}

@@ -9,7 +9,7 @@ heroImage: "/blog/best-beard-for-square-face/1.webp"
 heroImageAlt: "Man with a square jaw in a barbershop, shown in three-quarter view with short textured hair and a short, neatly rounded full beard with slightly longer chin length and a clean neckline"
 tags: ["beard styles", "square face shape", "men's grooming", "face shape", "facial hair"]
 readingTime: 9
-related: [best-beard-for-round-face, best-beard-for-diamond-face, best-beard-for-heart-face]
+related: [best-beard-for-round-face, best-beard-for-diamond-face, best-beard-for-oblong-face]
 faq:
   - q: "What is the best beard style for a square face?"
     a: "There is no single best cut, but the most consistent advice is to keep the jawline visible, keep the sides short, add a little length at the chin and round off the corners. Heavy stubble, circle beards, goatees and short full beards with rounded edges all follow that principle. Choose the one that matches how your beard actually grows."

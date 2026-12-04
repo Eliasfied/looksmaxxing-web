@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "d461016caf63c8ee136785b4646c1f20788094df3f6af29ef360cececdd9202d",
+  "brief": {
+    "prompt": "Side profile portrait of a man with a full, dense beard trimmed to an even length with a flat bottom, showing a clean neckline sitting just below the jaw and chin, against a plain light grey studio background. His hair is a low, textured crop with sideburns blending smoothly into the beard.",
+    "alt": "Side profile of a flat-bottomed full beard with the neckline just below the jaw",
+    "purpose": "Demonstrates correct neckline height and a flat beard bottom with the haircut blended into the beard, matching the grooming and haircut-pairing advice.",
+    "article": "best-beard-for-oblong-face",
+    "position": 3
+  },
+  "sha256": "49d4b5e8b077e5a036c2a23860040a6f6fa20a871f256611338b96aa5ea390bf",
+  "reviewedAt": "2026-12-04T22:18:13.201Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Side profile of a man with a full, even-length beard with a flat bottom and neckline just below the jaw, a textured low crop with faded sides blending into the beard, against a plain light grey background"
+  }
+}
