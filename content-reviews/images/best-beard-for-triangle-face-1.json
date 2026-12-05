@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "0c7b69fa3a83026de1702edeb9005295c90037bb4798e3f21067d2d74733c854",
+  "brief": {
+    "prompt": "A man in his thirties with a neatly groomed, tapered full beard with a soft rounded bottom edge sits in a vintage barbershop chair, facing three-quarters toward the camera with a calm expression. Warm side lighting from a window highlights the beard's outline against a softly blurred background of wood paneling and mirrors.",
+    "alt": "Man with a tapered full beard, a best beard style for a triangle face",
+    "purpose": "Hero image showing the tapered, rounded full beard recommended for softening a wide jaw.",
+    "article": "best-beard-for-triangle-face",
+    "position": 1
+  },
+  "sha256": "91ae5cf3b5317317ac8d95779f79517fcab938a388976e1859cea3b4480a0f7e",
+  "reviewedAt": "2026-12-05T22:09:37.455Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Smiling man in his thirties with a neatly groomed, tapered full beard and short side-parted hair sits in a vintage leather barbershop chair wearing a black cape, with warm window light, wood paneling, and mirrors softly blurred behind him."
+  }
+}

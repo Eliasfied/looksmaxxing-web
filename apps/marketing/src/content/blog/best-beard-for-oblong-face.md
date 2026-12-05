@@ -9,7 +9,7 @@ heroImage: "/blog/best-beard-for-oblong-face/1.webp"
 heroImageAlt: "Man with a long, narrow face and a short, neatly trimmed boxed beard, full at the cheeks and kept short at the chin, sitting in a leather barbershop chair in soft window light."
 tags: ["beard styles", "oblong face", "face shape", "men's grooming", "barber tips"]
 readingTime: 9
-related: [best-beard-for-diamond-face, best-haircut-for-oblong-face-men, best-beard-for-square-face]
+related: [best-beard-for-diamond-face, best-beard-for-triangle-face, best-haircut-for-oblong-face-men]
 faq:
   - q: "What is the best beard style for an oblong face?"
     a: "For most men, a short boxed or corporate beard with full cheeks and a short, squared chin is the most reliable choice. It adds width to the lower face without extending it downward. A flat-bottomed full beard and heavy stubble follow the same principle."

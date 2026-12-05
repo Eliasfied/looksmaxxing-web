@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "6cf7cbf8b6d597b723a23342cadad3b37b62ef9972732e53297d83021cf1437f",
+  "brief": {
+    "prompt": "A man with a slim, narrow lower face and pronounced cheekbones wears a short boxed beard with full sides and a neat squared-off bottom edge, photographed straight on against a dark green studio backdrop. He wears a white collared shirt and soft even lighting shows the beard adding width along the jaw.",
+    "alt": "Short boxed beard adding width to a narrow jaw on an inverted triangle face",
+    "purpose": "Shows the short boxed beard from the narrow-jaw section, keeping fullness at the jaw sides without a pointed chin.",
+    "article": "best-beard-for-triangle-face",
+    "position": 3
+  },
+  "sha256": "87adcb1a4853b1f4fde4a504a4179ae324a919a63c2a04e56ceee66177b47f2e",
+  "reviewedAt": "2026-12-05T22:10:05.348Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Front-facing portrait of a man with short dark swept hair and a short, full boxed beard with a squared-off bottom edge, wearing a white collared shirt against a dark green background."
+  }
+}

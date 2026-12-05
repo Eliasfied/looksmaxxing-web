@@ -9,7 +9,7 @@ heroImage: "/blog/best-beard-for-round-face/1.webp"
 heroImageAlt: "Man with a round face and full cheeks sitting in a barbershop chair in three-quarter view, wearing a black cape and a neat short boxed beard with clean cheek lines and slightly longer length at the chin, with warm window light and a blurred wood-toned barbershop interior behind him"
 tags: ["beard styles", "round face", "men's grooming", "face shape", "facial hair"]
 readingTime: 9
-related: [best-beard-for-diamond-face, best-beard-for-oblong-face, best-beard-for-square-face]
+related: [best-beard-for-square-face, best-beard-for-diamond-face, best-beard-for-oblong-face]
 faq:
   - q: "What is the best beard style for a round face?"
     a: "Look for styles that add length at the chin and keep the cheeks lean. Barbers most often recommend the short boxed beard, goatee, Balbo, anchor beard, Van Dyke and ducktail. The best pick for you depends on how evenly your beard grows and how much trimming you're willing to do."

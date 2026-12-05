@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "21a0dbe13d761eb2779e5a1a57e4557d2aa2e58c13b7bce3a1f65cb91dd5ffc0",
+  "brief": {
+    "prompt": "A man with a broad lower face wears a beardstache, a thick well-groomed moustache paired with short even stubble, and stands in three-quarter view beside a bright window in a casual grey sweater. The framing is chest-up with a plain light wall behind him so the moustache and stubble contrast is easy to see.",
+    "alt": "Man with a beardstache, a fuller moustache with short stubble on a wide-jaw face",
+    "purpose": "Illustrates the beardstache from the wide-jaw section, which shifts visual focus toward the upper face.",
+    "article": "best-beard-for-triangle-face",
+    "position": 2
+  },
+  "sha256": "f49bc9183fec6ce93d968c0f44cb600fdecc402f0ce9b341cb79359733e48ff5",
+  "reviewedAt": "2026-12-05T22:09:52.154Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Man with a thick, well-groomed moustache and short even stubble, shown chest-up in three-quarter view beside a bright window, wearing a grey crewneck sweater against a plain light wall"
+  }
+}
