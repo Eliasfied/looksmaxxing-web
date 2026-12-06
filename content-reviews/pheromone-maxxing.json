@@ -1,0 +1,95 @@
+{
+  "slug": "pheromone-maxxing",
+  "reviewedAt": "2026-12-06T22:12:24.092Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "What is 'pheromone-maxxing?' The no-shower trend, explained.",
+      "url": "https://www.yahoo.com/lifestyle/articles/pheromone-maxxing-no-shower-trend-194211915.html"
+    },
+    {
+      "title": "'Pheromone Maxxing' TikTok Dating Trend Has People ...",
+      "url": "https://www.forbes.com/sites/brucelee/2026/08/16/pheromone-maxxing-tiktok-dating-trend-has-people-not-showering/"
+    },
+    {
+      "title": "Introducing Pheromone Maxxing, TikTok’s Latest Disgusting Dating Trend",
+      "url": "https://www.vice.com/en/article/introducing-pheromone-maxxing-tiktoks-latest-disgusting-dating-trend/"
+    },
+    {
+      "title": "Urban Dictionary: pheromone maxxing",
+      "url": "https://www.urbandictionary.com/define.php?term=pheromone+maxxing"
+    },
+    {
+      "title": "What Is Pheromone Maxxing? Does It Actually Work?",
+      "url": "https://www.jeremymelodious.com/blogs/gen-z/what-is-pheromone-maxxing"
+    },
+    {
+      "title": "-maxxing",
+      "url": "https://en.wikipedia.org/wiki/-maxxing"
+    },
+    {
+      "title": "Smellmaxxing",
+      "url": "https://en.wikipedia.org/wiki/Smellmaxxing"
+    },
+    {
+      "title": "Pheromone-maxxing TikTok trend has men skipping showers before dates",
+      "url": "https://www.foxnews.com/lifestyle/men-skipping-showers-before-dates-reason-may-surprise-women.amp"
+    },
+    {
+      "title": "Is androstadienone a human male pheromone? More research is needed - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0031938424002816"
+    },
+    {
+      "title": "Reproducible research into human chemical communication by cues and pheromones: learning from psychology's renaissance",
+      "url": "https://royalsocietypublishing.org/rstb/article/375/1800/20190262/30723/Reproducible-research-into-human-chemical"
+    },
+    {
+      "title": "A Putative Human Pheromone, Androstadienone, Increases Cooperation between Men",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0062499"
+    },
+    {
+      "title": "Androstadienone modulates human aggression in a sex-dependent manner",
+      "url": "https://academic.oup.com/scan/article/18/1/nsad006/7039764"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 30193,
+      "output": 3661,
+      "estimatedUsd": 0.096996,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 32797,
+      "output": 4713,
+      "estimatedUsd": 0.225448,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 6225,
+      "output": 16,
+      "estimatedUsd": 0.01261,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
