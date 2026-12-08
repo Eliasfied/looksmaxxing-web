@@ -1,0 +1,79 @@
+{
+  "slug": "failos",
+  "reviewedAt": "2026-12-08T03:55:28.682Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "Halos and Failos",
+      "url": "https://looksmax.org/threads/halos-and-failos.76720/"
+    },
+    {
+      "title": "Failo Looksmax: What “Failo” Means and How to Fix It - Looksmaxxing Wiki",
+      "url": "https://looksmaxxingwiki.com/failo-looksmax/"
+    },
+    {
+      "title": "Halos and Failos: Facial Traits and Your PSL Score",
+      "url": "https://pslrank.app/halos-and-failos"
+    },
+    {
+      "title": "Failo effect - Incel Wiki",
+      "url": "https://incels.wiki/w/Failo_effect"
+    },
+    {
+      "title": "Urban Dictionary: Failo",
+      "url": "https://www.urbandictionary.com/define.php?term=Failo"
+    },
+    {
+      "title": "Urban Dictionary: Failio",
+      "url": "https://www.urbandictionary.com/define.php?term=Failio"
+    },
+    {
+      "title": "FAILSON Definition & Meaning",
+      "url": "https://www.dictionary.com/browse/failson"
+    },
+    {
+      "title": "fallo - Wiktionary, the free dictionary",
+      "url": "https://en.wiktionary.org/wiki/fallo"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 27372,
+      "output": 3037,
+      "estimatedUsd": 0.085114,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 28010,
+      "output": 3647,
+      "estimatedUsd": 0.18498,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 4605,
+      "output": 16,
+      "estimatedUsd": 0.00937,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

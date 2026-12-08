@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "savedAt": "2026-12-08T03:55:28.682Z",
+  "page": {
+    "slug": "failos",
+    "cluster": "gloss-failos",
+    "page_type": "glossary",
+    "phase": 3,
+    "keywords": [
+      {
+        "keyword": "failos",
+        "volume": 390,
+        "sd": 30
+      }
+    ],
+    "primary_keyword": "failos",
+    "primary_volume": 390,
+    "primary_sd": 30
+  },
+  "data": {
+    "term": "Failos",
+    "abbreviation": "",
+    "title": "Failos Meaning - Looksmaxxing Glossary",
+    "description": "Failos is looksmaxxing slang for physical traits seen as standing out negatively, the opposite of halos. Learn the meaning, origin and context of the term.",
+    "short_definition": "Failos (singular: failo) is looksmaxxing slang for physical traits that a community sees as standing out in a negative way, the opposite of halos.",
+    "body_markdown": "## What does failos mean\n\n\"Failos\" is the plural of \"failo,\" a slang word from looksmaxxing forums. A [looksmax.org thread](https://looksmax.org/threads/halos-and-failos.76720/) defines a failo as a feature that stands out in a negative way. It pairs the word with its opposite, a \"halo.\" The same thread suggests a rough test: if people have commented negatively on a feature, treat it as a failo.\n\nWhat counts as a failo depends on who is talking.\n- **The forum thread uses a broad list.** It includes being too skinny or too fat, height, skin quality, tired-looking eyes, nose and ears.\n- **[Looksmaxxing Wiki](https://looksmaxxingwiki.com/failo-looksmax/) uses a narrower definition.** It describes a failo as a visible weakness in facial aesthetics that lowers a PSL score.\n- **[pslrank.app](https://pslrank.app/halos-and-failos) gives facial examples.** These are a weak chin, negative canthal tilt and facial asymmetry.\n\nPSL is an informal community rating scale, not a scientific measure. Calling a trait a failo is an opinion, not a diagnosis.\n\nDon't confuse it with similar words. \"Failson\" is a separate slang term. [Dictionary.com](https://www.dictionary.com/browse/failson) defines it as a man who has been unsuccessful in life, especially one from a wealthy, powerful family. \"Fallos\" is a Spanish word whose meanings include a legal [verdict or decision](https://en.wiktionary.org/wiki/fallo).\n\n## Origin\n\nThe word looks like a blend of \"fail\" and \"halo.\" That is our reading, not a documented etymology. pslrank.app traces the concept to the halo effect, a cognitive bias where one strong positive impression colors how other qualities are perceived.\n\nA related phrase, the \"failo effect,\" is described by [Incel Wiki](https://incels.wiki/w/Failo_effect) as the opposite of the halo effect. That wiki says the phrase was likely coined by the YouTuber FaceandLMS. A user-submitted [Urban Dictionary entry](https://www.urbandictionary.com/define.php?term=Failo) traces it to the PUAHate forum. Both are community claims, so the exact origin is unverified. Urban Dictionary also has older, unrelated uses, such as a jab at Halo games and \"[failio](https://www.urbandictionary.com/define.php?term=Failio)\" for a person who fails.\n\n## How it relates to looksmaxxing\n\nThe forum thread sums up its approach as \"acquire halos, fix failos.\" Some listed failos relate to grooming and habits, such as skin care, tired-looking eyes or body fat. Others, like height or bone structure, aren't changed by a routine.\n\nAs an editorial suggestion, put your energy into things you control: sleep, skincare, hairstyle and grooming. Don't let a community label define how you see yourself.\n\nIf you'd rather look at your features without a flaw list, [Aura's AI Face Analysis](https://app.aura-looksmaxxing.com/tools/ai-face-rating?source=%2Fglossary%2Ffailos) offers a facial profile, a feature breakdown and personal styling suggestions. Its scores are subjective photo-based estimates, not objective attractiveness measurements.",
+    "examples": [
+      "He listed his skin quality and dark circles as his main failos and started working on sleep and a basic skincare routine.",
+      "On the forum, someone argued that one obvious failo can overshadow several halos.",
+      "She stopped asking strangers online to rate her failos and focused on a haircut she actually liked."
+    ],
+    "related_terms": [
+      "halos",
+      "psl",
+      "looksmaxxing",
+      "canthal-tilt",
+      "htn"
+    ],
+    "sources": [
+      {
+        "title": "Halos and Failos",
+        "url": "https://looksmax.org/threads/halos-and-failos.76720/"
+      },
+      {
+        "title": "Failo Looksmax: What “Failo” Means and How to Fix It - Looksmaxxing Wiki",
+        "url": "https://looksmaxxingwiki.com/failo-looksmax/"
+      },
+      {
+        "title": "Halos and Failos: Facial Traits and Your PSL Score",
+        "url": "https://pslrank.app/halos-and-failos"
+      },
+      {
+        "title": "Failo effect - Incel Wiki",
+        "url": "https://incels.wiki/w/Failo_effect"
+      },
+      {
+        "title": "Urban Dictionary: Failo",
+        "url": "https://www.urbandictionary.com/define.php?term=Failo"
+      },
+      {
+        "title": "Urban Dictionary: Failio",
+        "url": "https://www.urbandictionary.com/define.php?term=Failio"
+      },
+      {
+        "title": "FAILSON Definition & Meaning",
+        "url": "https://www.dictionary.com/browse/failson"
+      },
+      {
+        "title": "fallo - Wiktionary, the free dictionary",
+        "url": "https://en.wiktionary.org/wiki/fallo"
+      }
+    ],
+    "tool_slug": "ai-face-rating",
+    "audience": "everyone",
+    "image_prompts": [
+      {
+        "prompt": "A young man in a softly lit bathroom applying moisturizer to his face in front of a mirror, natural morning light, calm relaxed expression, realistic photography, neutral tones, no text.",
+        "alt": "Man applying moisturizer in a bathroom mirror in morning light",
+        "purpose": "Shows that some traits labeled failos, like skin quality, relate to everyday grooming habits a person can control."
+      },
+      {
+        "prompt": "A woman in a barber and salon chair smiling as a stylist shapes her shoulder-length hair, warm interior lighting, candid realistic photography, no text.",
+        "alt": "Woman getting a haircut from a stylist in a salon",
+        "purpose": "Illustrates the editorial suggestion to focus on controllable styling choices like hairstyle instead of fixating on a community flaw label."
+      }
+    ],
+    "_research": {
+      "sources": [
+        {
+          "title": "Halos and Failos",
+          "url": "https://looksmax.org/threads/halos-and-failos.76720/",
+          "evidence": "**A failo is a feature that stands out in a negative way**.  A good way to tell is if anyone has commented on your features.  # Halos and Failos\n#### Deleted member 2846\n##### Fire\nFailos: -too skinny -height -skin quality -eyes (looking tired [droopy eyelids/dark circles/hol... # Halos and Failos\n#### Deleted member 2846\n##### Fire\nFailos: -too skinny -height -skin quality -eyes (looking tired [droopy eyelids/dark circles/hol..."
+        },
+        {
+          "title": "Failo Looksmax: What “Failo” Means and How to Fix It - Looksmaxxing Wiki",
+          "url": "https://looksmaxxingwiki.com/failo-looksmax/",
+          "evidence": "In looksmaxxing terms, a **failo** refers to a **visible flaw or weakness in your facial aesthetics** that lowers your overall PSL score.\n\n"
+        },
+        {
+          "title": "Halos and Failos: Facial Traits and Your PSL Score",
+          "url": "https://pslrank.app/halos-and-failos",
+          "evidence": "A weak chin, negative canthal tilt, or facial asymmetry are examples of failos. The concept comes from the *halo effect*, a cognitive bias where a single strong positive impression makes people perceive other qualities more favora..."
+        },
+        {
+          "title": "Failo effect - Incel Wiki",
+          "url": "https://incels.wiki/w/Failo_effect",
+          "evidence": "# Failo effect\nThe **failo effect** is opposite of the halo effect, a term used in the incelosphere, likely coined by the YouTuber FaceandLMS. The fai..."
+        },
+        {
+          "title": "Urban Dictionary: Failo",
+          "url": "https://www.urbandictionary.com/define.php?term=Failo",
+          "evidence": "## Failo Effect\nFirst coined by Invisible/FACEandLMS/MyFemaleEquivalentDoesntHaveToWork on PUAHate.  However, in contrast to the Halo effect, I coined the term \"the FAILO effect\".\n\n **A term describing the Xbox games Halo 2 and Halo 3**. "
+        },
+        {
+          "title": "Urban Dictionary: Failio",
+          "url": "https://www.urbandictionary.com/define.php?term=Failio",
+          "evidence": "**A person who fails**. "
+        },
+        {
+          "title": "Urban Dictionary",
+          "url": "https://en.wikipedia.org/wiki/Urban_Dictionary",
+          "evidence": "As such, \"to define\" a word or phrase on Urban Dictionary does not necessarily entail providing a strict definition; merely a description of some aspe... [\n\nUrban Dictionary has been criticized for hosting and failing to remove offensive submissions, including ones containing racist and sexist content.\n..."
+        },
+        {
+          "title": "FAILSON Definition & Meaning",
+          "url": "https://www.dictionary.com/browse/failson",
+          "evidence": "noun: a **man who has been unsuccessful in business or life generally, especially one from a wealthy, powerful family**. "
+        },
+        {
+          "title": "fallo - Wiktionary, the free dictionary",
+          "url": "https://en.wiktionary.org/wiki/fallo",
+          "evidence": "(law) verdict, decision"
+        }
+      ]
+    },
+    "_draft": false,
+    "_review": {
+      "pass": true,
+      "issues": []
+    }
+  }
+}
