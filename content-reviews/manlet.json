@@ -1,0 +1,71 @@
+{
+  "slug": "manlet",
+  "reviewedAt": "2026-12-10T05:23:29.133Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "manlet - Wiktionary, the free dictionary",
+      "url": "https://en.wiktionary.org/wiki/manlet"
+    },
+    {
+      "title": "Manlet",
+      "url": "https://knowyourmeme.com/memes/manlet"
+    },
+    {
+      "title": "Manlet",
+      "url": "https://knowyourmeme.com/sensitive/memes/manlet"
+    },
+    {
+      "title": "Manlet - What is a manlet?",
+      "url": "https://slang.net/meaning/manlet"
+    },
+    {
+      "title": "Slang Define: What is Manlet? - meaning and definition",
+      "url": "https://slangdefine.org/m/manlet-2430.html"
+    },
+    {
+      "title": "The Definition of a “Manlet”",
+      "url": "https://linguaholic.com/linguablog/manlet-meaning/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 29250,
+      "output": 3073,
+      "estimatedUsd": 0.08923,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 29811,
+      "output": 4215,
+      "estimatedUsd": 0.203544,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 4329,
+      "output": 16,
+      "estimatedUsd": 0.008818,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
