@@ -9,7 +9,7 @@ heroImage: "/blog/dorsal-hump-explained/1.webp"
 heroImageAlt: "Side profile of an adult with dark hair in a loose bun, showing a subtle natural bump on the nose bridge, lit by soft window light against a plain warm-grey wall, wearing a dark crew-neck top"
 tags: ["dorsal hump", "nose", "side profile", "facial features", "styling"]
 readingTime: 9
-related: [facial-dimorphism-explained, maxilla-guide, mens-skincare-routine]
+related: [ricketts-e-line, facial-dimorphism-explained, maxilla-guide]
 faq:
   - q: "Is a dorsal hump a deformity or something wrong with my nose?"
     a: "No. A dorsal hump is a normal variation in the shape of the nasal bridge, made of bone, cartilage or both. Surgical papers use the word deformity, but in everyday terms it is simply a common, usually inherited feature."

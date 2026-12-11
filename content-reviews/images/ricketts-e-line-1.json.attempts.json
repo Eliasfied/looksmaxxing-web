@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A side profile portrait of a young adult with relaxed, gently closed lips, standing in front of a plain light-grey wall with soft window light from one side. The head is level in a natural, straight-ahead posture, with the nose, lips and chin clearly outlined against the background.\",\"alt\":\"Side profile showing the nose, lips and chin used for the Ricketts E-line\",\"purpose\":\"Introduces the three soft-tissue features (nose tip, lips, soft-tissue chin) the E-line connects and compares.\",\"article\":\"ricketts-e-line\",\"position\":1},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A side profile portrait of a young adult with relaxed, gently closed lips, standing in front of a plain light-grey wall with soft window light from one side. The head is level in a natural, straight-ahead posture, with the nose, lips and chin clearly outlined against the background.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Side profile of a young woman with dark hair in a loose bun, wearing a light grey knit sweater and standing against a plain light-grey wall with soft window light from the left, showing the nose, lips and chin outlined in profile with a level head and relaxed lips."
+      }
+    }
+  ]
+}

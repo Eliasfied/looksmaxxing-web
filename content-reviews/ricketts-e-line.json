@@ -1,0 +1,116 @@
+{
+  "slug": "ricketts-e-line",
+  "reviewedAt": "2026-12-11T07:25:51.667Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "Influence of lip protrusion and thickness on the perception of facial profile attractiveness among subjects with different ethnic backgrounds in: The Angle Orthodontist Volume 95: Issue 6 (2025)",
+      "url": "https://angle-orthodontist.kglmeridian.com/view/journals/angl/95/6/article-p656.xml"
+    },
+    {
+      "title": "Quantitative investigation of the esthetic impact of lip prominence in relation to the esthetic line",
+      "url": "https://pocketdentistry.com/quantitative-investigation-of-the-esthetic-impact-of-lip-prominence-in-relation-to-the-esthetic-line/"
+    },
+    {
+      "title": "Comparative Evaluation of Horizontal Lip Position With Ricketts Esthetic Plane in Preschool and School-Going Children of Bankura, West Bengal: A Craniofacial Anthropometric Study",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10973926/"
+    },
+    {
+      "title": "Ricketts' E-line Profile Preferences Among Nigerian Orthodontists, Orthodontic Trainees, and a Young Undergraduate Students' Population",
+      "url": "https://www.ovid.com/jnls/njcp/fulltext/10.4103/njcp.njcp_1873_21~ricketts-e-line-profile-preferences-among-nigerian"
+    },
+    {
+      "title": "Evaluation of Lip Position in Esthetically Pleasing Profiles Using Different Reference Lines: A Photographic Study - Shweta Pandey, Sudhir Kapoor, Sonahita Agarwal, Ivy Shukla, 2021",
+      "url": "https://journals.sagepub.com/doi/10.1177/0301574220960307"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/ricketts-e-line/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Side profile of a young woman with dark hair in a loose bun, wearing a light grey knit sweater and standing against a plain light-grey wall with soft window light from the left, showing the nose, lips and chin outlined in profile with a level head and relaxed lips."
+      }
+    },
+    {
+      "image": "/blog/ricketts-e-line/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Lateral cephalometric X-ray showing a skull, cervical spine and faint soft-tissue profile of the nose, lips and chin, displayed on a backlit lightbox on the wall of a calm orthodontic clinic room with a dental model and plant nearby."
+      }
+    },
+    {
+      "image": "/blog/ricketts-e-line/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "A woman with a dark ponytail, wearing a blue sweater and jeans, stands in profile beside a bright window in a plain room, looking straight ahead, while a smartphone on a small tripod sits on a wooden table a few steps away."
+      }
+    }
+  ],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 22588,
+      "output": 3277,
+      "estimatedUsd": 0.077946,
+      "searches": 2
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 26108,
+      "output": 7830,
+      "estimatedUsd": 0.261032,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8962,
+      "output": 16,
+      "estimatedUsd": 0.018084,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1709,
+      "output": 105,
+      "estimatedUsd": 0.004468,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1749,
+      "output": 108,
+      "estimatedUsd": 0.004578,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1698,
+      "output": 98,
+      "estimatedUsd": 0.004376,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

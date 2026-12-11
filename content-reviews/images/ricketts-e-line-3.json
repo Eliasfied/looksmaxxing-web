@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "85f776a6083359f1cf69d14db1ea25a007b0d7ea6a2246eeb6c75e55a32f22c2",
+  "brief": {
+    "prompt": "A person standing side-on beside a bright window in a simple room, looking straight ahead at eye level, while a smartphone rests on a small tripod on a table at about lip height a few steps away. The scene is evenly lit with a plain wall behind the person.",
+    "alt": "Consistent at-home setup for photographing a side profile",
+    "purpose": "Demonstrates the practical tips: camera at lip height, distance from the subject, natural head position and even side lighting for a fairer profile photo.",
+    "article": "ricketts-e-line",
+    "position": 3
+  },
+  "sha256": "58bc6d317fe0278fdee4b8e5e0746c13397ed7385fe08e87008e1544ef22ca13",
+  "reviewedAt": "2026-12-11T07:25:51.664Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "A woman with a dark ponytail, wearing a blue sweater and jeans, stands in profile beside a bright window in a plain room, looking straight ahead, while a smartphone on a small tripod sits on a wooden table a few steps away."
+  }
+}

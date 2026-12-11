@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A lateral cephalometric dental X-ray of an adult skull and soft-tissue profile, glowing on a backlit lightbox mounted in a calm orthodontic clinic room. The image shows the faint soft-tissue outline of the nose, lips and chin over the skeletal structure, with no markings or text.\",\"alt\":\"Lateral cephalogram on a lightbox, the type of image used for Ricketts E-line analysis\",\"purpose\":\"Shows the clinical side-view X-ray on which the E-line is traditionally drawn, supporting the point that real E-line analysis relies on controlled imaging rather than casual photos.\",\"article\":\"ricketts-e-line\",\"position\":2},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A lateral cephalometric dental X-ray of an adult skull and soft-tissue profile, glowing on a backlit lightbox mounted in a calm orthodontic clinic room. The image shows the faint soft-tissue outline of the nose, lips and chin over the skeletal structure, with no markings or text.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Lateral cephalometric X-ray showing a skull, cervical spine and faint soft-tissue profile of the nose, lips and chin, displayed on a backlit lightbox on the wall of a calm orthodontic clinic room with a dental model and plant nearby."
+      }
+    }
+  ]
+}
