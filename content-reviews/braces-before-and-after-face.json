@@ -1,0 +1,96 @@
+{
+  "slug": "braces-before-and-after-face",
+  "reviewedAt": "2026-12-12T07:22:28.988Z",
+  "draft": true,
+  "review": {
+    "pass": false,
+    "issues": [
+      "Questions to ask your orthodontist / Making the most of your face: jaw surgery appears neutrally via the 'combined surgery' comparison and the 'Talk to a qualified professional before considering this' line. Orthognathic surgery for appearance must be advised against with risks; the section's non-medical-first advice and 'we don't recommend' are present, but the closing caveat reads as a neutral next step."
+    ]
+  },
+  "textRepair": {
+    "status": "rejected",
+    "issues": [
+      "Jaw surgery paragraph: it opens with \"We don't recommend jaw surgery for appearance\" and gives risks. But it follows a comparison that frames surgery as producing larger profile changes, and it never plainly puts non-medical options first in that passage; it only points to later sections. Needs a clearer redirect."
+    ],
+    "review": {
+      "pass": false,
+      "issues": [
+        "Questions to ask your orthodontist / Making the most of your face: jaw surgery appears neutrally via the 'combined surgery' comparison and the 'Talk to a qualified professional before considering this' line. Orthognathic surgery for appearance must be advised against with risks; the section's non-medical-first advice and 'we don't recommend' are present, but the closing caveat reads as a neutral next step."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Impact of orthodontic-induced facial morphology changes on aesthetic evaluation: a retrospective study - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10768126/"
+    },
+    {
+      "title": "Changes in facial profile during orthodontic treatment with extraction of four first premolars - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2923102/"
+    },
+    {
+      "title": "Perceived Effects of Orthognathic Surgery versus Orthodontic Camouflage Treatment of Convex Facial Profile Patients",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10780077/"
+    },
+    {
+      "title": "Effects of orthodontic therapy on the facial profile in long and short vertical facial patterns - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0889540600606601"
+    },
+    {
+      "title": "Does Mewing Actually Reshape Your Jaw?",
+      "url": "https://aaoinfo.org/whats-trending/is-mewing-bad-for-you/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 30066,
+      "output": 3248,
+      "estimatedUsd": 0.092612,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 32977,
+      "output": 8338,
+      "estimatedUsd": 0.298668,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8089,
+      "output": 120,
+      "estimatedUsd": 0.017378,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 8410,
+      "output": 6115,
+      "estimatedUsd": 0.15594,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8145,
+      "output": 146,
+      "estimatedUsd": 0.01775,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
