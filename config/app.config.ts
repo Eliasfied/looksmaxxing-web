@@ -6,6 +6,8 @@ export const appConfig = {
     appUrl: "https://app.aura-looksmaxxing.com",
     marketingUrl: "https://www.aura-looksmaxxing.com",
     supportEmail: "support@aura-looksmaxxing.com",
+    /** The native app exists for Android only; there is no iOS app. */
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.elias.looksmaxxing",
   },
 
   seo: {
@@ -97,3 +99,12 @@ export const appConfig = {
 } as const;
 
 export type AppConfig = typeof appConfig;
+
+/**
+ * The Google Play link, tagged with where it was clicked. Play Console reports
+ * installs by `utm_source` / `utm_medium` from the `referrer` parameter.
+ */
+export function playStoreLink(medium: string) {
+  const referrer = `utm_source=aura-web&utm_medium=${medium}`;
+  return `${appConfig.brand.playStoreUrl}&referrer=${encodeURIComponent(referrer)}`;
+}

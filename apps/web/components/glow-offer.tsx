@@ -8,6 +8,7 @@ import posthog from 'posthog-js'
 import { PurchaseButton, waitForPro } from '@/components/purchase-button'
 import { GLOW, GLOW_DISCOUNT, GLOW_INCLUDES, usd } from '@/lib/glow-offer'
 import { PRO_PLANS } from '@/lib/pro-features'
+import { playStoreLink } from '@/lib/config'
 import { withCheckout } from '@/lib/tool-report'
 import { cn } from '@/lib/utils'
 
@@ -82,6 +83,8 @@ export function GlowBuyButton({
   const router = useRouter()
   const [activating, setActivating] = useState(false)
   const [stuck, setStuck] = useState(false)
+  /** Set when the visitor closes the card checkout without paying, on an Android device. */
+  const [cancelledOnAndroid, setCancelledOnAndroid] = useState(false)
 
   async function activated() {
     setActivating(true)
@@ -114,6 +117,8 @@ export function GlowBuyButton({
           offer="glow_plan"
           variant={variant}
           autoStart={autoCheckout}
+          signInReturnTo={withCheckout(returnTo)}
+          onCancel={() => setCancelledOnAndroid(/Android/i.test(navigator.userAgent))}
           className={ctaClass}
         >
           {cta}
@@ -136,6 +141,27 @@ export function GlowBuyButton({
           )}
         >
           Your payment went through, but the plan is still being activated. Refresh this page in a minute; please do not pay again.
+        </p>
+      )}
+      {/* Card checkout closed on Android: many visitors have no card. The
+          Android app is paid through Google Play instead. */}
+      {cancelledOnAndroid && !stuck && (
+        <p
+          className={cn(
+            'mt-3 text-center text-xs text-white/55',
+            bar && 'absolute bottom-full right-0 mb-3 mt-0 w-[min(22rem,calc(100vw-2rem))] rounded-xl bg-[#14111c] p-3 text-left shadow-xl'
+          )}
+        >
+          No card at hand? Aura is also an Android app, paid through Google Play.{' '}
+          <a
+            href={playStoreLink('checkout_cancel')}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => posthog.capture('play_store_clicked', { placement, variant: variant ?? null, trigger: 'checkout_cancelled' })}
+            className="font-semibold text-fuchsia-300 hover:text-fuchsia-200"
+          >
+            Get it on Google Play
+          </a>
         </p>
       )}
     </div>

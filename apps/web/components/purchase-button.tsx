@@ -23,6 +23,14 @@ interface PurchaseButtonProps {
   variant?: string
   /** Open the checkout once on mount: the visitor already clicked buy before signing up. */
   autoStart?: boolean
+  /**
+   * Where to come back to after signing in again, already marked for checkout.
+   * Used when the page thinks the visitor is signed in but the browser has lost
+   * the Firebase session: they log in and the checkout opens by itself.
+   */
+  signInReturnTo?: string
+  /** The visitor closed the checkout without paying. */
+  onCancel?: () => void
 }
 
 function SuccessModal({ productName, onClose }: { productName: string; onClose: () => void }) {
@@ -87,7 +95,9 @@ export function PurchaseButton({
   placement,
   offer,
   variant,
-  autoStart = false
+  autoStart = false,
+  signInReturnTo,
+  onCancel
 }: PurchaseButtonProps) {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -104,7 +114,18 @@ export function PurchaseButton({
     try {
       await auth.authStateReady()
       const user = auth.currentUser
-      if (!user) throw new Error('Not logged in')
+      if (!user) {
+        // The server session says signed in, the browser has no Firebase user
+        // (cleared storage, another browser). Retrying cannot work, so send the
+        // visitor to log in and let the checkout open again on the way back.
+        posthog.capture('checkout_failed', { ...props, reason: 'not_logged_in' })
+        if (signInReturnTo) {
+          router.push(`/login?next=${encodeURIComponent(signInReturnTo)}`)
+        } else {
+          setError('Your session has expired. Please log in again.')
+        }
+        return
+      }
       // The RevenueCat webhook reports the verified sale under this id, so the
       // browser's anonymous visitor must be linked to it before paying.
       if (posthog.get_distinct_id() !== user.uid) posthog.identify(user.uid)
@@ -125,7 +146,15 @@ export function PurchaseButton({
       }
 
       posthog.capture('checkout_started', { ...props, auto })
-      await purchases.purchase({ rcPackage: pkg })
+      // The visitor just signed up with this address. Without it, the checkout's
+      // first screen asks for an email again; most visitors who opened the
+      // checkout closed it within seconds. Our own activation flow follows, so
+      // RevenueCat's success page is skipped.
+      await purchases.purchase({
+        rcPackage: pkg,
+        ...(user.email && { customerEmail: user.email }),
+        skipSuccessPage: true
+      })
 
       const name = productName ?? pkg.rcBillingProduct.displayName ?? productId
       posthog.capture('purchase_completed', { ...props, product_name: name })
@@ -150,6 +179,7 @@ export function PurchaseButton({
     } catch (err) {
       if (err instanceof PurchasesError && err.errorCode === ErrorCode.UserCancelledError) {
         posthog.capture('checkout_cancelled', props)
+        onCancel?.()
         return
       }
       setError('Something went wrong. Please try again.')

@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PricingSection from '../components/PricingSection.astro';
 import GlowPlanTeaser from '../components/GlowPlanTeaser.astro';
-import { appConfig } from '../lib/config';
+import { appConfig, playStoreLink } from '../lib/config';
 const glowPrice = appConfig.pricing.glowPlan.price.toFixed(2);
 import { toolCatalog, toolHref } from '../../../../config/tool-routing.mjs';
 const appUrl = import.meta.env.PUBLIC_APP_URL ?? 'https://app.aura-looksmaxxing.com';
@@ -16,6 +16,7 @@ const featured = toolCatalog.filter(t => ['ai-face-rating', 'haircut-recommendat
         <p class="mt-6 max-w-xl text-lg text-[#aaa] leading-relaxed">Understand your features, explore haircut ideas and turn your goals into a practical routine. Start with a selfie and your preferences.</p>
         <div class="mt-8 flex flex-wrap gap-4"><a href="/glow-up-plan?source=%2F" data-placement="home-hero" class="btn-gradient rounded-xl px-7 py-4 font-bold">Get my 30-day glow-up plan →</a><a href={toolHref('ai-face-rating', '/', appUrl)} data-tool="ai-face-rating" data-placement="home-hero-free" class="rounded-xl border border-white/15 px-7 py-4 font-bold">Free face preview</a></div>
         <p class="mt-4 text-sm text-[#888]">30-day plan ${glowPrice} once, no subscription · Free preview on your device, no signup</p>
+        <p class="mt-2 text-sm text-[#888]">On Android? <a href={playStoreLink('home_hero')} target="_blank" rel="noopener" class="font-semibold text-fuchsia-300 hover:text-fuchsia-200">Get the Aura app on Google Play →</a></p>
       </div>
       <div class="rounded-3xl border border-white/10 bg-[#100d17] p-7 sm:p-9 shadow-2xl shadow-purple-950/30">
         <div class="flex justify-between text-sm"><span class="font-bold">Aura<span class="text-fuchsia-300">.</span></span><span class="text-[#777]">Report preview example</span></div>
