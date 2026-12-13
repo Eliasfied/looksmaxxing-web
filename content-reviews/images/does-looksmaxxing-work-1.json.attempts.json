@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A young adult man stands at a bright bathroom sink in soft morning window light, looking calmly at his reflection in a round mirror. A few plain unbranded skincare bottles and a folded towel sit neatly on the counter, with a relaxed, everyday mood.\",\"alt\":\"Young man at a bathroom mirror with a simple skincare routine, illustrating whether looksmaxxing works\",\"purpose\":\"Frames the article's core idea that the effective part of looksmaxxing is simple daily grooming and self-care, not extreme methods.\",\"article\":\"does-looksmaxxing-work\",\"position\":1},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A young adult man stands at a bright bathroom sink in soft morning window light, looking calmly at his reflection in a round mirror. A few plain unbranded skincare bottles and a folded towel sit neatly on the counter, with a relaxed, everyday mood.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Young man in a white t-shirt seen from behind at a bright bathroom sink, touching his cheek while looking at his reflection in a round wood-framed mirror, with a few plain skincare bottles, a jar, a folded towel and houseplants nearby."
+      }
+    }
+  ]
+}

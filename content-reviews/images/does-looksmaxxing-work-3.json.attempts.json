@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A barber gives a young woman with short textured hair a haircut in a bright, modern barbershop, seen from a medium side angle. Clean tools rest on a counter and a large mirror reflects the warm, professional setting.\",\"alt\":\"Barber cutting a client's hair as part of a grounded looksmaxxing routine\",\"purpose\":\"Shows the practical-tips advice that a well-chosen haircut is one of the biggest low-risk visible changes.\",\"article\":\"does-looksmaxxing-work\",\"position\":3},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A barber gives a young woman with short textured hair a haircut in a bright, modern barbershop, seen from a medium side angle. Clean tools rest on a counter and a large mirror reflects the warm, professional setting.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "A barber in a black apron and t-shirt uses clippers to trim the short, curly hair of a young woman seated in a cape, in a bright modern barbershop with a large mirror, plants, and neatly arranged tools on the counter."
+      }
+    }
+  ]
+}

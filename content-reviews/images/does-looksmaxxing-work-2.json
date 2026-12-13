@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "e50218b3d82b46fe026c859bdef961dc81e50d66d8dd88ecc876f0e397d5b827",
+  "brief": {
+    "prompt": "A calm, dimly lit bedroom at night with a neatly made bed, a glass of water on the nightstand and a smartphone placed face down on a dresser across the room. Warm low lamp light and blackout curtains create a restful sleep environment.",
+    "alt": "Restful bedroom set up for good sleep with the phone placed away from the bed",
+    "purpose": "Illustrates the sleep and lifestyle basics in the 'what has real support' section as a low-risk, practical habit.",
+    "article": "does-looksmaxxing-work",
+    "position": 2
+  },
+  "sha256": "770c3ea27c63ffc4d36bf0c806ee909cede0cff5e4ad2e48d1b96c07ae399fd7",
+  "reviewedAt": "2026-12-13T05:50:17.815Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Dimly lit bedroom at night with a neatly made bed, a glass of water on a wooden nightstand beside a glowing lamp, dark blackout curtains, and a smartphone lying on the dresser across the room."
+  }
+}

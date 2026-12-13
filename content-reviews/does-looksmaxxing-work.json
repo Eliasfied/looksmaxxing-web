@@ -1,0 +1,159 @@
+{
+  "slug": "does-looksmaxxing-work",
+  "reviewedAt": "2026-12-13T05:50:30.117Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": {
+    "status": "passed",
+    "issues": [
+      "What's risky: surgery, fillers/injectables and prescription drugs get only a short 'we don't recommend' line. It lacks their main risks beyond surgical complications, and does not clearly place non-medical options first at the point of mention. The required advise-against structure is incomplete.",
+      "Sourcing: the article cites Baylor College of Medicine, PBS NewsHour and a British Psychological Society article for specific claims (bone breaking, amphetamine misuse, image-based platforms, a Baylor psychologist's quotes). None of these appear in the supplied evidence or sources, so they are unverifiable attributions.",
+      "Sourcing: the claim that the community receives 6 million unique visitors a month is not supported by the evidence, which truncates the figure to 'receives ...'. The number is unverified."
+    ],
+    "review": {
+      "pass": true,
+      "issues": []
+    }
+  },
+  "sources": [
+    {
+      "title": "When Help Is Harm: Health, Lookism and Self‐Improvement in the Manosphere - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11896937/"
+    },
+    {
+      "title": "Introduction",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.935347/xml/nlm"
+    },
+    {
+      "title": "Facial attractiveness and preference of sexual dimorphism: A comparison across five populations",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10427909/"
+    },
+    {
+      "title": "Looksmaxxing Among Adolescent Boys and Young Men: Increasing Awareness Among Clinicians - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1054139X26003587"
+    },
+    {
+      "title": "The Perils of Looksmaxxing for Young Men",
+      "url": "https://www.psychologytoday.com/us/blog/inside-out-outside-in/202605/the-perils-of-looksmaxxing-for-young-men"
+    },
+    {
+      "title": "How looksmaxxing breeds body dysmorphia - Baylor College of Medicine Blog Network",
+      "url": "https://blogs.bcm.edu/2026/06/04/how-looksmaxxing-breeds-body-dysmorphia/"
+    },
+    {
+      "title": "Looksmaxxing may point to deeper body image issues in young men, mental health expert says",
+      "url": "https://www.pbs.org/newshour/health/looksmaxxing-may-point-to-deeper-body-image-issues-in-young-men-mental-health-expert-says"
+    },
+    {
+      "title": "An algorithmic mirror: The psychological costs of ‘Looksmaxxing’",
+      "url": "https://www.bps.org.uk/psychologist/algorithmic-mirror-psychological-costs-looksmaxxing"
+    },
+    {
+      "title": "Psychology of Looksmaxxing: What Drives It",
+      "url": "https://therapygroupdc.com/therapist-dc-blog/psychology-of-looksmaxxing/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/does-looksmaxxing-work/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Young man in a white t-shirt seen from behind at a bright bathroom sink, touching his cheek while looking at his reflection in a round wood-framed mirror, with a few plain skincare bottles, a jar, a folded towel and houseplants nearby."
+      }
+    },
+    {
+      "image": "/blog/does-looksmaxxing-work/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Dimly lit bedroom at night with a neatly made bed, a glass of water on a wooden nightstand beside a glowing lamp, dark blackout curtains, and a smartphone lying on the dresser across the room."
+      }
+    },
+    {
+      "image": "/blog/does-looksmaxxing-work/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "A barber in a black apron and t-shirt uses clippers to trim the short, curly hair of a young woman seated in a cape, in a bright modern barbershop with a large mirror, plants, and neatly arranged tools on the counter."
+      }
+    }
+  ],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 30436,
+      "output": 3715,
+      "estimatedUsd": 0.098022,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 34202,
+      "output": 10524,
+      "estimatedUsd": 0.347288,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8245,
+      "output": 275,
+      "estimatedUsd": 0.01924,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 9386,
+      "output": 8775,
+      "estimatedUsd": 0.213044,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 9447,
+      "output": 16,
+      "estimatedUsd": 0.019054,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1722,
+      "output": 104,
+      "estimatedUsd": 0.004484,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1702,
+      "output": 92,
+      "estimatedUsd": 0.004324,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1693,
+      "output": 96,
+      "estimatedUsd": 0.004346,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
