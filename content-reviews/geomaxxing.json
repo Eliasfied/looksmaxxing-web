@@ -1,0 +1,79 @@
+{
+  "slug": "geomaxxing",
+  "reviewedAt": "2026-12-14T05:24:19.890Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "Geomaxxing - Incel Wiki",
+      "url": "https://incels.wiki/w/Geomaxxing"
+    },
+    {
+      "title": "What Is Geomaxxing? The Meaning, and What It Measures",
+      "url": "https://geomaxxing.org/what-is-geomaxxing/"
+    },
+    {
+      "title": "The Rise Of ‘Geomaxxing’- OpEd",
+      "url": "https://www.eurasiareview.com/24062026-the-rise-of-geomaxxing-oped/"
+    },
+    {
+      "title": "Urban Dictionary: Geomaxxer",
+      "url": "https://www.urbandictionary.com/define.php?term=Geomaxxer"
+    },
+    {
+      "title": "SEAmaxxing, Geomaxxing, and Travelmaxxing Explained - Loacationmaxxing",
+      "url": "https://www.traditionalbodywork.com/geomaxxing-why-men-look-for-relationships-abroad/"
+    },
+    {
+      "title": "Urban Dictionary: Geomaxxing",
+      "url": "https://www.urbandictionary.com/define.php?term=Geomaxxing"
+    },
+    {
+      "title": "-maxxing",
+      "url": "https://en.wikipedia.org/wiki/-maxxing"
+    },
+    {
+      "title": "Internet influencer Clavicular ditches 'looksmaxxing' trend for different avenue of 'geomaxxing'",
+      "url": "https://www.foxnews.com/outkick-culture/internet-influencer-clavicular-ditches-looksmaxxing-trend-different-avenue-geomaxxing"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 20607,
+      "output": 2619,
+      "estimatedUsd": 0.067404,
+      "searches": 2
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 21631,
+      "output": 3735,
+      "estimatedUsd": 0.161224,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 5159,
+      "output": 16,
+      "estimatedUsd": 0.010478,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
