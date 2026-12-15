@@ -1,0 +1,117 @@
+{
+  "slug": "rate-tier-list",
+  "reviewedAt": "2026-12-15T11:47:51.799Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": {
+    "status": "passed",
+    "issues": [
+      "How it relates to looksmaxxing: Ganson's \"hair-loss prevention\" is presented as benign without naming its medical treatments (minoxidil, finasteride). Wherever such treatments are implied, the draft must advise against them for appearance, state main risks, and put non-medical options first.",
+      "Origin: The Wikipedia source supports only the incelosphere origin, with no verifiable 2010s date in the supplied snippet. Remove \"in the 2010s\" or cite evidence that supports it."
+    ],
+    "review": {
+      "pass": true,
+      "issues": []
+    }
+  },
+  "sources": [
+    {
+      "title": "Looksmaxxing Chart: PSL Tiers from Sub 5 to True Adam, Explained",
+      "url": "https://thefaceanalysis.com/guides/looksmaxxing-chart"
+    },
+    {
+      "title": "Looksmaxing Scale & Chart: Every Tier From Sub5 to True Adam",
+      "url": "https://faceanalysis.io/guides/looksmaxing-scale"
+    },
+    {
+      "title": "Looksmaxxing Chart: Sub5 to Chad Tiers on One Page",
+      "url": "https://www.looksmeter.com/looksmaxxing-chart"
+    },
+    {
+      "title": "PSL Rating Chart: 0-8 Scale Tiers Explained",
+      "url": "https://looksmaxscale.com/psl-rating-chart"
+    },
+    {
+      "title": "Looksmaxxing Chart: Sub 5, LTN, MTN, HTN, Chadlite, Chad, True Adam",
+      "url": "https://thefacereport.com/guides/looksmaxxing-chart"
+    },
+    {
+      "title": "Looksmaxxing Terms: 60 Words Explained (Mog, MTN, HTN)",
+      "url": "https://ailooksmaxing.app/blog/looksmaxxing-terms/"
+    },
+    {
+      "title": "-maxxing",
+      "url": "https://en.wikipedia.org/wiki/-maxxing"
+    },
+    {
+      "title": "Tier list",
+      "url": "https://en.wikipedia.org/wiki/Tier_list"
+    },
+    {
+      "title": "Looksmaxxing Tier List: The Ultimate Guide (Male, Female, Sub5 → Chad Explained) - Looksmaxxing Wiki",
+      "url": "https://looksmaxxingwiki.com/looksmaxxing-tier-list/"
+    },
+    {
+      "title": "Social media trend: Expert weighs in on 'looksmaxxing'",
+      "url": "https://www.cp24.com/news/world/2026/03/14/looksmaxxing-trend-is-worrisome-for-boys-and-men-expert-says/"
+    },
+    {
+      "title": "Looksmaxxing Trend Poses Health Risks for Young Men - Neuroscience News",
+      "url": "https://neurosciencenews.com/looksmaxxing-body-dysmorphia-mental-health-32392/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 31537,
+      "output": 3755,
+      "estimatedUsd": 0.100624,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 34803,
+      "output": 4998,
+      "estimatedUsd": 0.239172,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 6280,
+      "output": 181,
+      "estimatedUsd": 0.01437,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 6938,
+      "output": 3204,
+      "estimatedUsd": 0.091832,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 6278,
+      "output": 16,
+      "estimatedUsd": 0.012716,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
