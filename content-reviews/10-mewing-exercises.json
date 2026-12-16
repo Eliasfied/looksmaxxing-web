@@ -1,0 +1,133 @@
+{
+  "slug": "10-mewing-exercises",
+  "reviewedAt": "2026-12-16T22:30:35.921Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": {
+    "status": "passed",
+    "issues": [
+      "Unverified external link: https://en.wikipedia.org/wiki/Mewing_(orthotropics"
+    ],
+    "review": {
+      "pass": true,
+      "issues": []
+    }
+  },
+  "sources": [
+    {
+      "title": "Does Mewing Actually Reshape Your Jaw?",
+      "url": "https://aaoinfo.org/whats-trending/is-mewing-bad-for-you/"
+    },
+    {
+      "title": "American Association of Orthodontists Warns Against Popular “Mewing” Trend",
+      "url": "https://www.dentistrytoday.com/american-association-of-orthodontists-warns-against-popular-mewing-trend/"
+    },
+    {
+      "title": "Mewing (orthotropics)",
+      "url": "https://en.wikipedia.org/wiki/Mewing_(orthotropics)"
+    },
+    {
+      "title": "The assessment of resting tongue posture in different sagittal skeletal patterns",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6677336/"
+    },
+    {
+      "title": "Effects of mouth breathing on facial skeletal development in children: a systematic review and meta-analysis",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7944632/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/10-mewing-exercises/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Young woman with dark hair in a loose bun sits upright in side profile on a wooden chair beside a bright window, hands resting on her lap, lips gently closed with a calm, neutral expression against a plain light wall."
+      }
+    },
+    {
+      "image": "/blog/10-mewing-exercises/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Woman in a cream knit sweater sits upright at a wooden desk with her laptop raised on an aluminum stand at eye level, head balanced over her shoulders and lips gently closed, in a bright home office with plants, a mug on a coaster, and a framed landscape print."
+      }
+    },
+    {
+      "image": "/blog/10-mewing-exercises/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Smartphone mounted on a black tripod facing an empty wooden stool against a plain neutral wall, with soft daylight from a window, a potted plant and a woven basket, set up for consistent progress photos"
+      }
+    }
+  ],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 30411,
+      "output": 3468,
+      "estimatedUsd": 0.095502,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 33617,
+      "output": 9189,
+      "estimatedUsd": 0.318248,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 9118,
+      "output": 7205,
+      "estimatedUsd": 0.180572,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8883,
+      "output": 16,
+      "estimatedUsd": 0.017926,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1715,
+      "output": 91,
+      "estimatedUsd": 0.00434,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1704,
+      "output": 110,
+      "estimatedUsd": 0.004508,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1704,
+      "output": 88,
+      "estimatedUsd": 0.004288,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

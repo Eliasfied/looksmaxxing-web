@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A woman working at a tidy desk with her laptop raised on a stand to eye level, sitting tall with her head balanced over her shoulders and her mouth relaxed and closed. Medium shot from a three-quarter angle in a bright home office with a plant and a mug on the desk.\",\"alt\":\"Woman at a desk with the laptop at eye level, keeping her head stacked over her shoulders\",\"purpose\":\"Demonstrates cue 7, stacking the head over the shoulders during screen work\",\"article\":\"10-mewing-exercises\",\"position\":2},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A woman working at a tidy desk with her laptop raised on a stand to eye level, sitting tall with her head balanced over her shoulders and her mouth relaxed and closed. Medium shot from a three-quarter angle in a bright home office with a plant and a mug on the desk.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Woman in a cream knit sweater sits upright at a wooden desk with her laptop raised on an aluminum stand at eye level, head balanced over her shoulders and lips gently closed, in a bright home office with plants, a mug on a coaster, and a framed landscape print."
+      }
+    }
+  ]
+}

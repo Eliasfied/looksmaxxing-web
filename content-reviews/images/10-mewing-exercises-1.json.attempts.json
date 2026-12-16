@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A young adult sitting upright on a wooden chair beside a bright window, shown in side profile with relaxed shoulders, lips gently closed and a calm, neutral expression. Soft natural daylight, a plain light-coloured wall behind, a simple uncluttered composition that reads clearly at thumbnail size.\",\"alt\":\"Person in side profile practising relaxed tongue posture, illustrating 10 mewing exercises\",\"purpose\":\"Introduces mewing as a calm resting posture rather than a strenuous workout\",\"article\":\"10-mewing-exercises\",\"position\":1},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A young adult sitting upright on a wooden chair beside a bright window, shown in side profile with relaxed shoulders, lips gently closed and a calm, neutral expression. Soft natural daylight, a plain light-coloured wall behind, a simple uncluttered composition that reads clearly at thumbnail size.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Young woman with dark hair in a loose bun sits upright in side profile on a wooden chair beside a bright window, hands resting on her lap, lips gently closed with a calm, neutral expression against a plain light wall."
+      }
+    }
+  ]
+}

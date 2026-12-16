@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "e4666c33e7fc9afed6c74538095de25e8ca2621219ccbe4a00977a87161a74b3",
+  "brief": {
+    "prompt": "A smartphone mounted on a small tripod facing an empty wooden stool in front of a plain neutral wall, lit by soft, even daylight from a nearby window. Wide still-life shot of a simple, repeatable home setup for consistent progress photos, with no person in the frame.",
+    "alt": "Smartphone on a tripod facing a stool by a window, set up for consistent progress photos",
+    "purpose": "Shows how to control lighting, camera height and distance so progress photos can be compared fairly",
+    "article": "10-mewing-exercises",
+    "position": 3
+  },
+  "sha256": "056fb5402f75ce129c376d942af4c97128e1db29e6815d3a3a8f0d739abc903e",
+  "reviewedAt": "2026-12-16T22:30:35.920Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Smartphone mounted on a black tripod facing an empty wooden stool against a plain neutral wall, with soft daylight from a window, a potted plant and a woven basket, set up for consistent progress photos"
+  }
+}

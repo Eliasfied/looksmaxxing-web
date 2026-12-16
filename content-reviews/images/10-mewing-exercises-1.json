@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "6241a64b8a7a99f69fa61345ce4ba5edb227278838546722ca25c2e95667567f",
+  "brief": {
+    "prompt": "A young adult sitting upright on a wooden chair beside a bright window, shown in side profile with relaxed shoulders, lips gently closed and a calm, neutral expression. Soft natural daylight, a plain light-coloured wall behind, a simple uncluttered composition that reads clearly at thumbnail size.",
+    "alt": "Person in side profile practising relaxed tongue posture, illustrating 10 mewing exercises",
+    "purpose": "Introduces mewing as a calm resting posture rather than a strenuous workout",
+    "article": "10-mewing-exercises",
+    "position": 1
+  },
+  "sha256": "483ea824e7172d7c73fbc26faa7b895b85b141158957511ed4f56cf718d28f4c",
+  "reviewedAt": "2026-12-16T22:30:10.145Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Young woman with dark hair in a loose bun sits upright in side profile on a wooden chair beside a bright window, hands resting on her lap, lips gently closed with a calm, neutral expression against a plain light wall."
+  }
+}

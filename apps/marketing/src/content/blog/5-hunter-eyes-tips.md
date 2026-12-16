@@ -9,7 +9,7 @@ heroImage: "/blog/5-hunter-eyes-tips/1.webp"
 heroImageAlt: "Close-up of a man's eye and brow with dark, dense, fairly straight eyebrow sitting low over a green-grey eye, soft shadow across the upper lid, natural skin texture and light stubble against a neutral grey background"
 tags: ["hunter eyes", "canthal tilt", "eye area", "looksmaxxing", "brow grooming"]
 readingTime: 9
-related: [6-haircuts-for-receding-hairline, 8-jawline-exercises, hunter-eyes-vs-prey-eyes]
+related: [6-haircuts-for-receding-hairline, hunter-eyes-vs-prey-eyes, 8-jawline-exercises]
 faq:
   - q: "Can you actually get hunter eyes naturally?"
     a: "Not in the anatomical sense. Orbital depth, eye shape and the orbital rim are skeletal and don't change in adults without surgery. You can change how your eye area is presented through brow grooming, lighting, camera angle and expression."
