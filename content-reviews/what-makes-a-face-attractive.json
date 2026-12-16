@@ -1,0 +1,127 @@
+{
+  "slug": "what-makes-a-face-attractive",
+  "reviewedAt": "2026-12-16T07:17:42.101Z",
+  "draft": true,
+  "review": {
+    "pass": false,
+    "issues": [
+      "Intro/Short Answer: The intro says one popular claim has \"essentially no support\" and the Short Answer says symmetry gets \"far more attention than its measured effect justifies.\" Evidence is conflicting: Rhodes found symmetry contributes independently, and another study found symmetry positively affects male faces. This overstates the case."
+    ]
+  },
+  "textRepair": {
+    "status": "rejected",
+    "issues": [
+      "Cross-cultures section: attributes to Gillian Rhodes and colleagues a non-Western cross-cultural study, with the authors' biological-basis reading and 'modest' gains. None of the supplied evidence supports this, so it is an unsupported source attribution.",
+      "Symmetry section: attributes to a Japanese-faces study the finding that symmetry and averageness raised male ratings but only averageness mattered for female faces. The supplied evidence does not contain this study, and the FAQ repeats it ('several studies found no effect').",
+      "Symmetry section: claims earlier Rhodes regression work found symmetry contributed after averageness was controlled. The supplied evidence does not support this attribution.",
+      "Skin section: cites an 'editorial in a journal research collection' on yellowness, carotenoids and redness. No such source is supplied or listed, so the attribution is unsupported."
+    ],
+    "review": {
+      "pass": false,
+      "issues": [
+        "Intro/Short Answer: The intro says one popular claim has \"essentially no support\" and the Short Answer says symmetry gets \"far more attention than its measured effect justifies.\" Evidence is conflicting: Rhodes found symmetry contributes independently, and another study found symmetry positively affects male faces. This overstates the case."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Further evidence that averageness and femininity, rather than symmetry and masculinity, predict facial attractiveness judgments",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11828934/"
+    },
+    {
+      "title": "Attractiveness of facial averageness and symmetry in non-western cultures: In search of biologically based standards of beauty - Macquarie University",
+      "url": "https://researchers.mq.edu.au/en/publications/attractiveness-of-facial-averageness-and-symmetry-in-non-western-/"
+    },
+    {
+      "title": "(PDF) Attractiveness of Facial Averageness and Symmetry in Non-Western Cultures: In Search of Biologically Based Standards of Beauty",
+      "url": "https://www.researchgate.net/publication/11911000_Attractiveness_of_Facial_Averageness_and_Symmetry_in_Non-Western_Cultures_In_Search_of_Biologically_Based_Standards_of_Beauty"
+    },
+    {
+      "title": "Facial attractiveness: evolutionary based research - PMC - NIH",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3130383/"
+    },
+    {
+      "title": "Averageness or symmetry: Which is more important for facial attractiveness? - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0001691809000407"
+    },
+    {
+      "title": "Facial Asymmetry and Emotional Expression",
+      "url": "https://arxiv.org/pdf/1111.4676"
+    },
+    {
+      "title": "Facial attractiveness and preference of sexual dimorphism: A comparison across five populations",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10427909/"
+    },
+    {
+      "title": "The Effect of Target Sex, Sexual Dimorphism, and Facial Attractiveness on Perceptions of Target Attractiveness and Trustworthiness",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6002689/"
+    },
+    {
+      "title": "Editorial: Perceptions of People: Cues to Underlying Physiology and Psychology",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7156615/"
+    },
+    {
+      "title": "Cosmetics Alter Biologically-Based Factors of Beauty: Evidence from Facial Contrast - Alex L. Jones, Richard Russell, Robert Ward, 2015",
+      "url": "https://doi.org/10.1177/147470491501300113"
+    },
+    {
+      "title": "The golden ratio—dispelling the myth",
+      "url": "https://link.springer.com/article/10.1186/s40902-024-00411-2"
+    },
+    {
+      "title": "The Golden Ratio Test For Beauty Is Completely Bogus. An Expert Explains Why : ScienceAlert",
+      "url": "https://www.sciencealert.com/expert-explains-why-the-golden-ratio-test-for-beauty-is-completely-bogus"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 30215,
+      "output": 3561,
+      "estimatedUsd": 0.09604,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 33725,
+      "output": 8542,
+      "estimatedUsd": 0.30574,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 7712,
+      "output": 301,
+      "estimatedUsd": 0.018434,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 8668,
+      "output": 7630,
+      "estimatedUsd": 0.187272,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 9812,
+      "output": 126,
+      "estimatedUsd": 0.020884,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "savedAt": "2026-12-16T07:17:42.100Z",
+  "page": {
+    "slug": "what-makes-a-face-attractive",
+    "cluster": "attraction-science",
+    "page_type": "blog",
+    "phase": 4,
+    "keywords": [
+      {
+        "keyword": "what makes a face attractive",
+        "volume": 320,
+        "sd": 5
+      }
+    ],
+    "primary_keyword": "what makes a face attractive",
+    "primary_volume": 320,
+    "primary_sd": 5
+  },
+  "data": {
+    "_research": {
+      "sources": [
+        {
+          "title": "Further evidence that averageness and femininity, rather than symmetry and masculinity, predict facial attractiveness judgments",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11828934/",
+          "evidence": "Linear mixed effects models showed that facial attractiveness was significantly predicted by averageness in male and female faces and femininity in fe..."
+        },
+        {
+          "title": "Attractiveness of facial averageness and symmetry in non-western cultures: In search of biologically based standards of beauty - Macquarie University",
+          "url": "https://researchers.mq.edu.au/en/publications/attractiveness-of-facial-averageness-and-symmetry-in-non-western-/",
+          "evidence": "These findings show that preferences for facial averageness and symmetry are not restricted to Western cultures, consistent with the view that they ar..."
+        },
+        {
+          "title": "(PDF) Attractiveness of Facial Averageness and Symmetry in Non-Western Cultures: In Search of Biologically Based Standards of Beauty",
+          "url": "https://www.researchgate.net/publication/11911000_Attractiveness_of_Facial_Averageness_and_Symmetry_in_Non-Western_Cultures_In_Search_of_Biologically_Based_Standards_of_Beauty",
+          "evidence": "attract iveness with increasing lev els of averageness and symmetry are modest, but\n\nThere was no interaction b etween averageness and symmetry (F51),..."
+        },
+        {
+          "title": "Facial attractiveness: evolutionary based research - PMC - NIH",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3130383/",
+          "evidence": "Indeed, by comparing preferences for averageness when the effects of symmetry were controlled for and were not controlled for, Jones *et al*. [66] dem... Secondary sexual characteristics in faces\n\nSkin health and colour\n\n[43] found that apparent health of facial skin is positively correlated with rating... Taken together, these studies suggest that information on attractiveness and health is available from surface skin and that facial attractiveness is n..."
+        },
+        {
+          "title": "Averageness or symmetry: Which is more important for facial attractiveness? - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0001691809000407",
+          "evidence": "For male faces, both symmetry and averageness affected attractiveness ratings positively , and there was no difference between the effects of averagen..."
+        },
+        {
+          "title": "Facial Asymmetry and Emotional Expression",
+          "url": "https://arxiv.org/pdf/1111.4676",
+          "evidence": "However, (Rhodes et al., 1999b) have used regression analyses to show that symmetry contributes to attractiveness even when the effects of averageness..."
+        },
+        {
+          "title": "Facial attractiveness and preference of sexual dimorphism: A comparison across five populations",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10427909/",
+          "evidence": "The association between perceived sexual dimorphism and attractiveness is thus potentially universal only for women.  Morphological averageness and sexual dimorphism are not good predictors of perceived attractiveness.\n\n"
+        },
+        {
+          "title": "The Effect of Target Sex, Sexual Dimorphism, and Facial Attractiveness on Perceptions of Target Attractiveness and Trustworthiness",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6002689/",
+          "evidence": "However, the relationship between sexual dimorphism and male facial attractiveness remains ambiguous ([40]; [23]; [25]).\n\n"
+        },
+        {
+          "title": "Editorial: Perceptions of People: Cues to Underlying Physiology and Psychology",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7156615/",
+          "evidence": "Across cultures and ethnicities, skin yellowness (which indicates the presence antioxidant carotenoids), and to a lesser extent skin redness (an indic..."
+        },
+        {
+          "title": "Cosmetics Alter Biologically-Based Factors of Beauty: Evidence from Facial Contrast - Alex L. Jones, Richard Russell, Robert Ward, 2015",
+          "url": "https://doi.org/10.1177/147470491501300113",
+          "evidence": "Facial contrast is a known cue to sexual dimorphism and youth, and cosmetics exaggerate sexual dimorphisms in facial contrast.\n\n Female faces have higher facial contrast on average than males due to female skin being lighter than male skin, though female features are not lighter..."
+        },
+        {
+          "title": "The golden ratio—dispelling the myth",
+          "url": "https://link.springer.com/article/10.1186/s40902-024-00411-2",
+          "evidence": "Short conclusions **There is no convincing evidence that the golden ratio is linked to idealized human proportions or facial beauty**.\n\n Admirers and supporters of the golden ratio begin with the ratio in mind, then attempt to prove its existence in the attractive human face.\n\n"
+        },
+        {
+          "title": "The Golden Ratio Test For Beauty Is Completely Bogus. An Expert Explains Why : ScienceAlert",
+          "url": "https://www.sciencealert.com/expert-explains-why-the-golden-ratio-test-for-beauty-is-completely-bogus",
+          "evidence": "## The Golden Ratio test debunked\nIn order to study \"attractive\" faces, Marquardt measured the facial proportions of movie actors and models.\n\n"
+        },
+        {
+          "title": "1 Distinctiveness and femininity, rather than",
+          "url": "https://dspace.stir.ac.uk/bitstream/1893/35636/1/Kleisner%20et%20al%20EvolHumBehav_final%20accepted%20version.pdf",
+          "evidence": "the perception of attractiveness in both sexes and that this association is stable across all studied\n\nface – such as skin texture and color, facial s..."
+        }
+      ]
+    },
+    "_draft": true,
+    "_review": {
+      "pass": false,
+      "issues": [
+        "Intro/Short Answer: The intro says one popular claim has \"essentially no support\" and the Short Answer says symmetry gets \"far more attention than its measured effect justifies.\" Evidence is conflicting: Rhodes found symmetry contributes independently, and another study found symmetry positively affects male faces. This overstates the case."
+      ]
+    },
+    "_imageReviews": [],
+    "_imageFailures": [],
+    "_textRepair": {
+      "original": {
+        "title": "What Makes a Face Attractive? What Studies Show",
+        "description": "What makes a face attractive? See what studies support on averageness, symmetry, skin and the golden ratio, plus practical grooming tips grounded in research.",
+        "h1_displayed": "What Makes a Face Attractive: The Research, Minus the Myths",
+        "reading_time": 9,
+        "tags": [
+          "attraction science",
+          "facial attractiveness",
+          "skin",
+          "grooming",
+          "golden ratio"
+        ],
+        "body_markdown": "Ask what makes a face attractive and you'll hear confident answers: symmetry, a sharp jawline, the golden ratio. The peer-reviewed literature is messier. Some popular claims hold up, some barely register in controlled studies, and one has essentially no support.\n\nThis guide sorts the findings into what's well supported, what's contested and what's myth. Then it covers what you can actually change.\n\n## The Short Answer\n\nThere is no single formula. Across studies, the most consistent cues are:\n\n- **Averageness**, meaning how close a face's shape sits to the typical face of a population\n- **Healthy-looking skin**, including even skin colour\n- **Sex-typical features**, which matter more clearly for female faces than for male faces\n\nSymmetry gets far more attention than its measured effect justifies. The golden ratio doesn't hold up when it's tested properly.\n\nOne caveat runs through all of this. The effects are real but modest, and they come from people rating photographs, usually with neutral expressions. That's a narrow slice of how faces are judged in everyday life.\n\n## Averageness: The Most Consistent Finding\n\n*Averageness* sounds like an insult, but in face research it's a technical term. It describes how close a face's shape is to the mathematical average of many faces. Its opposite is *distinctiveness*.\n\nIt's also the cue with the strongest track record. In a [study published in Scientific Reports](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11828934/), averageness significantly predicted attractiveness ratings for both male and female faces. Symmetry did not.\n\n### Why \"Average\" Doesn't Mean Plain\n\nAn average face shape isn't a forgettable face. Averageness is about proportions sitting within the typical range, with no single feature pulling far away from the population norm. Two people can both have fairly average face shapes and look nothing alike, because of skin, hair, colouring, expression and grooming.\n\nIt also doesn't mean blandness wins. Averageness is one input among several, and its measured effects are modest.\n\n### Does It Hold Across Cultures?\n\nPartly. Gillian Rhodes and colleagues tested whether people in non-Western cultures also prefer averageness and symmetry, and found that they do. The authors read this as consistent with a biological basis for those preferences. They also noted that the gains in attractiveness from higher averageness and symmetry were modest.\n\nOther work complicates the picture. A study comparing [five populations across different continents](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10427909/) concluded that measured averageness and measured sexual dimorphism were not good predictors of perceived attractiveness. The honest summary is that averageness is the best-supported shape cue, but it isn't a universal law.\n\n## Symmetry: Smaller Than Its Reputation\n\nSymmetry is the most repeated claim in beauty content, so its actual record is surprising.\n\nWhen researchers separated symmetry from averageness, symmetry's contribution shrank. A review of evolutionary face research describes work by Jones and colleagues showing that symmetry added very little to the attractiveness of average faces once it was controlled for.\n\nThe results also differ by sex. A study of Japanese faces found that both symmetry and averageness raised ratings of male faces, while only averageness mattered for female faces. The authors described these effects as not large.\n\nThe debate isn't closed. Earlier regression work by Rhodes and colleagues found that symmetry contributed to attractiveness even after averageness was accounted for. The fair reading is that symmetry is a minor factor at most. It isn't the master key that viral face-rating videos claim.\n\nThis matters in practice. Nearly every face has small left-right differences. They're normal, and in controlled studies they don't carry the weight people often give them in the mirror.\n\n## Masculinity and Femininity: It Depends Who Is Looking\n\n*Sexual dimorphism* means the average differences between male and female faces. Masculine traits include heavier brow ridges and a more prominent jaw. Feminine traits include fuller lips and smoother skin.\n\nFor **female faces**, the evidence is fairly consistent. The Scientific Reports study found femininity predicted attractiveness. The five-population study found that the link between *perceived* sexual dimorphism and attractiveness was potentially universal only for women.\n\nFor **male faces**, it's genuinely unclear. The same Scientific Reports study found masculinity did not predict attractiveness in male faces. A separate paper on sexual dimorphism describes the relationship between masculinity and male attractiveness as ambiguous.\n\nThere's also a distinction that popular content usually skips. How masculine or feminine a face *measures* on facial landmarks isn't the same as how masculine or feminine it *looks* to a viewer. The five-population researchers found these two measures relate to attractiveness differently. So a jaw that's statistically wide doesn't automatically read as attractive.\n\nIf you've absorbed the idea that a hyper-masculine jaw is the universal ideal for men, the data doesn't back it up.\n\n## Skin: The Cue That Changes Week to Week\n\nBone structure gets the attention, but skin carries real signal, and it's the part of the picture that moves.\n\nThe evolutionary review linked above reports two findings:\n\n- Apparent skin health correlated positively with ratings of male facial attractiveness.\n- More even skin colour was positively related to attractiveness.\n\nThe review's authors make a point worth repeating. Because skin texture and colour can vary over weeks or even days, facial attractiveness doesn't depend only on traits that barely change in adulthood.\n\nColour plays a role too. An editorial in a journal research collection notes that people across cultures and ethnicities perceive skin yellowness as a sign of physical health. That yellowness reflects antioxidant pigments called carotenoids. Skin redness, a marker of blood flow, is seen the same way to a lesser extent.\n\n{{IMAGE_2}}\n\n### Facial Contrast and Makeup\n\n*Facial contrast* is the difference in lightness between the features, meaning the eyes, brows and lips, and the surrounding skin. Research by Jones, Russell and Ward describes facial contrast as a known cue to sexual dimorphism and youth.\n\nFemale faces have higher facial contrast on average than male faces, because female skin tends to be lighter. The features themselves aren't lighter. The same researchers found that cosmetics exaggerate this difference in contrast. That is one concrete reason defined brows, eyeliner and lip colour change how a face reads.\n\nWhether you wear makeup, and how much, is a personal choice. The finding simply explains part of why it changes how a face reads.\n\n## The Golden Ratio Myth\n\nThe golden ratio, roughly 1.618, is a real mathematical constant. The claim that beautiful faces follow it is not supported.\n\nA [peer-reviewed review of the golden ratio](https://link.springer.com/article/10.1186/s40902-024-00411-2) concludes there's no convincing evidence linking it to idealized human proportions or facial beauty. It also names the core flaw in much of the supporting work. Advocates start with the ratio in mind and then look for it in attractive faces.\n\nThe best-known version, a \"beauty mask\" built on golden proportions, was based on measurements of movie actors and models. That's a narrow, hand-picked sample.\n\nIf an app or video scores your face on golden ratio fit, it's scoring against a template with no solid evidence behind it.\n\n## What the Research Can't Tell You\n\nIt's worth being clear about the limits before acting on any of this.\n\n- **Effects are modest.** Even the best-supported cues explain only part of why one face gets rated above another.\n- **Studies use still photos.** Most rating studies show neutral expressions in controlled lighting. Real attraction involves movement, voice and expression.\n- **Results conflict.** As the five-population study shows, findings in one sample don't always repeat in another.\n- **Ratings aren't identity.** A group's average rating of a photo isn't a measure of a person's worth or their dating prospects.\n\nOnline looksmaxxing communities sort people into informal tiers such as HTN (high-tier normie), MTN (mid-tier normie) and LTN (low-tier normie). These are community slang labels, not scientific or anatomical categories, and no study validates them.\n\n{{IMAGE_3}}\n\n## Practical Tips: Working With What You Can Change\n\nThe research points to a useful split. Bone structure is mostly fixed in adulthood. Skin, grooming and presentation are not. The steps below are **editorial suggestions** based on that split, not outcomes measured in the studies above.\n\n1. **Keep your skin routine simple and consistent.** A gentle cleanser, a moisturizer and daily sunscreen are a sensible baseline. Persistent acne, irritation or unusual changes are worth taking to a dermatologist.\n2. **Groom for definition.** The features that drive facial contrast are brows, eyes and lips. Tidy brows that keep their natural shape and a neat beard line, if you have one, sharpen those areas without changing your face.\n3. **Choose a hairstyle that frames your face.** Hair changes how proportions read at a glance. Ask a stylist about length and volume around your face shape, and bring a reference photo.\n4. **Use makeup deliberately, if you wear it.** Knowing that cosmetics increase facial contrast lets you choose where to add definition, whether that's a soft everyday look or a bolder one. Your preferences set the direction.\n5. **Stop measuring yourself against ratios.** Golden ratio templates and symmetry overlays focus attention on the cues with the weakest evidence.\n6. **Judge yourself in fair light.** Harsh overhead light exaggerates texture and shadows. Assess your skin and grooming in soft, even daylight at eye level, with a relaxed expression.\n7. **Get a structured outside view.** If you want to see your features laid out clearly, Aura's [AI Face Analysis](https://app.aura-looksmaxxing.com/tools/ai-face-rating?source=%2Fblog%2Fwhat-makes-a-face-attractive) gives you a facial profile, a feature breakdown and personal styling suggestions. A preview of face shape, symmetry, canthal tilt and eye shape runs in your browser at no cost, without uploading your photo. The full AI report is part of the one-time 30-Day Glow-Up Plan. Treat any score as a subjective, photo-based estimate rather than a measurement of attractiveness, and given the research above, read the symmetry result as one minor detail.\n\nThe practical upshot is straightforward. Focus on the visible, changeable cues the research actually supports, and ignore the myths that keep people stuck on fixed traits.",
+        "image_prompts": [
+          {
+            "prompt": "A head-and-shoulders portrait of a man in his late twenties with clear, even skin and a neatly trimmed short beard, sitting beside a large window in soft natural daylight. His expression is relaxed and neutral, the background is a plain warm-grey wall, and the composition is simple and centered so it reads clearly at thumbnail size.",
+            "alt": "Man in soft window light illustrating what makes a face attractive",
+            "purpose": "Introduces the topic with a real-looking face in fair, even lighting, matching the article's point that skin and presentation shape how a face reads."
+          },
+          {
+            "prompt": "A tidy bathroom counter in soft morning light holding three plain, unlabeled skincare containers: a pump bottle of cleanser, a white jar of moisturizer and a slim tube of sunscreen, next to a folded white towel. The scene is clean and minimal, with a pale stone countertop and a softly blurred tiled wall behind.",
+            "alt": "Simple skincare routine items on a bathroom counter",
+            "purpose": "Supports the skin section by showing a simple, consistent routine, since skin texture and evenness are the attractiveness cues that change week to week."
+          },
+          {
+            "prompt": "A three-quarter view portrait of a woman in her thirties standing in open shade outdoors, wearing soft, defined makeup with shaped natural brows, subtle eyeliner and a muted rose lip colour. Her skin looks natural and even, her hair is loosely pulled back, and the background is a softly blurred green park.",
+            "alt": "Woman with soft defined makeup showing facial contrast in daylight",
+            "purpose": "Illustrates facial contrast, showing how definition at the brows, eyes and lips increases the contrast between features and skin, the effect cosmetics exaggerate."
+          }
+        ],
+        "faq": [
+          {
+            "q": "What makes a face attractive according to science?",
+            "a": "The most consistent finding is averageness, meaning a face shape close to the population's typical proportions. Healthy-looking, evenly coloured skin also matters, and femininity predicts attractiveness in female faces. Effects are modest, and no single feature or formula determines attractiveness."
+          },
+          {
+            "q": "Is facial symmetry the key to attractiveness?",
+            "a": "No. When researchers separated symmetry from averageness, symmetry added little, and several studies found no effect at all for female faces. Small left-right differences are normal in nearly every face."
+          },
+          {
+            "q": "Does the golden ratio determine facial beauty?",
+            "a": "No. A peer-reviewed review found no convincing evidence linking the golden ratio to facial beauty. Much of the supporting work started with the ratio in mind and then looked for it in faces it had already chosen."
+          },
+          {
+            "q": "Are masculine features always more attractive in men?",
+            "a": "The evidence doesn't show that. Studies on masculinity and male attractiveness disagree, and one recent study found that masculinity did not predict ratings of male faces. How masculine a face measures also differs from how masculine it looks to viewers."
+          },
+          {
+            "q": "What parts of facial attractiveness can I change?",
+            "a": "Skin texture and evenness can shift over weeks, and grooming, hairstyle and makeup change how features read. Bone structure is largely fixed in adulthood, so the practical focus is on skin, grooming and presentation."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Further evidence that averageness and femininity, rather than symmetry and masculinity, predict facial attractiveness judgments",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11828934/"
+          },
+          {
+            "title": "Facial attractiveness: evolutionary based research - PMC - NIH",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3130383/"
+          },
+          {
+            "title": "Facial attractiveness and preference of sexual dimorphism: A comparison across five populations",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10427909/"
+          },
+          {
+            "title": "The golden ratio—dispelling the myth",
+            "url": "https://link.springer.com/article/10.1186/s40902-024-00411-2"
+          },
+          {
+            "title": "Cosmetics Alter Biologically-Based Factors of Beauty: Evidence from Facial Contrast - Alex L. Jones, Richard Russell, Robert Ward, 2015",
+            "url": "https://doi.org/10.1177/147470491501300113"
+          }
+        ],
+        "tool_slug": "ai-face-rating",
+        "audience": "everyone",
+        "_research": {
+          "sources": [
+            {
+              "title": "Further evidence that averageness and femininity, rather than symmetry and masculinity, predict facial attractiveness judgments",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11828934/",
+              "evidence": "Linear mixed effects models showed that facial attractiveness was significantly predicted by averageness in male and female faces and femininity in fe..."
+            },
+            {
+              "title": "Attractiveness of facial averageness and symmetry in non-western cultures: In search of biologically based standards of beauty - Macquarie University",
+              "url": "https://researchers.mq.edu.au/en/publications/attractiveness-of-facial-averageness-and-symmetry-in-non-western-/",
+              "evidence": "These findings show that preferences for facial averageness and symmetry are not restricted to Western cultures, consistent with the view that they ar..."
+            },
+            {
+              "title": "(PDF) Attractiveness of Facial Averageness and Symmetry in Non-Western Cultures: In Search of Biologically Based Standards of Beauty",
+              "url": "https://www.researchgate.net/publication/11911000_Attractiveness_of_Facial_Averageness_and_Symmetry_in_Non-Western_Cultures_In_Search_of_Biologically_Based_Standards_of_Beauty",
+              "evidence": "attract iveness with increasing lev els of averageness and symmetry are modest, but\n\nThere was no interaction b etween averageness and symmetry (F51),..."
+            },
+            {
+              "title": "Facial attractiveness: evolutionary based research - PMC - NIH",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3130383/",
+              "evidence": "Indeed, by comparing preferences for averageness when the effects of symmetry were controlled for and were not controlled for, Jones *et al*. [66] dem... Secondary sexual characteristics in faces\n\nSkin health and colour\n\n[43] found that apparent health of facial skin is positively correlated with rating... Taken together, these studies suggest that information on attractiveness and health is available from surface skin and that facial attractiveness is n..."
+            },
+            {
+              "title": "Averageness or symmetry: Which is more important for facial attractiveness? - ScienceDirect",
+              "url": "https://www.sciencedirect.com/science/article/abs/pii/S0001691809000407",
+              "evidence": "For male faces, both symmetry and averageness affected attractiveness ratings positively , and there was no difference between the effects of averagen..."
+            },
+            {
+              "title": "Facial Asymmetry and Emotional Expression",
+              "url": "https://arxiv.org/pdf/1111.4676",
+              "evidence": "However, (Rhodes et al., 1999b) have used regression analyses to show that symmetry contributes to attractiveness even when the effects of averageness..."
+            },
+            {
+              "title": "Facial attractiveness and preference of sexual dimorphism: A comparison across five populations",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10427909/",
+              "evidence": "The association between perceived sexual dimorphism and attractiveness is thus potentially universal only for women.  Morphological averageness and sexual dimorphism are not good predictors of perceived attractiveness.\n\n"
+            },
+            {
+              "title": "The Effect of Target Sex, Sexual Dimorphism, and Facial Attractiveness on Perceptions of Target Attractiveness and Trustworthiness",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6002689/",
+              "evidence": "However, the relationship between sexual dimorphism and male facial attractiveness remains ambiguous ([40]; [23]; [25]).\n\n"
+            },
+            {
+              "title": "Editorial: Perceptions of People: Cues to Underlying Physiology and Psychology",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7156615/",
+              "evidence": "Across cultures and ethnicities, skin yellowness (which indicates the presence antioxidant carotenoids), and to a lesser extent skin redness (an indic..."
+            },
+            {
+              "title": "Cosmetics Alter Biologically-Based Factors of Beauty: Evidence from Facial Contrast - Alex L. Jones, Richard Russell, Robert Ward, 2015",
+              "url": "https://doi.org/10.1177/147470491501300113",
+              "evidence": "Facial contrast is a known cue to sexual dimorphism and youth, and cosmetics exaggerate sexual dimorphisms in facial contrast.\n\n Female faces have higher facial contrast on average than males due to female skin being lighter than male skin, though female features are not lighter..."
+            },
+            {
+              "title": "The golden ratio—dispelling the myth",
+              "url": "https://link.springer.com/article/10.1186/s40902-024-00411-2",
+              "evidence": "Short conclusions **There is no convincing evidence that the golden ratio is linked to idealized human proportions or facial beauty**.\n\n Admirers and supporters of the golden ratio begin with the ratio in mind, then attempt to prove its existence in the attractive human face.\n\n"
+            },
+            {
+              "title": "The Golden Ratio Test For Beauty Is Completely Bogus. An Expert Explains Why : ScienceAlert",
+              "url": "https://www.sciencealert.com/expert-explains-why-the-golden-ratio-test-for-beauty-is-completely-bogus",
+              "evidence": "## The Golden Ratio test debunked\nIn order to study \"attractive\" faces, Marquardt measured the facial proportions of movie actors and models.\n\n"
+            },
+            {
+              "title": "1 Distinctiveness and femininity, rather than",
+              "url": "https://dspace.stir.ac.uk/bitstream/1893/35636/1/Kleisner%20et%20al%20EvolHumBehav_final%20accepted%20version.pdf",
+              "evidence": "the perception of attractiveness in both sexes and that this association is stable across all studied\n\nface – such as skin texture and color, facial s..."
+            }
+          ]
+        },
+        "_draft": true,
+        "_review": {
+          "pass": false,
+          "issues": [
+            "Editorial review pending."
+          ]
+        },
+        "_imageReviews": [],
+        "_imageFailures": []
+      },
+      "issues": [
+        "Cross-cultures section: attributes to Gillian Rhodes and colleagues a non-Western cross-cultural study, with the authors' biological-basis reading and 'modest' gains. None of the supplied evidence supports this, so it is an unsupported source attribution.",
+        "Symmetry section: attributes to a Japanese-faces study the finding that symmetry and averageness raised male ratings but only averageness mattered for female faces. The supplied evidence does not contain this study, and the FAQ repeats it ('several studies found no effect').",
+        "Symmetry section: claims earlier Rhodes regression work found symmetry contributed after averageness was controlled. The supplied evidence does not support this attribution.",
+        "Skin section: cites an 'editorial in a journal research collection' on yellowness, carotenoids and redness. No such source is supplied or listed, so the attribution is unsupported."
+      ],
+      "status": "rejected",
+      "review": {
+        "pass": false,
+        "issues": [
+          "Intro/Short Answer: The intro says one popular claim has \"essentially no support\" and the Short Answer says symmetry gets \"far more attention than its measured effect justifies.\" Evidence is conflicting: Rhodes found symmetry contributes independently, and another study found symmetry positively affects male faces. This overstates the case."
+        ]
+      }
+    },
+    "title": "What Makes a Face Attractive? What Studies Show",
+    "description": "What makes a face attractive? See what studies support on averageness, symmetry, skin and the golden ratio, plus practical grooming tips grounded in research.",
+    "h1_displayed": "What Makes a Face Attractive: The Research, Minus the Myths",
+    "reading_time": 9,
+    "tags": [
+      "attraction science",
+      "facial attractiveness",
+      "skin",
+      "grooming",
+      "golden ratio"
+    ],
+    "body_markdown": "Ask what makes a face attractive and you'll hear confident answers: symmetry, a sharp jawline, the golden ratio. The peer-reviewed literature is messier. Some popular claims hold up, some barely register in controlled studies, and one has essentially no support.\n\nThis guide sorts the findings into what's well supported, what's contested and what's myth. Then it covers what you can actually change.\n\n## The Short Answer\n\nThere is no single formula. Across studies, the most consistent cues are:\n\n- **Averageness**, meaning how close a face's shape sits to the typical face of a population\n- **Healthy-looking skin**, including even skin colour\n- **Sex-typical features**, which matter more clearly for female faces than for male faces\n\nSymmetry gets far more attention than its measured effect justifies. The golden ratio doesn't hold up when it's tested properly.\n\nOne caveat runs through all of this. The effects are real but modest, and they come from people rating photographs, usually with neutral expressions. That's a narrow slice of how faces are judged in everyday life.\n\n## Averageness: The Most Consistent Finding\n\n*Averageness* sounds like an insult, but in face research it's a technical term. It describes how close a face's shape is to the mathematical average of many faces. Its opposite is *distinctiveness*.\n\nIt's also the cue with the strongest track record. In a [study published in Scientific Reports](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11828934/), averageness significantly predicted attractiveness ratings for both male and female faces. Symmetry did not.\n\n### Why \"Average\" Doesn't Mean Plain\n\nAn average face shape isn't a forgettable face. Averageness is about proportions sitting within the typical range, with no single feature pulling far away from the population norm. Two people can both have fairly average face shapes and look nothing alike, because of skin, hair, colouring, expression and grooming.\n\nIt also doesn't mean blandness wins. Averageness is one input among several, and its measured effects are modest.\n\n### Does It Hold Across Cultures?\n\nPartly. A [study of facial averageness and symmetry in non-Western cultures](https://researchers.mq.edu.au/en/publications/attractiveness-of-facial-averageness-and-symmetry-in-non-western-/) found that preferences for both are not restricted to Western cultures. The authors read this as consistent with a biological basis for those preferences. They also noted that the [gains in attractiveness from higher averageness and symmetry were modest](https://www.researchgate.net/publication/11911000_Attractiveness_of_Facial_Averageness_and_Symmetry_in_Non-Western_Cultures_In_Search_of_Biologically_Based_Standards_of_Beauty).\n\nOther work complicates the picture. A study comparing [five populations across different continents](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10427909/) concluded that measured averageness and measured sexual dimorphism were not good predictors of perceived attractiveness. The honest summary is that averageness is the best-supported shape cue, but it isn't a universal law.\n\n## Symmetry: Smaller Than Its Reputation\n\nSymmetry is the most repeated claim in beauty content, so its actual record is surprising.\n\nThe two cues are hard to separate, because more average faces also tend to be more symmetrical. A [review of evolutionary face research](https://pmc.ncbi.nlm.nih.gov/articles/PMC3130383/) describes work by Jones and colleagues that compared preferences for averageness with and without controlling for symmetry, to tease the two apart. And in the Scientific Reports study above, symmetry did not predict attractiveness once averageness was in the model.\n\nThe results also differ between studies. One study comparing [averageness and symmetry](https://www.sciencedirect.com/science/article/abs/pii/S0001691809000407) found that for male faces, both symmetry and averageness affected attractiveness ratings positively.\n\nThe debate isn't closed. Earlier regression work by Rhodes and colleagues, [cited in a paper on facial asymmetry](https://arxiv.org/pdf/1111.4676), found that symmetry contributed to attractiveness even after the effects of averageness were accounted for. The fair reading is that symmetry is a minor factor at most. It isn't the master key that viral face-rating videos claim.\n\nThis matters in practice. Nearly every face has small left-right differences. They're normal, and in controlled studies they don't carry the weight people often give them in the mirror.\n\n## Masculinity and Femininity: It Depends Who Is Looking\n\n*Sexual dimorphism* means the average differences between male and female faces. Masculine traits include heavier brow ridges and a more prominent jaw. Feminine traits include fuller lips and smoother skin.\n\nFor **female faces**, the evidence is fairly consistent. The Scientific Reports study found femininity predicted attractiveness. The five-population study found that the link between *perceived* sexual dimorphism and attractiveness was potentially universal only for women.\n\nFor **male faces**, it's genuinely unclear. The same Scientific Reports study found masculinity did not predict attractiveness in male faces. A [separate paper on sexual dimorphism](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6002689/) describes the relationship between sexual dimorphism and male facial attractiveness as ambiguous.\n\nThere's also a distinction that popular content usually skips. How masculine or feminine a face *measures* on facial landmarks isn't the same as how masculine or feminine it *looks* to a viewer. The five-population researchers found these two measures relate to attractiveness differently. So a jaw that's statistically wide doesn't automatically read as attractive.\n\nIf you've absorbed the idea that a hyper-masculine jaw is the universal ideal for men, the data doesn't back it up.\n\n## Skin: The Cue That Changes Week to Week\n\nBone structure gets the attention, but skin carries real signal, and it's the part of the picture that moves.\n\nThe evolutionary review linked above reports two findings:\n\n- Apparent skin health correlated positively with ratings of facial attractiveness.\n- More even skin colour was positively related to attractiveness.\n\nThe review's authors make a point worth repeating. Because skin texture and colour can vary over weeks or even days, facial attractiveness doesn't depend only on traits that barely change in adulthood.\n\nColour plays a role too. An [editorial on cues to underlying physiology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7156615/) notes that across cultures and ethnicities, skin yellowness, which reflects antioxidant pigments called carotenoids, and to a lesser extent skin redness, are linked to how healthy a face is perceived to be.\n\n{{IMAGE_2}}\n\n### Facial Contrast and Makeup\n\n*Facial contrast* is the difference in lightness between the features, meaning the eyes, brows and lips, and the surrounding skin. [Research by Jones, Russell and Ward](https://doi.org/10.1177/147470491501300113) describes facial contrast as a known cue to sexual dimorphism and youth.\n\nFemale faces have higher facial contrast on average than male faces, because female skin tends to be lighter. The features themselves aren't lighter. The same researchers note that cosmetics exaggerate this difference in contrast. That is one concrete reason defined brows, eyeliner and lip colour change how a face reads.\n\nWhether you wear makeup, and how much, is a personal choice. The finding simply explains part of why it changes how a face reads.\n\n## The Golden Ratio Myth\n\nThe golden ratio, roughly 1.618, is a real mathematical constant. The claim that beautiful faces follow it is not supported.\n\nA [peer-reviewed review of the golden ratio](https://link.springer.com/article/10.1186/s40902-024-00411-2) concludes there's no convincing evidence linking it to idealized human proportions or facial beauty. It also names the core flaw in much of the supporting work. Advocates start with the ratio in mind and then look for it in attractive faces.\n\nThe best-known version, a \"beauty mask\" built on golden proportions, was [based on measurements of movie actors and models](https://www.sciencealert.com/expert-explains-why-the-golden-ratio-test-for-beauty-is-completely-bogus). That's a narrow, hand-picked sample.\n\nIf an app or video scores your face on golden ratio fit, it's scoring against a template with no solid evidence behind it.\n\n## What the Research Can't Tell You\n\nIt's worth being clear about the limits before acting on any of this.\n\n- **Effects are modest.** Even the best-supported cues explain only part of why one face gets rated above another.\n- **Studies use still photos.** Most rating studies show neutral expressions in controlled lighting. Real attraction involves movement, voice and expression.\n- **Results conflict.** As the five-population study shows, findings in one sample don't always repeat in another.\n- **Ratings aren't identity.** A group's average rating of a photo isn't a measure of a person's worth or their dating prospects.\n\nOnline looksmaxxing communities sort people into informal tiers such as HTN (high-tier normie), MTN (mid-tier normie) and LTN (low-tier normie). These are community slang labels, not scientific or anatomical categories, and no study validates them.\n\n{{IMAGE_3}}\n\n## Practical Tips: Working With What You Can Change\n\nThe research points to a useful split. Bone structure is mostly fixed in adulthood. Skin, grooming and presentation are not. The steps below are **editorial suggestions** based on that split, not outcomes measured in the studies above.\n\n1. **Keep your skin routine simple and consistent.** A gentle cleanser, a moisturizer and daily sunscreen are a sensible baseline. Persistent acne, irritation or unusual changes are worth taking to a dermatologist.\n2. **Groom for definition.** The features that drive facial contrast are brows, eyes and lips. Tidy brows that keep their natural shape and a neat beard line, if you have one, sharpen those areas without changing your face.\n3. **Choose a hairstyle that frames your face.** Hair changes how proportions read at a glance. Ask a stylist about length and volume around your face shape, and bring a reference photo.\n4. **Use makeup deliberately, if you wear it.** Knowing that cosmetics increase facial contrast lets you choose where to add definition, whether that's a soft everyday look or a bolder one. Your preferences set the direction.\n5. **Stop measuring yourself against ratios.** Golden ratio templates and symmetry overlays focus attention on the cues with the weakest evidence.\n6. **Judge yourself in fair light.** Harsh overhead light exaggerates texture and shadows. Assess your skin and grooming in soft, even daylight at eye level, with a relaxed expression.\n7. **Get a structured outside view.** If you want to see your features laid out clearly, Aura's [AI Face Analysis](https://app.aura-looksmaxxing.com/tools/ai-face-rating?source=%2Fblog%2Fwhat-makes-a-face-attractive) gives you a facial profile, a feature breakdown and personal styling suggestions. A preview of face shape, symmetry, canthal tilt and eye shape runs in your browser at no cost, without uploading your photo. The full AI report is part of the 30-Day Glow-Up Plan, a one-time $14.99 purchase. Treat any score as a subjective, photo-based estimate rather than a measurement of attractiveness, and given the research above, read the symmetry result as one minor detail.\n\nThe practical upshot is straightforward. Focus on the visible, changeable cues the research actually supports, and ignore the myths that keep people stuck on fixed traits.",
+    "image_prompts": [
+      {
+        "prompt": "A head-and-shoulders portrait of a man in his late twenties with clear, even skin and a neatly trimmed short beard, sitting beside a large window in soft natural daylight. His expression is relaxed and neutral, the background is a plain warm-grey wall, and the composition is simple and centered so it reads clearly at thumbnail size.",
+        "alt": "Man in soft window light illustrating what makes a face attractive",
+        "purpose": "Introduces the topic with a real-looking face in fair, even lighting, matching the article's point that skin and presentation shape how a face reads."
+      },
+      {
+        "prompt": "A tidy bathroom counter in soft morning light holding three plain, unlabeled skincare containers: a pump bottle of cleanser, a white jar of moisturizer and a slim tube of sunscreen, next to a folded white towel. The scene is clean and minimal, with a pale stone countertop and a softly blurred tiled wall behind.",
+        "alt": "Simple skincare routine items on a bathroom counter",
+        "purpose": "Supports the skin section by showing a simple, consistent routine, since skin texture and evenness are the attractiveness cues that change week to week."
+      },
+      {
+        "prompt": "A three-quarter view portrait of a woman in her thirties standing in open shade outdoors, wearing soft, defined makeup with shaped natural brows, subtle eyeliner and a muted rose lip colour. Her skin looks natural and even, her hair is loosely pulled back, and the background is a softly blurred green park.",
+        "alt": "Woman with soft defined makeup showing facial contrast in daylight",
+        "purpose": "Illustrates facial contrast, showing how definition at the brows, eyes and lips increases the contrast between features and skin, the effect cosmetics exaggerate."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What makes a face attractive according to science?",
+        "a": "The most consistent finding is averageness, meaning a face shape close to the population's typical proportions. Healthy-looking, evenly coloured skin also matters, and femininity predicts attractiveness in female faces. Effects are modest, and no single feature or formula determines attractiveness."
+      },
+      {
+        "q": "Is facial symmetry the key to attractiveness?",
+        "a": "No. Symmetry and averageness overlap, and in one recent study symmetry did not predict attractiveness once averageness was considered. Other studies found a small positive effect, so symmetry is a minor factor at most. Small left-right differences are normal in nearly every face."
+      },
+      {
+        "q": "Does the golden ratio determine facial beauty?",
+        "a": "No. A peer-reviewed review found no convincing evidence linking the golden ratio to facial beauty. Much of the supporting work started with the ratio in mind and then looked for it in faces it had already chosen."
+      },
+      {
+        "q": "Are masculine features always more attractive in men?",
+        "a": "The evidence doesn't show that. Studies on masculinity and male attractiveness disagree, and one recent study found that masculinity did not predict ratings of male faces. How masculine a face measures also differs from how masculine it looks to viewers."
+      },
+      {
+        "q": "What parts of facial attractiveness can I change?",
+        "a": "Skin texture and evenness can shift over weeks, and grooming, hairstyle and makeup change how features read. Bone structure is largely fixed in adulthood, so the practical focus is on skin, grooming and presentation."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Further evidence that averageness and femininity, rather than symmetry and masculinity, predict facial attractiveness judgments",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11828934/"
+      },
+      {
+        "title": "Attractiveness of facial averageness and symmetry in non-western cultures: In search of biologically based standards of beauty - Macquarie University",
+        "url": "https://researchers.mq.edu.au/en/publications/attractiveness-of-facial-averageness-and-symmetry-in-non-western-/"
+      },
+      {
+        "title": "(PDF) Attractiveness of Facial Averageness and Symmetry in Non-Western Cultures: In Search of Biologically Based Standards of Beauty",
+        "url": "https://www.researchgate.net/publication/11911000_Attractiveness_of_Facial_Averageness_and_Symmetry_in_Non-Western_Cultures_In_Search_of_Biologically_Based_Standards_of_Beauty"
+      },
+      {
+        "title": "Facial attractiveness: evolutionary based research - PMC - NIH",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3130383/"
+      },
+      {
+        "title": "Averageness or symmetry: Which is more important for facial attractiveness? - ScienceDirect",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0001691809000407"
+      },
+      {
+        "title": "Facial Asymmetry and Emotional Expression",
+        "url": "https://arxiv.org/pdf/1111.4676"
+      },
+      {
+        "title": "Facial attractiveness and preference of sexual dimorphism: A comparison across five populations",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10427909/"
+      },
+      {
+        "title": "The Effect of Target Sex, Sexual Dimorphism, and Facial Attractiveness on Perceptions of Target Attractiveness and Trustworthiness",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6002689/"
+      },
+      {
+        "title": "Editorial: Perceptions of People: Cues to Underlying Physiology and Psychology",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7156615/"
+      },
+      {
+        "title": "Cosmetics Alter Biologically-Based Factors of Beauty: Evidence from Facial Contrast - Alex L. Jones, Richard Russell, Robert Ward, 2015",
+        "url": "https://doi.org/10.1177/147470491501300113"
+      },
+      {
+        "title": "The golden ratio—dispelling the myth",
+        "url": "https://link.springer.com/article/10.1186/s40902-024-00411-2"
+      },
+      {
+        "title": "The Golden Ratio Test For Beauty Is Completely Bogus. An Expert Explains Why : ScienceAlert",
+        "url": "https://www.sciencealert.com/expert-explains-why-the-golden-ratio-test-for-beauty-is-completely-bogus"
+      }
+    ],
+    "tool_slug": "ai-face-rating",
+    "audience": "everyone"
+  }
+}
