@@ -1,0 +1,107 @@
+{
+  "slug": "intercanthal-distance",
+  "reviewedAt": "2026-12-17T19:31:55.736Z",
+  "draft": true,
+  "review": {
+    "pass": false,
+    "issues": [
+      "Can You Change Your Intercanthal Distance?: Surgery on inner eyelid corners is mentioned neutrally as \"exists\", and the sentence \"Reconstructive repair after trauma is a different situation\" is the only caveat. The section must put non-medical options first, and its main risks must be stated before any mention of surgery."
+    ]
+  },
+  "textRepair": {
+    "status": "rejected",
+    "issues": [
+      "Telecanthus vs Hypertelorism section: the table says outer canthal distance is \"usually normal\" in telecanthus, and the text lists Waardenburg syndrome, yet the supplied EyeWiki evidence names only Down, fetal alcohol, Cri du Chat and Klinefelter syndromes. The Waardenburg claim lacks support in the supplied evidence.",
+      "Normal range section: the 31.6/32.3/37.7 mm figures for Caucasian, African and Korean faces cite no supplied source. The evidence does not contain them, so they are unsupported attributions.",
+      "Telecanthus section: the \"100 patients, median 34 mm to 31 mm\" surgical study cites no source and is absent from the supplied evidence. It is an unsupported statistic.",
+      "FAQ/practical tips: the claim that ICD is \"typically about half\" of IPD, and that IPD is about twice ICD, conflicts with the cited 30–31 mm vs 60–62 mm only loosely and is not given a source. It is also inconsistent with the 0.55 telecanthus threshold framing."
+    ],
+    "review": {
+      "pass": false,
+      "issues": [
+        "Can You Change Your Intercanthal Distance?: Surgery on inner eyelid corners is mentioned neutrally as \"exists\", and the sentence \"Reconstructive repair after trauma is a different situation\" is the only caveat. The section must put non-medical options first, and its main risks must be stated before any mention of surgery."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Telecanthus - an overview",
+      "url": "https://www.sciencedirect.com/topics/medicine-and-dentistry/telecanthus"
+    },
+    {
+      "title": "Normal periocular anthropometric measurements in an Australian population",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10371930/"
+    },
+    {
+      "title": "Normative Findings for Periocular Anthropometric Measurements among Chinese Young Adults in Hong Kong",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3730197/"
+    },
+    {
+      "title": "Telecanthus - EyeWiki",
+      "url": "https://eyewiki.org/Telecanthus"
+    },
+    {
+      "title": "NORMAL VALUES FOR INNER INTERCANTHAL, INTERPUPILLARY, AND OUTER INTERCANTHAL DISTANCES IN THE INDIAN POPULATION - Gupta - 2003 - International Journal of Clinical Practice - Wiley Online Library",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1742-1241.2003.tb11392.x"
+    },
+    {
+      "title": "ORIGINAL ARTICLE",
+      "url": "https://cbc.org.br/wp-content/uploads/2013/07/01122012APS.pdf"
+    },
+    {
+      "title": "Naso-Orbito-Ethmoid Fractures: Refining the Role of Wires and Plates",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12731304/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 29231,
+      "output": 3227,
+      "estimatedUsd": 0.090732,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 32864,
+      "output": 10834,
+      "estimatedUsd": 0.348136,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8840,
+      "output": 381,
+      "estimatedUsd": 0.02149,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 10063,
+      "output": 7393,
+      "estimatedUsd": 0.188112,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 9564,
+      "output": 125,
+      "estimatedUsd": 0.020378,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

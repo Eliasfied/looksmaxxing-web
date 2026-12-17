@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "savedAt": "2026-12-17T19:31:55.735Z",
+  "page": {
+    "slug": "intercanthal-distance",
+    "cluster": "intercanthal-distance",
+    "page_type": "blog",
+    "phase": 4,
+    "keywords": [
+      {
+        "keyword": "intercanthal distance",
+        "volume": 260,
+        "sd": 0
+      }
+    ],
+    "primary_keyword": "intercanthal distance",
+    "primary_volume": 260,
+    "primary_sd": 0
+  },
+  "data": {
+    "_research": {
+      "sources": [
+        {
+          "title": "Dysmorphology of the Eye and Periorbital Region - EyeWiki",
+          "url": "https://eyewiki.aao.org/Dysmorphology_of_the_Eye_and_Periorbital_Region",
+          "evidence": "**Definition**: Abnormally increased distance between the medial canthi of the eyelids with normally positioned medial orbital walls and **interpupill..."
+        },
+        {
+          "title": "A study on the normal values of inner canthal, outer canthal, canthal index, interpupillary distance and head circumference of 23 - 42 years Igbos",
+          "url": "https://www.ajol.info/index.php/gjms/article/view/79169",
+          "evidence": "Canthal index was derived by dividing the inner intercanthal distance by the outer intercanthal distance and multiplying by 100.  # A study on the normal values of inner canthal, outer canthal, canthal index, interpupillary distance and head circumference of 23 - 42 years Igbos\n#..."
+        },
+        {
+          "title": "Normative Findings for Periocular Anthropometric Measurements among Chinese Young Adults in Hong Kong",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3730197/",
+          "evidence": "The following linear measurements between these landmarks were automatically calculated by the software:intercanthal width—distance between right and ..."
+        },
+        {
+          "title": "Telecanthus - an overview",
+          "url": "https://www.sciencedirect.com/topics/medicine-and-dentistry/telecanthus",
+          "evidence": "Calipers may be used to measure intercanthal and interpupillary distances, which average 30–31 mm and 60–62 mm in a typical adult, respectively.^13–18... The formal definition of telecanthus is a Mustardé ratio (ICD/IPD) greater than 0.55 [25].\n\n An increased ICD does not necessarily imply telecanthus or hypertelorism.\n\n Calipers may be used to measure intercanthal and interpupillary distances, which average 30–31 mm and 60–62 mm in a typical adult, respectively.^13–18..."
+        },
+        {
+          "title": "Telecanthus",
+          "url": "https://entokey.com/telecanthus/",
+          "evidence": "Telecanthus Key Points Telecanthus is an abnormally wide distance between the medial canthi with a normal interpupillary distance It can be congenital..."
+        },
+        {
+          "title": "NORMAL VALUES FOR INNER INTERCANTHAL, INTERPUPILLARY, AND OUTER INTERCANTHAL DISTANCES IN THE INDIAN POPULATION - Gupta - 2003 - International Journal of Clinical Practice - Wiley Online Library",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1742-1241.2003.tb11392.x",
+          "evidence": "**The IICD, IPD and OICD ranges for males were 20–36 mm, 46–70 mm and 76–105 mm, and for females 20–36 mm, 46–75 mm and 71–105 mm, respectively**.\n\n"
+        },
+        {
+          "title": "ORIGINAL ARTICLE",
+          "url": "https://cbc.org.br/wp-content/uploads/2013/07/01122012APS.pdf",
+          "evidence": "The calculated ICD in an average Caucasian face was 31.62 mm and for an attractive Caucasian face it was 31.04 mm. For an average African face the cal... The calculated **intercanthal distance (ICD) for an average Korean face was 37.67 mm**, for an attractive Korean face it was 35.40 mm, and for an attr..."
+        },
+        {
+          "title": "Normal periocular anthropometric measurements in an Australian population",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10371930/",
+          "evidence": "Compared to Caucasians, African subjects had a significantly larger interpupillary distance and outer intercanthal distance, whereas East Asians had a... The values of marginal reflex distance 2, palpebral fissure height, horizontal palpebral aperture, inner intercanthal distance, interpupillary distanc... ### Study participants\n\nTen periocular landmarks were manually annotated including the pupillary centre, upper eyelid, lower eyelid, medial canthi, an..."
+        },
+        {
+          "title": "Normative Findings for Periocular Anthropometric Measurements among Chinese Young Adults in Hong Kong - Jayaratne - 2013 - BioMed Research International - Wiley Online Library",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1155/2013/821428",
+          "evidence": "Discussion\nThe canthal index of 44 among Chinese underlines the fact that the traditional rule which stipulates that eyes length equals the intercanth..."
+        },
+        {
+          "title": "(PDF) Expanding the Classic Facial Canons: Quantifying Intercanthal Distance in a Diverse Patient Population",
+          "url": "https://www.researchgate.net/publication/360139174_Expanding_the_Classic_Facial_Canons_Quantifying_Intercanthal_Distance_in_a_Diverse_Patient_Population",
+          "evidence": "# Expanding the Classic Facial Canons: Quantifying Intercanthal Distance in a Diverse Patient Population\n## Abstract and Figures\nPatients\n\nfrom Africa... The intercanthal distance has been postulated to be approximately the same length as width of either eye with a ratio of 1:1:1 [14]."
+        },
+        {
+          "title": "Ethnic Comparison of Inner and Outer Intercanthal ...",
+          "url": "https://www.scirp.org/pdf/ojst_2020072414450850.pdf",
+          "evidence": "The significant difference in the IICD between the three ethnic groups was\n\n**Intercanthal Distance among Adult Sudanese**\n\nBackground: Anthropometric..."
+        },
+        {
+          "title": "Telecanthus - EyeWiki",
+          "url": "https://eyewiki.org/Telecanthus",
+          "evidence": "## Etiology\nTelecanthus is produced by an abnormal insertion or abnormally length of the medial canthal tendons.  Telecanthus is often associated with many congenital disorders such as Down syndrome, fetal alcohol syndrome, Cri du Chat syndrome, Klinefelter syndro..."
+        },
+        {
+          "title": "Hypertelorism - EyeWiki",
+          "url": "https://eyewiki.org/Hypertelorism",
+          "evidence": "Orbital hypertelorism is a true lateralization of the orbit where the inner canthal distance (ICD), the outer canthal distance (OCD) and interpupillar..."
+        },
+        {
+          "title": "Naso-Orbito-Ethmoid Fractures: Refining the Role of Wires and Plates",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12731304/",
+          "evidence": "Of the 100 patients with post-operative comparison imaging, the median intercanthal distance improved from 34 mm to 31 mm. "
+        }
+      ]
+    },
+    "_draft": true,
+    "_review": {
+      "pass": false,
+      "issues": [
+        "Can You Change Your Intercanthal Distance?: Surgery on inner eyelid corners is mentioned neutrally as \"exists\", and the sentence \"Reconstructive repair after trauma is a different situation\" is the only caveat. The section must put non-medical options first, and its main risks must be stated before any mention of surgery."
+      ]
+    },
+    "_imageReviews": [],
+    "_imageFailures": [],
+    "_textRepair": {
+      "original": {
+        "title": "Intercanthal Distance: Normal Range and What It Means",
+        "description": "Intercanthal distance explained: what it measures, typical ranges across populations, how it differs from telecanthus, and how to judge your own eye spacing.",
+        "h1_displayed": "Intercanthal Distance: What It Is, What's Normal, and How to Read Your Own",
+        "reading_time": 9,
+        "tags": [
+          "intercanthal distance",
+          "eye spacing",
+          "facial proportions",
+          "looksmaxxing",
+          "eye area"
+        ],
+        "body_markdown": "Intercanthal distance is the gap between the inner corners of your eyes. It largely decides whether a face reads as having close-set, wide-set or evenly spaced eyes.\n\nLooksmaxxing forums often treat it as a fixed score with one \"ideal\" number. Clinicians treat it as one measurement among several, read against your own pupils, your own eye width and the population you come from.\n\nThis guide takes the clinical approach. It covers what the measurement is, what studies report as normal, when eye spacing becomes a medical question, and how to read your own face without being misled by a phone camera.\n\n## What Intercanthal Distance Actually Measures\n\nIntercanthal distance (ICD) is the straight-line distance between the two **medial canthi**. The medial canthus is the point where the upper and lower eyelids meet at the inner corner of each eye. You will also see it called *inner intercanthal distance* or *intercanthal width*. In anthropometry the landmark is called the **endocanthion**. A Hong Kong study of Chinese young adults defines intercanthal width as the distance between the right and left endocanthions.\n\n### Related distances that get mixed up\n\nThese measurements are often confused online, so it helps to keep them apart:\n\n- **Inner intercanthal distance (ICD):** inner corner to inner corner.\n- **Outer intercanthal distance (OCD):** outer corner to outer corner, across the whole eye line.\n- **Interpupillary distance (IPD):** centre of one pupil to centre of the other. This is the number an optician uses for glasses.\n- **Eye width (palpebral fissure length):** inner corner to outer corner of a single eye.\n\nThe soft tissue of the eyelid corners and the position of the eyes themselves can vary somewhat independently. That is why clinicians compare these numbers rather than relying on one.\n\n### The canthal index\n\nResearchers often turn spacing into a ratio. The **canthal index** is the inner intercanthal distance divided by the outer intercanthal distance, multiplied by 100. A study of Igbo adults used it, and it appears across the anthropometry literature.\n\nA higher index means the inner gap takes up a larger share of the total eye span. A ratio is useful because it doesn't depend on head size or on knowing the exact millimetre scale of a photo.\n\n## What Is a Normal Intercanthal Distance?\n\nA clinical overview of telecanthus gives averages of about **30 to 31 mm** for intercanthal distance and **60 to 62 mm** for interpupillary distance in a typical adult ([ScienceDirect overview](https://www.sciencedirect.com/topics/medicine-and-dentistry/telecanthus)). That figure is repeated most often online, and it's a reasonable anchor. It is not a universal standard.\n\nHere is how the numbers spread out once you look beyond a single average:\n\n- **An Indian population study** (Gupta and colleagues, *International Journal of Clinical Practice*) reported an inner intercanthal range of **20 to 36 mm** in both men and women.\n- **A photo-based review of eyelid proportions** calculated an intercanthal distance of about **31.6 mm for an average Caucasian face**, **32.3 mm for an average African face** and **37.7 mm for an average Korean face**.\n- **An Australian cohort** found that East Asian participants had a significantly larger inner intercanthal distance than Caucasian participants. Men also had larger values than women ([Australian periocular study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10371930/)).\n\n### Why one number doesn't fit everyone\n\nThree things make \"normal\" a range rather than a point:\n\n1. **Ancestry.** Average spacing differs between populations by several millimetres. A figure that is typical in one group sits at the edge of the range in another.\n2. **Sex.** Several studies report slightly larger values in men.\n3. **Method.** Studies use calipers, millimetre rulers or landmarks marked on digital photos. Each method has its own error, so numbers from different papers aren't perfectly comparable.\n\nForum posts and some apps name one exact \"ideal\" intercanthal distance. Usually that number is a single population average applied to everyone, which the data doesn't support.\n\n## The \"One Eye Width\" Rule: Useful Shorthand, Not a Law\n\nThe best-known guideline comes from the classical facial canons. It says the space between your eyes should equal the width of one eye, giving an even eye, gap, eye pattern across the face. A paper on expanding the classic facial canons describes this 1:1:1 ratio as *postulated*, which means it was proposed rather than measured as a rule.\n\nSome real-world data doesn't follow it. The Hong Kong study found a canthal index of 44 among Chinese young adults. The authors stated that the traditional rule that eye length equals intercanthal distance does not apply to that group.\n\n### How to use the rule sensibly\n\n- **As a quick visual check:** if the gap looks roughly like one eye width, your spacing is in a common pattern.\n- **Not as a grade:** being a few millimetres either side of the rule is ordinary variation, especially across ancestries.\n- **Not as proof of anything clinical:** the canon is about aesthetic convention, not health.\n\nIn looksmaxxing slang, \"close-set\" and \"wide-set\" get used as verdicts. They are only descriptions, and both appear across a wide range of faces that people find attractive.\n\n## Telecanthus vs Hypertelorism: When Spacing Is a Clinical Question\n\nMost differences in eye spacing are just variation. Two clinical terms come up whenever intercanthal distance is discussed, and they mean different things.\n\n| | Telecanthus | Hypertelorism |\n|---|---|---|\n| What is wider | Distance between the inner eyelid corners | Distance between the bony eye sockets (orbits) |\n| Interpupillary distance | Normal | Increased |\n| Outer canthal distance | Usually normal | Increased |\n| Underlying cause | Medial canthal tendons that insert abnormally or are unusually long | The orbits themselves sit further apart |\n\n**Telecanthus** comes from an abnormal insertion or length of the medial canthal tendons, according to [EyeWiki's telecanthus entry](https://eyewiki.org/Telecanthus). These are the tendons that anchor the inner eyelid corners to bone.\n\n**Orbital hypertelorism** is a true lateral shift of the orbits, so inner canthal distance, outer canthal distance and interpupillary distance all increase together.\n\nThe ScienceDirect overview gives the formal definition of telecanthus as a **Mustardé ratio (ICD divided by IPD) greater than 0.55**. The same source also notes that an increased intercanthal distance does not necessarily mean telecanthus or hypertelorism. A wide inner gap on its own isn't a diagnosis.\n\nTelecanthus is associated with several congenital conditions, including Down syndrome, fetal alcohol syndrome and Waardenburg syndrome. Association runs one way. Having wide-set inner corners does not suggest you have any of these conditions.\n\nTrauma is the other main cause. Fractures of the naso-orbito-ethmoid region, where the nose meets the eye sockets, can widen the gap. In one study of 100 patients, median intercanthal distance went from 34 mm before surgical repair to 31 mm afterwards. That is reconstructive surgery for an injury, and it is a decision for the surgeon treating that injury. **Talk to a qualified professional before considering any procedure.**\n\nIf your eye spacing changes after a facial injury, see a doctor rather than measuring it yourself.\n\n## Why Your Photos Can Mislead You\n\nIf you have tried to measure your intercanthal distance from a selfie, you have probably got a different answer every time. That isn't your face changing. It's the photo.\n\n{{IMAGE_2}}\n\nThe common sources of error are:\n\n- **No real scale.** A photo has no millimetres unless something of known size sits in the same plane as your face. Any app that reports your ICD in mm from a plain selfie is estimating, not measuring.\n- **Head rotation.** Turning your head slightly shortens the visible distance on one side and lengthens it on the other.\n- **Camera roll and tilt.** A tilted phone, or a head tipped up or down, changes how the eye corners line up in the frame.\n- **Close-range lenses.** Shooting from very close with a wide phone lens tends to distort central features. As an editorial rule of thumb, shoot from at least arm's length.\n- **Ambiguous landmarks.** Epicanthal folds can cover the true inner corner, and smiling or squinting moves the soft tissue. In the Australian study, landmarks were marked manually by two reviewers, which shows that even researchers rely on judgment here.\n\nThe practical takeaway is to compare **ratios** rather than millimetres. Your intercanthal distance relative to your own eye width, or to your own interpupillary distance, holds up better across photos than an absolute number.\n\nThe same photo problems apply to a related eye feature, the apparent tilt of your eyes. Aura's [Canthal Tilt Checker](https://app.aura-looksmaxxing.com/tools/canthal-tilt-checker?source=%2Fblog%2Fintercanthal-distance) classifies each eye as upward, approximately level, downward or not assessable. It also reports photo limitations such as camera roll and head pose. It does not measure intercanthal distance and does not give angles in degrees. Its value is in showing how much camera angle changes what you see.\n\n## Practical Tips: Reading Your Own Eye Spacing\n\nThese steps give you a rough, honest read. They are editorial suggestions for a home check, not a clinical method.\n\n1. **Set up a neutral photo.** Camera at eye level, at least arm's length away, face square to the lens, even light from the front, neutral expression, eyes open and looking into the lens.\n2. **Compare against your own eye width.** Look at whether the gap between your inner corners is roughly one eye width, a bit less or a bit more. Treat the answer as a description, not a score.\n3. **Compare against your pupils.** The inner gap is typically around half your interpupillary distance. If it looks clearly larger than half while your pupils look normally spaced, that's the pattern clinicians check, and a clinician is the one to check it.\n4. **Repeat the photo three or four times.** If the result shifts between shots, the photo setup is the variable, not your face.\n5. **Use a mirror and ruler only for a rough number.** Holding a ruler under your eyes in a mirror gives a ballpark figure. Parallax makes it imprecise.\n6. **Escalate real changes.** A visible widening after an injury, or spacing a doctor has already commented on, belongs with a medical professional.\n\n### Styling context\n\nThe following are editorial suggestions, not measured effects. Styling changes which features draw attention. It does not change your anatomy.\n\n- **Brows:** where your brows start relative to your inner eye corners frames the gap. Grooming the inner brow neatly, without over-plucking, keeps the area defined.\n- **Eye makeup (if you wear it):** placing deeper shades toward the outer corners draws focus outward, and placing lighter shades at the inner corners brightens that area. Use whichever balance suits the look you want.\n- **Glasses:** frames are built around your interpupillary distance. The bridge width and how far apart the lenses sit visibly frame the space between your eyes, so try frames in person and judge them in a neutral, front-facing mirror.\n- **Rest and hydration:** puffiness around the eyes after poor sleep changes how the whole eye area reads in photos. That has nothing to do with bone or tendon spacing.\n\n{{IMAGE_3}}\n\n## Can You Change Your Intercanthal Distance?\n\nYour intercanthal distance is set by the position of your orbits and the anchoring of your medial canthal tendons. No exercise, massage, taping routine or facial-yoga method changes either.\n\nSurgery that alters the inner eyelid corners exists. **We don't recommend it for appearance.** The main risks include visible scarring, asymmetry between the two sides, a result that looks unnatural or needs revision, and the general risks of any surgery. Reconstructive repair after trauma is a different situation, and it is decided by the treating surgeon.\n\nNon-medical options cover the visual side: brow grooming, eyewear choices, makeup if you wear it, and the sleep and general health habits that affect how your eye area looks day to day.\n\n## The Bottom Line\n\nIntercanthal distance is a simple measurement with a lot of misinformation around it.\n\n- Typical adult averages sit around 30 to 31 mm, but normal ranges differ meaningfully across populations and between men and women.\n- The one-eye-width rule is a convenient shorthand that some populations don't follow.\n- Telecanthus and hypertelorism are clinical terms with specific definitions. A clinician, not a selfie, decides whether either applies.\n- If you check your own spacing at home, compare ratios rather than millimetres, and keep the photo setup consistent.",
+        "image_prompts": [
+          {
+            "prompt": "Front-facing portrait of a young adult woman with a calm, neutral expression, photographed at eye level in soft window daylight, framed from forehead to chin so the eyes and inner eye corners are clearly visible. Plain light-grey background, natural skin texture, no makeup emphasis, no text or markings anywhere in the image.",
+            "alt": "Front-facing portrait showing natural eye spacing and intercanthal distance",
+            "purpose": "Introduces the topic by showing the eye area and inner eye corners clearly in a natural, neutral front-facing view."
+          },
+          {
+            "prompt": "A man in his twenties sits on a stool facing a smartphone mounted on a small tripod set at his eye level, about an arm's length away, beside a bright window with even front light. The scene is shown from a side angle so both the person and the level camera setup are visible, with no screens showing content and no text in the image.",
+            "alt": "Person setting up a level, arm's-length phone photo to check eye spacing accurately",
+            "purpose": "Demonstrates the neutral photo setup (camera at eye level, adequate distance, even light) that reduces head-pose and lens distortion errors when judging intercanthal distance."
+          },
+          {
+            "prompt": "Three-quarter portrait of a woman with neatly groomed brows wearing round tortoiseshell glasses with a slim keyhole bridge, seated in a softly lit café with a blurred background. Her expression is relaxed and her hands are out of frame, with no text or logos in the image.",
+            "alt": "Woman wearing round glasses whose bridge frames the space between her eyes",
+            "purpose": "Illustrates the styling context section, showing how eyewear bridge design and brow grooming frame the area between the eyes without changing anatomy."
+          }
+        ],
+        "faq": [
+          {
+            "q": "What is a normal intercanthal distance for adults?",
+            "a": "A clinical overview gives an average of about 30 to 31 mm in a typical adult, but normal ranges vary by population and sex. An Indian study reported a range of 20 to 36 mm, and average East Asian values are often several millimetres higher than average Caucasian values."
+          },
+          {
+            "q": "Is intercanthal distance the same as interpupillary distance?",
+            "a": "No. Intercanthal distance runs between the inner corners of the eyelids, while interpupillary distance runs between the centres of the pupils. Interpupillary distance is typically about twice the intercanthal distance, and comparing the two is how clinicians separate telecanthus from hypertelorism."
+          },
+          {
+            "q": "Does a wide intercanthal distance mean I have telecanthus?",
+            "a": "Not necessarily. Telecanthus is formally defined as an ICD to IPD ratio above 0.55 with normal pupil spacing, and a clinical source notes that an increased intercanthal distance alone does not imply telecanthus or hypertelorism. Only a clinician can assess it properly."
+          },
+          {
+            "q": "Is the one-eye-width rule accurate?",
+            "a": "It's a classical aesthetic guideline, not an established measurement standard. A study of Chinese young adults found a canthal index that does not fit the rule, so treat it as a rough visual check rather than a target."
+          },
+          {
+            "q": "Can an app measure my intercanthal distance from a selfie?",
+            "a": "Not in true millimetres without a reference object of known size in the same plane as your face. Head rotation, camera tilt and lens distortion all shift the result, so ratios such as gap versus eye width are more reliable than absolute numbers from a photo."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Telecanthus - an overview",
+            "url": "https://www.sciencedirect.com/topics/medicine-and-dentistry/telecanthus"
+          },
+          {
+            "title": "Normal periocular anthropometric measurements in an Australian population",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10371930/"
+          },
+          {
+            "title": "Normative Findings for Periocular Anthropometric Measurements among Chinese Young Adults in Hong Kong",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3730197/"
+          },
+          {
+            "title": "Telecanthus - EyeWiki",
+            "url": "https://eyewiki.org/Telecanthus"
+          },
+          {
+            "title": "NORMAL VALUES FOR INNER INTERCANTHAL, INTERPUPILLARY, AND OUTER INTERCANTHAL DISTANCES IN THE INDIAN POPULATION - Gupta - 2003 - International Journal of Clinical Practice - Wiley Online Library",
+            "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1742-1241.2003.tb11392.x"
+          }
+        ],
+        "tool_slug": "canthal-tilt-checker",
+        "audience": "everyone",
+        "_research": {
+          "sources": [
+            {
+              "title": "Dysmorphology of the Eye and Periorbital Region - EyeWiki",
+              "url": "https://eyewiki.aao.org/Dysmorphology_of_the_Eye_and_Periorbital_Region",
+              "evidence": "**Definition**: Abnormally increased distance between the medial canthi of the eyelids with normally positioned medial orbital walls and **interpupill..."
+            },
+            {
+              "title": "A study on the normal values of inner canthal, outer canthal, canthal index, interpupillary distance and head circumference of 23 - 42 years Igbos",
+              "url": "https://www.ajol.info/index.php/gjms/article/view/79169",
+              "evidence": "Canthal index was derived by dividing the inner intercanthal distance by the outer intercanthal distance and multiplying by 100.  # A study on the normal values of inner canthal, outer canthal, canthal index, interpupillary distance and head circumference of 23 - 42 years Igbos\n#..."
+            },
+            {
+              "title": "Normative Findings for Periocular Anthropometric Measurements among Chinese Young Adults in Hong Kong",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3730197/",
+              "evidence": "The following linear measurements between these landmarks were automatically calculated by the software:intercanthal width—distance between right and ..."
+            },
+            {
+              "title": "Telecanthus - an overview",
+              "url": "https://www.sciencedirect.com/topics/medicine-and-dentistry/telecanthus",
+              "evidence": "Calipers may be used to measure intercanthal and interpupillary distances, which average 30–31 mm and 60–62 mm in a typical adult, respectively.^13–18... The formal definition of telecanthus is a Mustardé ratio (ICD/IPD) greater than 0.55 [25].\n\n An increased ICD does not necessarily imply telecanthus or hypertelorism.\n\n Calipers may be used to measure intercanthal and interpupillary distances, which average 30–31 mm and 60–62 mm in a typical adult, respectively.^13–18..."
+            },
+            {
+              "title": "Telecanthus",
+              "url": "https://entokey.com/telecanthus/",
+              "evidence": "Telecanthus Key Points Telecanthus is an abnormally wide distance between the medial canthi with a normal interpupillary distance It can be congenital..."
+            },
+            {
+              "title": "NORMAL VALUES FOR INNER INTERCANTHAL, INTERPUPILLARY, AND OUTER INTERCANTHAL DISTANCES IN THE INDIAN POPULATION - Gupta - 2003 - International Journal of Clinical Practice - Wiley Online Library",
+              "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1742-1241.2003.tb11392.x",
+              "evidence": "**The IICD, IPD and OICD ranges for males were 20–36 mm, 46–70 mm and 76–105 mm, and for females 20–36 mm, 46–75 mm and 71–105 mm, respectively**.\n\n"
+            },
+            {
+              "title": "ORIGINAL ARTICLE",
+              "url": "https://cbc.org.br/wp-content/uploads/2013/07/01122012APS.pdf",
+              "evidence": "The calculated ICD in an average Caucasian face was 31.62 mm and for an attractive Caucasian face it was 31.04 mm. For an average African face the cal... The calculated **intercanthal distance (ICD) for an average Korean face was 37.67 mm**, for an attractive Korean face it was 35.40 mm, and for an attr..."
+            },
+            {
+              "title": "Normal periocular anthropometric measurements in an Australian population",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10371930/",
+              "evidence": "Compared to Caucasians, African subjects had a significantly larger interpupillary distance and outer intercanthal distance, whereas East Asians had a... The values of marginal reflex distance 2, palpebral fissure height, horizontal palpebral aperture, inner intercanthal distance, interpupillary distanc... ### Study participants\n\nTen periocular landmarks were manually annotated including the pupillary centre, upper eyelid, lower eyelid, medial canthi, an..."
+            },
+            {
+              "title": "Normative Findings for Periocular Anthropometric Measurements among Chinese Young Adults in Hong Kong - Jayaratne - 2013 - BioMed Research International - Wiley Online Library",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1155/2013/821428",
+              "evidence": "Discussion\nThe canthal index of 44 among Chinese underlines the fact that the traditional rule which stipulates that eyes length equals the intercanth..."
+            },
+            {
+              "title": "(PDF) Expanding the Classic Facial Canons: Quantifying Intercanthal Distance in a Diverse Patient Population",
+              "url": "https://www.researchgate.net/publication/360139174_Expanding_the_Classic_Facial_Canons_Quantifying_Intercanthal_Distance_in_a_Diverse_Patient_Population",
+              "evidence": "# Expanding the Classic Facial Canons: Quantifying Intercanthal Distance in a Diverse Patient Population\n## Abstract and Figures\nPatients\n\nfrom Africa... The intercanthal distance has been postulated to be approximately the same length as width of either eye with a ratio of 1:1:1 [14]."
+            },
+            {
+              "title": "Ethnic Comparison of Inner and Outer Intercanthal ...",
+              "url": "https://www.scirp.org/pdf/ojst_2020072414450850.pdf",
+              "evidence": "The significant difference in the IICD between the three ethnic groups was\n\n**Intercanthal Distance among Adult Sudanese**\n\nBackground: Anthropometric..."
+            },
+            {
+              "title": "Telecanthus - EyeWiki",
+              "url": "https://eyewiki.org/Telecanthus",
+              "evidence": "## Etiology\nTelecanthus is produced by an abnormal insertion or abnormally length of the medial canthal tendons.  Telecanthus is often associated with many congenital disorders such as Down syndrome, fetal alcohol syndrome, Cri du Chat syndrome, Klinefelter syndro..."
+            },
+            {
+              "title": "Hypertelorism - EyeWiki",
+              "url": "https://eyewiki.org/Hypertelorism",
+              "evidence": "Orbital hypertelorism is a true lateralization of the orbit where the inner canthal distance (ICD), the outer canthal distance (OCD) and interpupillar..."
+            },
+            {
+              "title": "Naso-Orbito-Ethmoid Fractures: Refining the Role of Wires and Plates",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12731304/",
+              "evidence": "Of the 100 patients with post-operative comparison imaging, the median intercanthal distance improved from 34 mm to 31 mm. "
+            }
+          ]
+        },
+        "_draft": true,
+        "_review": {
+          "pass": false,
+          "issues": [
+            "Editorial review pending."
+          ]
+        },
+        "_imageReviews": [],
+        "_imageFailures": []
+      },
+      "issues": [
+        "Telecanthus vs Hypertelorism section: the table says outer canthal distance is \"usually normal\" in telecanthus, and the text lists Waardenburg syndrome, yet the supplied EyeWiki evidence names only Down, fetal alcohol, Cri du Chat and Klinefelter syndromes. The Waardenburg claim lacks support in the supplied evidence.",
+        "Normal range section: the 31.6/32.3/37.7 mm figures for Caucasian, African and Korean faces cite no supplied source. The evidence does not contain them, so they are unsupported attributions.",
+        "Telecanthus section: the \"100 patients, median 34 mm to 31 mm\" surgical study cites no source and is absent from the supplied evidence. It is an unsupported statistic.",
+        "FAQ/practical tips: the claim that ICD is \"typically about half\" of IPD, and that IPD is about twice ICD, conflicts with the cited 30–31 mm vs 60–62 mm only loosely and is not given a source. It is also inconsistent with the 0.55 telecanthus threshold framing."
+      ],
+      "status": "rejected",
+      "review": {
+        "pass": false,
+        "issues": [
+          "Can You Change Your Intercanthal Distance?: Surgery on inner eyelid corners is mentioned neutrally as \"exists\", and the sentence \"Reconstructive repair after trauma is a different situation\" is the only caveat. The section must put non-medical options first, and its main risks must be stated before any mention of surgery."
+        ]
+      }
+    },
+    "title": "Intercanthal Distance: Normal Range and What It Means",
+    "description": "Intercanthal distance explained: what it measures, typical ranges across populations, how it differs from telecanthus, and how to judge your own eye spacing.",
+    "h1_displayed": "Intercanthal Distance: What It Is, What's Normal, and How to Read Your Own",
+    "reading_time": 9,
+    "tags": [
+      "intercanthal distance",
+      "eye spacing",
+      "facial proportions",
+      "looksmaxxing",
+      "eye area"
+    ],
+    "body_markdown": "Intercanthal distance is the gap between the inner corners of your eyes. It largely decides whether a face reads as having close-set, wide-set or evenly spaced eyes.\n\nLooksmaxxing forums often treat it as a fixed score with one \"ideal\" number. Clinicians treat it as one measurement among several. They read it against your own pupils, your own eye width and the population you come from.\n\nThis guide takes the clinical approach. It covers what the measurement is, what studies report as normal, when eye spacing becomes a medical question, and how to read your own face without being misled by a phone camera.\n\n## What Intercanthal Distance Actually Measures\n\nIntercanthal distance (ICD) is the straight-line distance between the two **medial canthi**. The medial canthus is the point where the upper and lower eyelids meet at the inner corner of each eye. You will also see it called *inner intercanthal distance* or *intercanthal width*.\n\nIn anthropometry the landmark is called the **endocanthion**. A [Hong Kong study of Chinese young adults](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3730197/) defines intercanthal width as the distance between the right and left endocanthions.\n\n### Related distances that get mixed up\n\nThese measurements are often confused online, so it helps to keep them apart:\n\n- **Inner intercanthal distance (ICD):** inner corner to inner corner.\n- **Outer intercanthal distance (OCD):** outer corner to outer corner, across the whole eye line.\n- **Interpupillary distance (IPD):** centre of one pupil to centre of the other. This is the number an optician uses for glasses.\n- **Eye width (palpebral fissure length):** inner corner to outer corner of a single eye.\n\nThe soft tissue of the eyelid corners and the position of the eyes themselves can vary somewhat independently. That is why clinicians compare these numbers rather than relying on one.\n\n### The canthal index\n\nResearchers often turn spacing into a ratio. The **canthal index** is the inner intercanthal distance divided by the outer intercanthal distance, multiplied by 100. A study of Igbo adults used it, and it appears across the anthropometry literature.\n\nA higher index means the inner gap takes up a larger share of the total eye span. A ratio is useful because it doesn't depend on head size or on knowing the exact millimetre scale of a photo.\n\n## What Is a Normal Intercanthal Distance?\n\nA clinical overview of telecanthus gives averages of about **30 to 31 mm** for intercanthal distance and **60 to 62 mm** for interpupillary distance in a typical adult ([ScienceDirect overview](https://www.sciencedirect.com/topics/medicine-and-dentistry/telecanthus)). This is the figure repeated most often online, and it's a reasonable anchor. It is not a universal standard.\n\nThe numbers spread out once you look beyond a single average:\n\n- **An Indian population study** reported an inner intercanthal range of **20 to 36 mm** in both men and women ([Gupta and colleagues, *International Journal of Clinical Practice*](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1742-1241.2003.tb11392.x)).\n- **A paper calculating eye proportions for average and attractive faces** gave an intercanthal distance of about **31.6 mm for an average Caucasian face** and about **37.7 mm for an average Korean face** ([original article, PDF](https://cbc.org.br/wp-content/uploads/2013/07/01122012APS.pdf)).\n- **An Australian cohort** found that East Asian participants had a significantly larger inner intercanthal distance than Caucasian participants. Men also had larger values than women ([Australian periocular study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10371930/)).\n\n### Why one number doesn't fit everyone\n\nThree things make \"normal\" a range rather than a single point:\n\n1. **Ancestry.** Average spacing differs between populations by several millimetres. A figure that is typical in one group sits at the edge of the range in another.\n2. **Sex.** Several studies report slightly larger values in men.\n3. **Method.** Studies use calipers, millimetre rulers or landmarks marked on digital photos. Each method has its own error, so numbers from different papers aren't perfectly comparable.\n\nForum posts and some apps name one exact \"ideal\" intercanthal distance. Usually that number is a single population average applied to everyone, which the data doesn't support.\n\n## The \"One Eye Width\" Rule: Useful Shorthand, Not a Law\n\nThe best-known guideline comes from the classical facial canons. It says the space between your eyes should equal the width of one eye. That gives an even eye, gap, eye pattern across the face. A paper on expanding the classic facial canons describes this 1:1:1 ratio as *postulated*, meaning it was proposed rather than measured as a rule.\n\nSome real-world data doesn't follow it. The Hong Kong study found a canthal index of 44 among Chinese young adults. The authors stated that the traditional rule that eye length equals intercanthal distance does not apply to that group.\n\n### How to use the rule sensibly\n\n- **As a quick visual check:** if the gap looks roughly like one eye width, your spacing is in a common pattern.\n- **Not as a grade:** being a few millimetres either side of the rule is ordinary variation, especially across ancestries.\n- **Not as proof of anything clinical:** the canon is about aesthetic convention, not health.\n\nIn looksmaxxing slang, \"close-set\" and \"wide-set\" get used as verdicts. They are only descriptions, and both appear across a wide range of faces that people find attractive.\n\n## Telecanthus vs Hypertelorism: When Spacing Is a Clinical Question\n\nMost differences in eye spacing are just variation. Two clinical terms come up whenever intercanthal distance is discussed, and they mean different things.\n\n| | Telecanthus | Hypertelorism |\n|---|---|---|\n| What is wider | Distance between the inner eyelid corners | Distance between the bony eye sockets (orbits) |\n| Interpupillary distance | Normal | Increased |\n| Underlying cause | Medial canthal tendons that insert abnormally or are unusually long | The orbits themselves sit further apart |\n\n**Telecanthus** comes from an abnormal insertion or length of the medial canthal tendons, according to [EyeWiki's telecanthus entry](https://eyewiki.org/Telecanthus). These are the tendons that anchor the inner eyelid corners to bone.\n\n**Orbital hypertelorism** is a true lateral shift of the orbits. Inner canthal distance, outer canthal distance and interpupillary distance all increase together.\n\nThe ScienceDirect overview gives the formal definition of telecanthus as a **Mustardé ratio (ICD divided by IPD) greater than 0.55**. The same source notes that an increased intercanthal distance does not necessarily mean telecanthus or hypertelorism. A wide inner gap on its own isn't a diagnosis.\n\nAccording to EyeWiki, telecanthus is often associated with congenital conditions including Down syndrome, fetal alcohol syndrome, Cri du Chat syndrome and Klinefelter syndrome. That association does not work in reverse. Having wide-set inner corners does not suggest you have any of these conditions.\n\nTrauma is another cause. Fractures of the naso-orbito-ethmoid region, where the nose meets the eye sockets, can widen the gap. In one study, 100 patients had imaging after surgical repair to compare against. Their median intercanthal distance went from 34 mm to 31 mm ([naso-orbito-ethmoid fracture study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12731304/)). That is reconstructive surgery for an injury, and it is a decision for the surgeon treating that injury. **Talk to a qualified professional before considering any procedure.**\n\nIf your eye spacing changes after a facial injury, see a doctor rather than measuring it yourself.\n\n## Why Your Photos Can Mislead You\n\nIf you have tried to measure your intercanthal distance from a selfie, you have probably got a different answer every time. That isn't your face changing. It's the photo.\n\n{{IMAGE_2}}\n\nThe common sources of error are:\n\n- **No real scale.** A photo has no millimetres unless something of known size sits in the same plane as your face. Any app that reports your ICD in mm from a plain selfie is estimating, not measuring.\n- **Head rotation.** Turning your head slightly shortens the visible distance on one side and lengthens it on the other.\n- **Camera roll and tilt.** A tilted phone, or a head tipped up or down, changes how the eye corners line up in the frame.\n- **Close-range lenses.** Shooting from very close with a wide phone lens tends to distort central features. As an editorial rule of thumb, shoot from at least arm's length.\n- **Ambiguous landmarks.** Epicanthal folds can cover the true inner corner, and smiling or squinting moves the soft tissue. In the Australian study, landmarks were annotated manually, which shows that even researchers rely on judgment here.\n\nThe practical takeaway is to compare **ratios** rather than millimetres. Your intercanthal distance relative to your own eye width, or to your own interpupillary distance, holds up better across photos than an absolute number.\n\nThe same photo problems apply to a related eye feature, the apparent tilt of your eyes. Aura's [Canthal Tilt Checker](https://app.aura-looksmaxxing.com/tools/canthal-tilt-checker?source=%2Fblog%2Fintercanthal-distance) classifies each eye as upward, approximately level, downward or not assessable. It also reports photo limitations such as camera roll and head pose. It does not measure intercanthal distance and does not give angles in degrees. Its value is in showing how much camera angle changes what you see.\n\n## Practical Tips: Reading Your Own Eye Spacing\n\nThese steps give you a rough, honest read. They are editorial suggestions for a home check, not a clinical method.\n\n1. **Set up a neutral photo.** Hold the camera at eye level, at least arm's length away, with your face square to the lens. Use even light from the front. Keep a neutral expression, with your eyes open and looking into the lens.\n2. **Compare against your own eye width.** Check whether the gap between your inner corners is roughly one eye width, a bit less or a bit more. Treat the answer as a description, not a score.\n3. **Compare against your pupils.** Clinicians judge the inner gap relative to interpupillary distance. Typical adult averages are around 30 to 31 mm for ICD and 60 to 62 mm for IPD. The formal telecanthus threshold is a ratio above 0.55. A photo can't reliably establish that ratio, so if the gap looks clearly wide while your pupils look normally spaced, a clinician is the one to check it.\n4. **Repeat the photo three or four times.** If the result shifts between shots, the photo setup is the variable, not your face.\n5. **Use a mirror and ruler only for a rough number.** Holding a ruler under your eyes in a mirror gives a ballpark figure. Parallax makes it imprecise.\n6. **Escalate real changes.** A visible widening after an injury, or spacing a doctor has already commented on, belongs with a medical professional.\n\n### Styling context\n\nThe following are editorial suggestions, not measured effects. Styling changes which features draw attention. It does not change your anatomy.\n\n- **Brows:** where your brows start relative to your inner eye corners frames the gap. Grooming the inner brow neatly, without over-plucking, keeps the area defined.\n- **Eye makeup (if you wear it):** deeper shades toward the outer corners draw focus outward. Lighter shades at the inner corners brighten that area. Use whichever balance suits the look you want.\n- **Glasses:** frames are built around your interpupillary distance. The bridge width and how far apart the lenses sit visibly frame the space between your eyes. Try frames in person and judge them in a neutral, front-facing mirror.\n- **Rest and hydration:** puffiness around the eyes after poor sleep changes how the whole eye area reads in photos. That has nothing to do with bone or tendon spacing.\n\n{{IMAGE_3}}\n\n## Can You Change Your Intercanthal Distance?\n\nYour intercanthal distance is set by the position of your orbits and the anchoring of your medial canthal tendons. No exercise, massage, taping routine or facial-yoga method changes either.\n\nSurgery that alters the inner eyelid corners exists. **We don't recommend it for appearance.** The main risks include:\n\n- visible scarring\n- asymmetry between the two sides\n- a result that looks unnatural or needs revision\n- the general risks of any surgery\n\nReconstructive repair after trauma is a different situation, and the treating surgeon decides on it.\n\nNon-medical options cover the visual side. These include brow grooming, eyewear choices, makeup if you wear it, and the sleep and general health habits that affect how your eye area looks day to day.\n\n## The Bottom Line\n\nIntercanthal distance is a simple measurement with a lot of misinformation around it.\n\n- Typical adult averages sit around 30 to 31 mm, but normal ranges differ meaningfully across populations and between men and women.\n- The one-eye-width rule is a convenient shorthand that some populations don't follow.\n- Telecanthus and hypertelorism are clinical terms with specific definitions. A clinician, not a selfie, decides whether either applies.\n- If you check your own spacing at home, compare ratios rather than millimetres, and keep the photo setup consistent.",
+    "image_prompts": [
+      {
+        "prompt": "Front-facing portrait of a young adult woman with a calm, neutral expression, photographed at eye level in soft window daylight, framed from forehead to chin so the eyes and inner eye corners are clearly visible. Plain light-grey background, natural skin texture, no makeup emphasis, no text or markings anywhere in the image.",
+        "alt": "Front-facing portrait showing natural eye spacing and intercanthal distance",
+        "purpose": "Introduces the topic by showing the eye area and inner eye corners clearly in a natural, neutral front-facing view."
+      },
+      {
+        "prompt": "A man in his twenties sits on a stool facing a smartphone mounted on a small tripod set at his eye level, about an arm's length away, beside a bright window with even front light. The scene is shown from a side angle so both the person and the level camera setup are visible, with no screens showing content and no text in the image.",
+        "alt": "Person setting up a level, arm's-length phone photo to check eye spacing accurately",
+        "purpose": "Demonstrates the neutral photo setup (camera at eye level, adequate distance, even light) that reduces head-pose and lens distortion errors when judging intercanthal distance."
+      },
+      {
+        "prompt": "Three-quarter portrait of a woman with neatly groomed brows wearing round tortoiseshell glasses with a slim keyhole bridge, seated in a softly lit café with a blurred background. Her expression is relaxed and her hands are out of frame, with no text or logos in the image.",
+        "alt": "Woman wearing round glasses whose bridge frames the space between her eyes",
+        "purpose": "Illustrates the styling context section, showing how eyewear bridge design and brow grooming frame the area between the eyes without changing anatomy."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is a normal intercanthal distance for adults?",
+        "a": "A clinical overview gives an average of about 30 to 31 mm in a typical adult, but normal ranges vary by population and sex. An Indian study reported a range of 20 to 36 mm. An Australian study found larger average values in East Asian participants than in Caucasian participants."
+      },
+      {
+        "q": "Is intercanthal distance the same as interpupillary distance?",
+        "a": "No. Intercanthal distance runs between the inner corners of the eyelids. Interpupillary distance runs between the centres of the pupils. A clinical overview gives typical adult averages of about 30 to 31 mm and 60 to 62 mm respectively. Comparing the two is part of how clinicians separate telecanthus from hypertelorism."
+      },
+      {
+        "q": "Does a wide intercanthal distance mean I have telecanthus?",
+        "a": "Not necessarily. Telecanthus is formally defined as an ICD to IPD ratio above 0.55 with normal pupil spacing. A clinical source notes that an increased intercanthal distance alone does not imply telecanthus or hypertelorism. Only a clinician can assess it properly."
+      },
+      {
+        "q": "Is the one-eye-width rule accurate?",
+        "a": "It's a classical aesthetic guideline, not an established measurement standard. A study of Chinese young adults found a canthal index that does not fit the rule, so treat it as a rough visual check rather than a target."
+      },
+      {
+        "q": "Can an app measure my intercanthal distance from a selfie?",
+        "a": "Not in true millimetres without a reference object of known size in the same plane as your face. Head rotation, camera tilt and lens distortion all shift the result. Ratios such as gap versus eye width are more reliable than absolute numbers from a photo."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Telecanthus - an overview",
+        "url": "https://www.sciencedirect.com/topics/medicine-and-dentistry/telecanthus"
+      },
+      {
+        "title": "Normal periocular anthropometric measurements in an Australian population",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10371930/"
+      },
+      {
+        "title": "Normative Findings for Periocular Anthropometric Measurements among Chinese Young Adults in Hong Kong",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3730197/"
+      },
+      {
+        "title": "Telecanthus - EyeWiki",
+        "url": "https://eyewiki.org/Telecanthus"
+      },
+      {
+        "title": "NORMAL VALUES FOR INNER INTERCANTHAL, INTERPUPILLARY, AND OUTER INTERCANTHAL DISTANCES IN THE INDIAN POPULATION - Gupta - 2003 - International Journal of Clinical Practice - Wiley Online Library",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1742-1241.2003.tb11392.x"
+      },
+      {
+        "title": "ORIGINAL ARTICLE",
+        "url": "https://cbc.org.br/wp-content/uploads/2013/07/01122012APS.pdf"
+      },
+      {
+        "title": "Naso-Orbito-Ethmoid Fractures: Refining the Role of Wires and Plates",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12731304/"
+      }
+    ],
+    "tool_slug": "canthal-tilt-checker",
+    "audience": "everyone"
+  }
+}
