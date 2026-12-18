@@ -1,0 +1,178 @@
+{
+  "slug": "face-framing-layers-vs-curtain-bangs",
+  "reviewedAt": "2026-12-18T19:27:16.449Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": {
+    "status": "passed",
+    "issues": [
+      "Face shape section: attributes claims to HerHairdo, AOL, and Fade Fusion Barbers (also GoHairWow, HerLocks, Peepstune, Sara Carden) that appear nowhere in the supplied evidence or sources list. These unverifiable attributions must be removed or properly sourced."
+    ],
+    "review": {
+      "pass": true,
+      "issues": []
+    }
+  },
+  "sources": [
+    {
+      "title": "Face-Framing Layers & Curtain Bangs",
+      "url": "https://www.whitefox-styling.com/the-whitefox-edit/face-framing-layers-and-curtain-bangs"
+    },
+    {
+      "title": "Face-framing layers: the cut that shapes your whole look",
+      "url": "https://www.arqhair.com/post/face-framing-layers"
+    },
+    {
+      "title": "Face Framing Layers: A Stylist Guide",
+      "url": "https://www.thelookhairsalonla.com/blog/face-framing-layers-guide-glendale"
+    },
+    {
+      "title": "Curtain Bangs vs Face-Framing Layers: Which One Should You Get?",
+      "url": "https://www.mademoisellesalon.net/blog/curtain-bangs-vs-face-framing-layers"
+    },
+    {
+      "title": "Curtain Bangs Guide: Styles, Face Shapes & Styling",
+      "url": "https://newlighthairsalon.com/curtain-bangs/"
+    },
+    {
+      "title": "Face-Framing Layers: How to Choose the Right Length",
+      "url": "https://www.gohairwow.com/posts/face-framing-layers-guide"
+    },
+    {
+      "title": "Face Framing Layers Guide for Your Next Cut",
+      "url": "https://www.fadefusionbarbers.co.uk/post/face-framing-layers-guide-for-your-next-cut"
+    },
+    {
+      "title": "Curtain Bangs: 13 Types, From Cheekbone to Long - HerHairdo",
+      "url": "https://herhairdo.com/curtain-bangs/"
+    },
+    {
+      "title": "22 Face-Framing Hairstyles With Layers That Make Any Cut Better",
+      "url": "https://www.aol.com/22-face-framing-hairstyles-layers-011542862.html"
+    },
+    {
+      "title": "The Honest Truth About Face Framing Layers • HerLocks",
+      "url": "https://herlocks.com/honest-truth-face-framing-layers/"
+    },
+    {
+      "title": "Curtain Bangs vs No Bangs: Maintenance, Time and Grow-Out",
+      "url": "https://www.peepstune.com/curtain-bangs-or-no-bangs-the-lower-maintenance-choice-for-your-hair/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/face-framing-layers-vs-curtain-bangs/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Smiling woman with medium-length chestnut brown hair and center-parted curtain bangs sweeping to each side of her forehead, wearing a cream knit sweater in a bright minimal salon with plants and a round mirror behind her."
+      }
+    },
+    {
+      "image": "/blog/face-framing-layers-vs-curtain-bangs/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Woman with long, dark wavy hair parted near the center, no fringe and forehead fully visible, with face-framing layers falling along her cheekbones and jaw, seen in three-quarter view beside a sunlit window in a cream sweater"
+      }
+    }
+  ],
+  "imageFailures": [
+    {
+      "image": 3,
+      "error": "Image 3 failed validation: Image failed editorial review: [\"Composition does not match the brief: the stylist is seated or crouched beside and facing the client, not standing behind her, and the two are looking at each other rather than at the client's reflection in a mirror.\",\"No large mirror is visible, so the mirror-based consultation (checking texture, shrinkage and the shortest point against the reflection) is not illustrated.\",\"The framing is a medium shot rather than the requested wide shot of the salon.\",\"The client's hair looks long and voluminous, falling past the shoulders, rather than the shoulder-length curls described in the brief.\"]"
+    }
+  ],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 32097,
+      "output": 3713,
+      "estimatedUsd": 0.101324,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 36498,
+      "output": 7250,
+      "estimatedUsd": 0.290992,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8317,
+      "output": 119,
+      "estimatedUsd": 0.017824,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 9635,
+      "output": 7454,
+      "estimatedUsd": 0.18762,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 9720,
+      "output": 16,
+      "estimatedUsd": 0.0196,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1755,
+      "output": 97,
+      "estimatedUsd": 0.00448,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1730,
+      "output": 99,
+      "estimatedUsd": 0.00445,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1726,
+      "output": 346,
+      "estimatedUsd": 0.006912,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1726,
+      "output": 334,
+      "estimatedUsd": 0.006792,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1726,
+      "output": 255,
+      "estimatedUsd": 0.006002,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

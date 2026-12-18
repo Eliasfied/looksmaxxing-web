@@ -9,7 +9,7 @@ heroImage: "/blog/ricketts-e-line/1.webp"
 heroImageAlt: "Side profile of a young woman with dark hair in a loose bun, wearing a light grey knit sweater and standing against a plain light-grey wall with soft window light from the left, showing the nose, lips and chin outlined in profile with a level head and relaxed lips."
 tags: ["ricketts e line", "facial profile", "lip position", "orthodontics", "side profile"]
 readingTime: 9
-related: [dorsal-hump-explained, mandibular-plane-angle, chin-projection-explained]
+related: [mandibular-plane-angle, dorsal-hump-explained, chin-projection-explained]
 faq:
   - q: "What is the Ricketts E-line?"
     a: "It is a reference line drawn from the tip of the nose (pronasale) to the most forward point of the soft-tissue chin (soft-tissue pogonion). Clinicians measure how far each lip sits in front of or behind it to describe lip position in profile."

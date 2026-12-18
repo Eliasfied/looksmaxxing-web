@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "c335a2e059dc6f23fa7501b37e9bdbabe1dd1e0e3f4e49ec6953c7ff2f4f4285",
+  "brief": {
+    "prompt": "A woman with long, dark wavy hair and no fringe, her forehead fully visible, with shorter face framing pieces falling along her cheekbones and jaw and blending into her length. She is photographed in a three-quarter view near a window at home, wearing a simple cream sweater.",
+    "alt": "Long wavy hair with face framing layers and no fringe, forehead uncovered",
+    "purpose": "Illustrates face framing layers as a no-fringe option that shapes the sides of the face while keeping length, contrasting with the curtain bang hero image.",
+    "article": "face-framing-layers-vs-curtain-bangs",
+    "position": 2
+  },
+  "sha256": "86eca1f24225cfc413b6b36eab685d16f51a3b1f1176549bfc305bc13756d01a",
+  "reviewedAt": "2026-12-18T19:26:31.265Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Woman with long, dark wavy hair parted near the center, no fringe and forehead fully visible, with face-framing layers falling along her cheekbones and jaw, seen in three-quarter view beside a sunlit window in a cream sweater"
+  }
+}

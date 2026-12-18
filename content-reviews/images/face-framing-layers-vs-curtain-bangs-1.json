@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "2aab7d0c7f41eba3e1d47b091296326c6ba5002cff8881e9c1b868e832cd0722",
+  "brief": {
+    "prompt": "A woman in her late twenties with medium-length chestnut brown hair and soft center-parted curtain bangs sweeping away to each side of her forehead, photographed from the shoulders up in warm natural daylight. She sits relaxed in a bright, minimal salon with a blurred mirror and plants behind her, the fringe shape clearly visible.",
+    "alt": "Woman with center-parted curtain bangs, illustrating the fringe side of face framing layers vs curtain bangs",
+    "purpose": "Shows the defining trait of curtain bangs: a parted fringe that partly covers the forehead and sweeps outward.",
+    "article": "face-framing-layers-vs-curtain-bangs",
+    "position": 1
+  },
+  "sha256": "b4d6caa2b4d33a21ddbadc9d89ec34d300cce9a2868a0d082784eead2582c13f",
+  "reviewedAt": "2026-12-18T19:26:17.482Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Smiling woman with medium-length chestnut brown hair and center-parted curtain bangs sweeping to each side of her forehead, wearing a cream knit sweater in a bright minimal salon with plants and a round mirror behind her."
+  }
+}

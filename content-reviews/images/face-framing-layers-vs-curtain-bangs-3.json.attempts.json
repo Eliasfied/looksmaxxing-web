@@ -1,0 +1,36 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A wide shot of a hair salon consultation: a stylist standing behind a seated client with shoulder-length curly hair, both looking at the client's reflection in a large mirror and talking. The scene is calm and well lit, with a cape draped over the client and no tools in close-up.\",\"alt\":\"Stylist and client with curly hair discussing a haircut in a salon mirror\",\"purpose\":\"Supports the section on briefing a stylist, showing an in-person consultation where texture, shrinkage and the shortest point get discussed before cutting.\",\"article\":\"face-framing-layers-vs-curtain-bangs\",\"position\":3},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "rejected",
+      "prompt": "A wide shot of a hair salon consultation: a stylist standing behind a seated client with shoulder-length curly hair, both looking at the client's reflection in a large mirror and talking. The scene is calm and well lit, with a cape draped over the client and no tools in close-up.",
+      "issues": [
+        "Composition deviates from the brief: the stylist stands beside/in front of the chair at the left rather than directly behind the seated client, so the 'standing behind the client' staging is not met.",
+        "Not a true wide shot: the frame is a fairly tight crop focused on the two people and mirror rather than an establishing view of the salon.",
+        "Weak illustration of the stated purpose: the stylist's hand rests on the client's back/shoulder area and she looks down at the client's head instead of both engaging via the mirror, so the consultation about texture, shrinkage and shortest point is not clearly conveyed; the stylist's pose and hand placement look slightly awkward.",
+        "Client's hair appears to extend to roughly shoulder length but is shown mostly from behind in the foreground, limiting visibility of curl length/shrinkage that the section is meant to discuss."
+      ]
+    },
+    {
+      "status": "rejected",
+      "prompt": "A wide shot of a hair salon consultation: a stylist standing behind a seated client with shoulder-length curly hair, both looking at the client's reflection in a large mirror and talking. The scene is calm and well lit, with a cape draped over the client and no tools in close-up.\nEDITORIAL CORRECTION: Regenerate a simpler, accurate illustration of the same purpose. Fix these defects from the rejected image: [\"Composition deviates from the brief: the stylist stands beside/in front of the chair at the left rather than directly behind the seated client, so the 'standing behind the client' staging is not met.\",\"Not a true wide shot: the frame is a fairly tight crop focused on the two people and mirror rather than an establishing view of the salon.\",\"Weak illustration of the stated purpose: the stylist's hand rests on the client's back/shoulder area and she looks down at the client's head instead of both engaging via the mirror, so the consultation about texture, shrinkage and shortest point is not clearly conveyed; the stylist's pose and hand placement look slightly awkward.\",\"Client's hair appears to extend to roughly shoulder length but is shown mostly from behind in the foreground, limiting visibility of curl length/shrinkage that the section is meant to discuss.\"]. Avoid text, labels and complex comparative diagrams if they caused the defect.",
+      "issues": [
+        "Composition is not a wide shot: the stylist and client are framed fairly tightly in a cropped, portrait-style view rather than showing the salon environment broadly.",
+        "Stylist is not standing behind the client as briefed; she stands to the side/left, turned in profile toward the client, with her hand on the client's shoulder/hair.",
+        "Client's actual hair appears to be a voluminous, tight-curl texture, roughly shoulder-length or slightly longer; acceptable, but the framing hides the shortest point/length discussion that the article purpose emphasizes.",
+        "The stylist is looking at the client's back/head rather than at the reflection; the brief asked for both to be looking at the client's reflection (only the mirror image shows both smiling at the camera/viewer area, which is inconsistent with the physical poses)."
+      ]
+    },
+    {
+      "status": "rejected",
+      "prompt": "A single clear, natural editorial photograph for this article point: Supports the section on briefing a stylist, showing an in-person consultation where texture, shrinkage and the shortest point get discussed before cutting.. One subject, one scene, realistic lighting and accurate anatomy. No text, letters, numbers or labels anywhere. No diagram, no panels, no side-by-side comparison.",
+      "reduced": true,
+      "issues": [
+        "Composition does not match the brief: the stylist is seated or crouched beside and facing the client, not standing behind her, and the two are looking at each other rather than at the client's reflection in a mirror.",
+        "No large mirror is visible, so the mirror-based consultation (checking texture, shrinkage and the shortest point against the reflection) is not illustrated.",
+        "The framing is a medium shot rather than the requested wide shot of the salon.",
+        "The client's hair looks long and voluminous, falling past the shoulders, rather than the shoulder-length curls described in the brief."
+      ]
+    }
+  ]
+}
