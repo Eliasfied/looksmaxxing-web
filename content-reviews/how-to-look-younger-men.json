@@ -1,0 +1,97 @@
+{
+  "slug": "how-to-look-younger-men",
+  "reviewedAt": "2026-12-19T19:01:39.577Z",
+  "draft": true,
+  "review": {
+    "pass": false,
+    "issues": [
+      "A note on prescription tretinoin: it gives the drug's FDA approval and trial improvements \"for context\" and calls retinol/tretinoin evidence a benefit. For appearance use it must give main risks, such as irritation and pregnancy or safety concerns. It currently only says \"real tradeoffs\" without naming any risks."
+    ]
+  },
+  "textRepair": {
+    "status": "rejected",
+    "issues": [
+      "Step 3 / Prescription tretinoin: it is a drug used for appearance, yet the section sits as a numbered \"Step 3\" and the routine places retinol as a next step. The \"we don't recommend\" sentence is followed by detail on benefits, and non-medical options are not clearly put first within the section.",
+      "Sleep section: the claim that two nights of four hours in bed left perceived trustworthiness unchanged is unsupported by the supplied evidence, which only covers less attractive, less healthy and sleepier. The unsupported 2.9 years/42.6 hours claim is also uncited and unverified."
+    ],
+    "review": {
+      "pass": false,
+      "issues": [
+        "A note on prescription tretinoin: it gives the drug's FDA approval and trial improvements \"for context\" and calls retinol/tretinoin evidence a benefit. For appearance use it must give main risks, such as irritation and pregnancy or safety concerns. It currently only says \"real tradeoffs\" without naming any risks."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Tretinoin for Photodamaged Facial Skin: Systematic Review and Meta-Analysis of Randomized Controlled Trials - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12615114/"
+    },
+    {
+      "title": "Comparative efficacy of topical interventions for facial photoaging: a network meta-analysis",
+      "url": "https://www.nature.com/articles/s41598-025-12597-0"
+    },
+    {
+      "title": "Cues of fatigue: effects of sleep deprivation on facial appearance - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23997369/?dopt=Abstract"
+    },
+    {
+      "title": "Daily Photoprotection Mitigates Seasonal Skin Changes and Supports Skin Longevity: A 1-Year in vivo 3D Multiphoton Microscopy Study - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13758797"
+    },
+    {
+      "title": "Negative effects of restricted sleep on facial appearance and social appeal",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5451790/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 31235,
+      "output": 3617,
+      "estimatedUsd": 0.09864,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 35058,
+      "output": 12544,
+      "estimatedUsd": 0.391112,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8056,
+      "output": 215,
+      "estimatedUsd": 0.018262,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 9273,
+      "output": 6467,
+      "estimatedUsd": 0.166432,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 7933,
+      "output": 125,
+      "estimatedUsd": 0.017116,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
