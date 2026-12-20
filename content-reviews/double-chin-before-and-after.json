@@ -1,0 +1,105 @@
+{
+  "slug": "double-chin-before-and-after",
+  "reviewedAt": "2026-12-20T19:02:07.249Z",
+  "draft": true,
+  "review": {
+    "pass": false,
+    "issues": [
+      "Where a face analysis fits: the free preview and day 1 are described accurately, but the 47% claim, attributed to an Assiut University trial registry entry, is not in the supplied evidence and has no listed source. This is an unsupported source attribution and must be removed or sourced.",
+      "Injections, devices and surgery: the section gives its \"we don't recommend\" statement first, then discusses cryolipolysis, devices and surgery without giving their main risks, as required. It says the sources don't cover the risks, which leaves these procedures without the required risk statement. Add the risks or restructure."
+    ]
+  },
+  "textRepair": {
+    "status": "rejected",
+    "issues": [
+      "Injections, devices and surgery: the section gives detailed Kybella efficacy figures and says \"Talk to a qualified professional before considering this,\" which reads as a neutral next step. It never says the injection should be avoided for appearance, and non-medical options are not restated there.",
+      "Deoxycholic acid injections: the 43% and 72% label figures, the news-coverage figures (13–19% two-grade, 70% one-grade) and the \"iatrogenic\" claim have no supporting evidence in the supplied sources. The news coverage is also uncited. These look like unsupported attributions.",
+      "Devices and surgery: the draft says surgery carries \"the general risks of any operation\" without naming any. The pilot study is described as showing \"no adverse events\" for energy devices, which the evidence does not show. The evidence also does not cover cryolipolysis or liposuction risks.",
+      "Where a face analysis fits: the draft promotes tracking via the paid plan, tying Aura to a double-chin progress goal after a section detailing injection results. The free preview and plan pricing are acceptable, but this framing risks reading as preparation for procedures."
+    ],
+    "review": {
+      "pass": false,
+      "issues": [
+        "Where a face analysis fits: the free preview and day 1 are described accurately, but the 47% claim, attributed to an Assiut University trial registry entry, is not in the supplied evidence and has no listed source. This is an unsupported source attribution and must be removed or sourced.",
+        "Injections, devices and surgery: the section gives its \"we don't recommend\" statement first, then discusses cryolipolysis, devices and surgery without giving their main risks, as required. It says the sources don't cover the risks, which leaves these procedures without the required risk statement. Add the risks or restructure."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "label",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/206333s005lbl.pdf"
+    },
+    {
+      "title": "FDA Clears Deoxycholic Acid (Kybella) for Double Chins",
+      "url": "https://www.medscape.com/viewarticle/843937"
+    },
+    {
+      "title": "Nonsurgical Management of Submental Fullness for Double Chin Reduction: A Systematic Review - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13286136/"
+    },
+    {
+      "title": "Facial Contouring Through Jaw Exercises: A Report of Two Cases Examining Efficacy and Consumer Expectations",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11681191/"
+    },
+    {
+      "title": "Anatomical Consideration for Double Chin Thread Lifting",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12163971/"
+    },
+    {
+      "title": "Adipocyte Apoptosis Following a Novel Method for Double Chin Reduction: A Pilot Human Histology Study",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11743306/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 31400,
+      "output": 3242,
+      "estimatedUsd": 0.09522,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 34413,
+      "output": 11239,
+      "estimatedUsd": 0.362432,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8395,
+      "output": 385,
+      "estimatedUsd": 0.02064,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 9059,
+      "output": 8971,
+      "estimatedUsd": 0.215656,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8850,
+      "output": 203,
+      "estimatedUsd": 0.01973,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
