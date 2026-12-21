@@ -1,0 +1,108 @@
+{
+  "slug": "bloatmaxxing",
+  "reviewedAt": "2026-12-21T22:20:14.250Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": {
+    "status": "passed",
+    "issues": [
+      "How it relates to looksmaxxing: the Express Gazette link is cited for 'severe calorie restriction and unregulated steroid use', but the supplied evidence only says looksmaxxing ranges from face wash to 'bonesmashing'. The calorie restriction and steroid details are unsupported, so this is a fabricated source attribution. Correct the wording or remove the claim."
+    ],
+    "review": {
+      "pass": true,
+      "issues": []
+    }
+  },
+  "sources": [
+    {
+      "title": "-maxxing",
+      "url": "https://en.wikipedia.org/wiki/-maxxing"
+    },
+    {
+      "title": "Bloatmaxxing meaning - Brainworms Glossary",
+      "url": "https://www.brainworms.lgbt/seo/term/bloatmaxxing/"
+    },
+    {
+      "title": "Urban Dictionary: Bloatlemaxxing",
+      "url": "https://www.urbandictionary.com/define.php?term=Bloatlemaxxing"
+    },
+    {
+      "title": "Looksmaxing Terminology Handbook for Normies",
+      "url": "https://looksmax.org/threads/looksmaxing-terminology-handbook-for-normies.1880493/"
+    },
+    {
+      "title": "Looksmaxxing Glossary 2026: Dictionary of Slang and Terms",
+      "url": "https://looksmaxxing.guide/en/looks/looksmaxxing-glossary/"
+    },
+    {
+      "title": "Looksmaxxing terms: a plain-English glossary",
+      "url": "https://realworldappeal.com/en/blog/looksmaxxing-glossary"
+    },
+    {
+      "title": "Bloat Maxx",
+      "url": "https://www.tiktok.com/discover/Bloat-maxx"
+    },
+    {
+      "title": "Urban Dictionary: bloatmaxing",
+      "url": "https://www.urbandictionary.com/define.php?term=bloatmaxing"
+    },
+    {
+      "title": "Researchers describe looksmaxxing trend that ranges from skin care to \"bonesmashing\" - The Express Gazette",
+      "url": "https://www.express-gazette.com/health/researchers-describe-looksmaxxing-trend-that-ranges-from-skin-care-to-bonesmashing-301711"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 28553,
+      "output": 3364,
+      "estimatedUsd": 0.090746,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 30774,
+      "output": 4788,
+      "estimatedUsd": 0.218856,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 5731,
+      "output": 140,
+      "estimatedUsd": 0.012862,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 6150,
+      "output": 3050,
+      "estimatedUsd": 0.0856,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 5738,
+      "output": 16,
+      "estimatedUsd": 0.011636,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
