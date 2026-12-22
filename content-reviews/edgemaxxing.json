@@ -1,0 +1,75 @@
+{
+  "slug": "edgemaxxing",
+  "reviewedAt": "2026-12-22T20:39:38.046Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "\"Looksmaxxing\" Is Trending on TikTok, and as a Mom of a Teen Boy, I'm Concerned",
+      "url": "https://www.purewow.com/family/looksmaxxing-parent-opinion"
+    },
+    {
+      "title": "'Looksmaxxing' is the disturbing TikTok trend turning young men into incels",
+      "url": "https://theconversation.com/looksmaxxing-is-the-disturbing-tiktok-trend-turning-young-men-into-incels-221724"
+    },
+    {
+      "title": "Urban Dictionary: Edgemaxxing",
+      "url": "https://www.urbandictionary.com/define.php?term=Edgemaxxing"
+    },
+    {
+      "title": "Edging / Edge",
+      "url": "https://knowyourmeme.com/memes/edging-edge"
+    },
+    {
+      "title": "-maxxing",
+      "url": "https://en.wikipedia.org/wiki/-maxxing"
+    },
+    {
+      "title": "Semen Retention: What You Need to Know",
+      "url": "https://www.coelle.app/post/semen-retention-what-you-need-to-know"
+    },
+    {
+      "title": "Semen Retention: Benefits, Testosterone & Fertility Evidence - Dr Jack Crozier",
+      "url": "https://www.drjackcrozier.com.au/blog/semen-retention"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 48025,
+      "output": 3125,
+      "estimatedUsd": 0.1273,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 30879,
+      "output": 4699,
+      "estimatedUsd": 0.217496,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 5091,
+      "output": 16,
+      "estimatedUsd": 0.010342,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
