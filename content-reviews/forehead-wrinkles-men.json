@@ -1,0 +1,90 @@
+{
+  "slug": "forehead-wrinkles-men",
+  "reviewedAt": "2026-12-23T20:23:51.733Z",
+  "draft": true,
+  "review": {
+    "pass": false,
+    "issues": [
+      "Botox/fillers/retinoids section: Prescription tretinoin is a drug used for appearance here, yet it is framed as a doctor's decision for 'skin conditions' with no appearance advice or main risks. Needs a clear appearance warning and risks such as irritation and sun sensitivity.",
+      "Botox/fillers section: Botox and filler risks are given only as unsourced lists, and the Aesthetic Surgery Journal source covers dosing, not risks. The closing 'talk to a professional before considering any of these' reads as a neutral next step, so remove it."
+    ]
+  },
+  "textRepair": {
+    "status": "rejected",
+    "issues": [
+      "Unverified external link: https://www.jidonline.org/article/S0022-202X(17"
+    ],
+    "review": {
+      "pass": false,
+      "issues": [
+        "Botox/fillers/retinoids section: Prescription tretinoin is a drug used for appearance here, yet it is framed as a doctor's decision for 'skin conditions' with no appearance advice or main risks. Needs a clear appearance warning and risks such as irritation and sun sensitivity.",
+        "Botox/fillers section: Botox and filler risks are given only as unsourced lists, and the Aesthetic Surgery Journal source covers dosing, not risks. The closing 'talk to a professional before considering any of these' reads as a neutral next step, so remove it."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Lifestyle and Physiological Factors Associated with Facial Wrinkling in Men and Women - Journal of Investigative Dermatology",
+      "url": "https://www.jidonline.org/article/S0022-202X(17)31408-2/fulltext"
+    },
+    {
+      "title": "Facial skin aging: an integrative analysis of genetics, epigenetics, and lifestyle factors",
+      "url": "https://link.springer.com/article/10.1007/s11357-025-02067-w"
+    },
+    {
+      "title": "Gender-dependent differences in degree of facial wrinkles",
+      "url": "https://www.researchgate.net/publication/221736571_Gender-dependent_differences_in_degree_of_facial_wrinkles"
+    },
+    {
+      "title": "Onabotulinumtoxin Type A Dosage for Upper Face Expression Lines in Males: A Systematic Review of Current Recommendations",
+      "url": "https://academic.oup.com/asj/article/41/12/1439/6127009"
+    },
+    {
+      "title": "DS-00837-2014 797..803",
+      "url": "https://skindcderm.com/wp-content/uploads/2021/05/18646.pdf"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 30961,
+      "output": 3951,
+      "estimatedUsd": 0.101432,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 35041,
+      "output": 10041,
+      "estimatedUsd": 0.340984,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 8710,
+      "output": 5983,
+      "estimatedUsd": 0.1545,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 7909,
+      "output": 201,
+      "estimatedUsd": 0.017828,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
