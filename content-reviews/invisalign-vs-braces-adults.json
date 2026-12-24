@@ -1,0 +1,140 @@
+{
+  "slug": "invisalign-vs-braces-adults",
+  "reviewedAt": "2026-12-24T20:27:51.212Z",
+  "draft": true,
+  "review": {
+    "pass": false,
+    "issues": [
+      "Keeping Appearance in Perspective: Orthodontic treatment is a medical-type appearance procedure, yet the section links to Aura's face analysis as the alternative. Aura is presented right beside orthodontics, which could read as preparation. The draft also never states orthodontic risks. Needs explicit risks and a clear separation.",
+      "Treatment time / Side-by-side: the NCT07716007 clinical trial protocol is cited as a study finding that 'Invisalign finished 5.7 months sooner', which conflicts with the 4.8-months-longer trial. The protocol evidence snippet is truncated, so the adult comparison is not clearly supported."
+    ]
+  },
+  "textRepair": {
+    "status": "rejected",
+    "issues": [
+      "Sources/Table: The AAO comparison page is cited for braces visibility, ceramic options and eating or discomfort details that the supplied evidence does not show. Evidence supports only scope, 22-hour wear, diet and cleaning.",
+      "Source attributions: Several specific claims (56.25% and 97.5% AAO survey figures, 48 vs 48 Invisalign study, 66-patient trial, 8-study microbiota review, 80-adult anxiety pilot) have no supplied evidence or listed source, so they are unverifiable and risk being fabricated.",
+      "Discomfort FAQ: It attributes 'both cause discomfort at start or changes' to the AAO. The supplied AAO evidence says nothing about discomfort, so the attribution is unsupported."
+    ],
+    "review": {
+      "pass": false,
+      "issues": [
+        "Keeping Appearance in Perspective: Orthodontic treatment is a medical-type appearance procedure, yet the section links to Aura's face analysis as the alternative. Aura is presented right beside orthodontics, which could read as preparation. The draft also never states orthodontic risks. Needs explicit risks and a clear separation.",
+        "Treatment time / Side-by-side: the NCT07716007 clinical trial protocol is cited as a study finding that 'Invisalign finished 5.7 months sooner', which conflicts with the 4.8-months-longer trial. The protocol evidence snippet is truncated, so the adult comparison is not clearly supported."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "Adult Orthodontics: Smile with Confidence at Any Age",
+      "url": "https://aaoinfo.org/adult-orthodontics/"
+    },
+    {
+      "title": "Aligners vs. Braces: A Comparison",
+      "url": "https://aaoinfo.org/whats-trending/braces-vs-clear-aligners/"
+    },
+    {
+      "title": "A comparison of treatment effectiveness between clear aligner and fixed appliance therapies - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30674307/"
+    },
+    {
+      "title": "Comparative impact of clear aligners versus fixed orthodontic appliances on periodontal health, pain, and quality of life: a systematic review and meta-analysis - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13253859/"
+    },
+    {
+      "title": "Comparative effectiveness of clear aligners and fixed appliances in orthodontic movement of the anterior teeth in adults: A systematic review - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1761722725001196"
+    },
+    {
+      "title": "1 in 3 Orthodontic Patients is an Adult: Why Adult Braces Are Trending",
+      "url": "https://aaoinfo.org/blog/number-of-adults-seeing-an-orthodontist-is-at-an-all-time-high/"
+    },
+    {
+      "title": "Insight into clear aligner therapy protocols and preferences among members of the American Association of Orthodontists in the United States and Canada - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10294583/"
+    },
+    {
+      "title": "Overview of systematic reviews and meta-analyses assessing the predictability and clinical effectiveness of clear aligner therapy - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2772559623000123"
+    },
+    {
+      "title": "Bone Level Changes Using Clear Aligners Compared to Fixed Appliances in Non-Extraction Treatment of Adults",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/07/NCT07716007/Prot_SAP_000.pdf"
+    },
+    {
+      "title": "Comparative Analysis of Braces and Aligners: Long-Term Orthodontic Outcomes - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39346382/"
+    },
+    {
+      "title": "Invisalign vs Braces: What the Evidence Says for Each Type of Case",
+      "url": "https://mosdenthospital.com/journal/invisalign-vs-braces-which-orthodontic-treatment-is-right-for-you"
+    },
+    {
+      "title": "A longitudinal pilot study examining the influence of the orthodontic system chosen in adult patients (brackets versus aligners) on oral health-related quality of life and anxiety",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11212429/"
+    },
+    {
+      "title": "Changes in the Oral Microbiota with the Use of Aligners vs. Braces: A Systematic Review",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11642593/"
+    },
+    {
+      "title": "Adult orthodontics in Austin",
+      "url": "https://kunikorthodontics.com/treatments/adults/"
+    },
+    {
+      "title": "Clear aligner's adverse effects: A systematic review protocol",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11065214/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 30547,
+      "output": 3657,
+      "estimatedUsd": 0.097664,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 34555,
+      "output": 11724,
+      "estimatedUsd": 0.3727,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8548,
+      "output": 268,
+      "estimatedUsd": 0.019776,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 9749,
+      "output": 9501,
+      "estimatedUsd": 0.229016,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 10937,
+      "output": 231,
+      "estimatedUsd": 0.024184,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
