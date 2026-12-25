@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "8f252957782ac074381675643feef31073a685538c82c29a91d6e75e94e5d182",
+  "brief": {
+    "prompt": "A person with neatly groomed natural brows wearing thin metal-rimmed glasses whose top line follows the brow, seated in a bright cafe with a soft-focus background. The framing is a head-and-shoulders view with a calm, relaxed expression, so the eye area and frames are clearly visible.",
+    "alt": "Person wearing thin frames that follow the brow line, framing a relaxed eye opening",
+    "purpose": "Illustrates the non-medical levers of brow grooming and frame choice for how open and rested the eyes look.",
+    "article": "eye-aperture-almondness",
+    "position": 3
+  },
+  "sha256": "83b8799f2c06eceba49c3e6217d10e86163afd546605adb4f4b493de1aede97f",
+  "reviewedAt": "2026-12-25T20:23:33.068Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Person with dark shoulder-length hair and neatly groomed brows wearing thin gold metal-rimmed glasses whose top edge follows the brow line, smiling calmly in a bright cafe with soft-focus plants and tables behind them"
+  }
+}

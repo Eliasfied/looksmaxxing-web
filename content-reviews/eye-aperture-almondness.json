@@ -1,0 +1,129 @@
+{
+  "slug": "eye-aperture-almondness",
+  "reviewedAt": "2026-12-25T20:23:33.104Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "Palpebral Fissure - an overview",
+      "url": "https://www.sciencedirect.com/topics/medicine-and-dentistry/palpebral-fissure"
+    },
+    {
+      "title": "Eyelid Anatomy — Ophthalmology Review",
+      "url": "https://www.ophthalmologyreview.org/bcsc-fundamentals/eyelid-anatomy"
+    },
+    {
+      "title": "Expressing fear enhances sensory acquisition",
+      "url": "https://sanlab.psych.ucla.edu/wp-content/uploads/sites/31/2016/03/Susskind_et_al_NN_2008.pdf"
+    },
+    {
+      "title": "Fear expressions enhance eye gaze discrimination",
+      "url": "https://jov.arvojournals.org/article.aspx?articleid=2138749"
+    },
+    {
+      "title": "Improving Driver Drowsiness Detection via Personalized EAR/MAR Thresholds and CNN-Based Classification",
+      "url": "https://arxiv.org/pdf/2604.22479"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/eye-aperture-almondness/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Close-up front-facing portrait of a young woman with long dark brown wavy hair and light green-hazel eyes, with a relaxed neutral expression, softly lit against a plain warm beige background, with both eyes and eyelids clearly visible."
+      }
+    },
+    {
+      "image": "/blog/eye-aperture-almondness/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Person with dark shoulder-length hair and neatly groomed brows wearing thin gold metal-rimmed glasses whose top edge follows the brow line, smiling calmly in a bright cafe with soft-focus plants and tables behind them"
+      }
+    }
+  ],
+  "imageFailures": [
+    {
+      "image": 2,
+      "error": "Image 2 failed validation: Image failed editorial review: [\"Subject mismatch: the brief requires a man in his thirties, but the image shows a woman with long dark hair.\",\"Missing scene elements: no desk, no bright window, and no phone held at eye level for a selfie are visible.\",\"Composition mismatch: this is a tight, front-facing headshot, not the requested side-angle shot showing both the person and the phone position.\",\"Fails the stated article purpose: it does not illustrate the eye-level camera and soft front window-light setup for photographing eye shape accurately.\"]"
+    }
+  ],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 29917,
+      "output": 3227,
+      "estimatedUsd": 0.092104,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 32842,
+      "output": 8662,
+      "estimatedUsd": 0.304608,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8236,
+      "output": 16,
+      "estimatedUsd": 0.016632,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1721,
+      "output": 101,
+      "estimatedUsd": 0.004452,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1732,
+      "output": 305,
+      "estimatedUsd": 0.006514,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1732,
+      "output": 372,
+      "estimatedUsd": 0.007184,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1732,
+      "output": 274,
+      "estimatedUsd": 0.006204,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1718,
+      "output": 100,
+      "estimatedUsd": 0.004436,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

@@ -1,0 +1,35 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A man in his thirties sitting at a desk facing a bright window, holding a phone at his own eye level to take a straight-on selfie, with soft front light illuminating his face evenly. The room is simple and uncluttered, and the shot is taken from slightly to the side so both the man and the phone position are clearly visible.\",\"alt\":\"Man taking an eye-level selfie in front-facing window light to photograph his eye shape accurately\",\"purpose\":\"Shows the eye-level camera and soft front lighting setup that reduces distortion when judging almond eye shape and aperture from photos.\",\"article\":\"eye-aperture-almondness\",\"position\":2},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "rejected",
+      "prompt": "A man in his thirties sitting at a desk facing a bright window, holding a phone at his own eye level to take a straight-on selfie, with soft front light illuminating his face evenly. The room is simple and uncluttered, and the shot is taken from slightly to the side so both the man and the phone position are clearly visible.",
+      "issues": [
+        "The man is not facing the window; he sits sideways to it with his face in profile/three-quarter view, so the soft front-light setup from the brief is not shown. Window light hits the side of his face instead of illuminating it evenly from the front.",
+        "The phone is held up and away at arm's length with the camera lenses facing the viewer, so it is unclear he is taking a straight-on selfie. The phone is above and to the side of his eye line rather than at eye level in front of his face, and his gaze is not directed at the lens.",
+        "The image does not illustrate the stated purpose of showing an eye-level camera and front-lighting setup that reduces distortion when judging almond eye shape; the pose and lighting would mislead readers about correct technique."
+      ]
+    },
+    {
+      "status": "rejected",
+      "prompt": "A man in his thirties sitting at a desk facing a bright window, holding a phone at his own eye level to take a straight-on selfie, with soft front light illuminating his face evenly. The room is simple and uncluttered, and the shot is taken from slightly to the side so both the man and the phone position are clearly visible.\nEDITORIAL CORRECTION: Regenerate a simpler, accurate illustration of the same purpose. Fix these defects from the rejected image: [\"The man is not facing the window; he sits sideways to it with his face in profile/three-quarter view, so the soft front-light setup from the brief is not shown. Window light hits the side of his face instead of illuminating it evenly from the front.\",\"The phone is held up and away at arm's length with the camera lenses facing the viewer, so it is unclear he is taking a straight-on selfie. The phone is above and to the side of his eye line rather than at eye level in front of his face, and his gaze is not directed at the lens.\",\"The image does not illustrate the stated purpose of showing an eye-level camera and front-lighting setup that reduces distortion when judging almond eye shape; the pose and lighting would mislead readers about correct technique.\"]. Avoid text, labels and complex comparative diagrams if they caused the defect.",
+      "issues": [
+        "Lighting does not match the brief: the window is beside/behind the phone-side of the frame, so the face is lit from the side/front-side rather than evenly from a bright window he is facing; the right side of his face shows shading.",
+        "The man is not looking into the phone camera: the phone's rear camera lenses face the viewer and he gazes toward the phone/viewer-left rather than a front-facing lens, so this does not read as a straight-on selfie and fails to model the eye-level, camera-facing technique the article purpose requires.",
+        "He is seated sideways to the window rather than facing it, contradicting the brief ('facing a bright window').",
+        "Phone is held at arm's length to the side, slightly above/beside eye level rather than directly in front of the face at eye level, so it does not clearly demonstrate the low-distortion setup for judging eye shape and aperture."
+      ]
+    },
+    {
+      "status": "rejected",
+      "prompt": "A single clear, natural editorial photograph for this article point: Shows the eye-level camera and soft front lighting setup that reduces distortion when judging almond eye shape and aperture from photos.. One subject, one scene, realistic lighting and accurate anatomy. No text, letters, numbers or labels anywhere. No diagram, no panels, no side-by-side comparison.",
+      "reduced": true,
+      "issues": [
+        "Subject mismatch: the brief requires a man in his thirties, but the image shows a woman with long dark hair.",
+        "Missing scene elements: no desk, no bright window, and no phone held at eye level for a selfie are visible.",
+        "Composition mismatch: this is a tight, front-facing headshot, not the requested side-angle shot showing both the person and the phone position.",
+        "Fails the stated article purpose: it does not illustrate the eye-level camera and soft front window-light setup for photographing eye shape accurately."
+      ]
+    }
+  ]
+}
