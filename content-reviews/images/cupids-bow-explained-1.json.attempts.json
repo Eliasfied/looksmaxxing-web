@@ -1,0 +1,24 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A close-up portrait of the lower half of an adult woman's face in soft natural window light, showing a clearly visible, naturally defined cupid's bow on her upper lip with no makeup, relaxed closed mouth, and smooth healthy lips. Neutral warm background, gentle shadow along the philtrum, calm and realistic photographic style.\",\"alt\":\"Close-up of a natural cupid's bow on the upper lip in soft window light\",\"purpose\":\"Shows what a cupid's bow looks like on a real face: the two peaks and central dip at the top of the upper lip.\",\"article\":\"cupids-bow-explained\",\"position\":1},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "rejected",
+      "prompt": "A close-up portrait of the lower half of an adult woman's face in soft natural window light, showing a clearly visible, naturally defined cupid's bow on her upper lip with no makeup, relaxed closed mouth, and smooth healthy lips. Neutral warm background, gentle shadow along the philtrum, calm and realistic photographic style.",
+      "issues": [
+        "The cupid's bow is not clearly defined: the upper lip's vermilion border is soft and blurred, and the two peaks and central dip are subtle and hard to distinguish, so the image does not effectively show the stated purpose (two peaks and central dip).",
+        "The philtrum is faint, with only slight shading and no distinct philtral ridges leading to the peaks, which weakens illustration of the cupid's bow anatomy.",
+        "The lips appear to have a slight tint or gloss, which conflicts with the 'no makeup' brief.",
+        "The lip surface texture looks somewhat artificial (uniformly pronounced vertical lines on the lower lip) and the overall rendering is slightly over-smoothed, giving a synthetic look."
+      ]
+    },
+    {
+      "status": "passed",
+      "prompt": "A close-up portrait of the lower half of an adult woman's face in soft natural window light, showing a clearly visible, naturally defined cupid's bow on her upper lip with no makeup, relaxed closed mouth, and smooth healthy lips. Neutral warm background, gentle shadow along the philtrum, calm and realistic photographic style.\nEDITORIAL CORRECTION: Regenerate a simpler, accurate illustration of the same purpose. Fix these defects from the rejected image: [\"The cupid's bow is not clearly defined: the upper lip's vermilion border is soft and blurred, and the two peaks and central dip are subtle and hard to distinguish, so the image does not effectively show the stated purpose (two peaks and central dip).\",\"The philtrum is faint, with only slight shading and no distinct philtral ridges leading to the peaks, which weakens illustration of the cupid's bow anatomy.\",\"The lips appear to have a slight tint or gloss, which conflicts with the 'no makeup' brief.\",\"The lip surface texture looks somewhat artificial (uniformly pronounced vertical lines on the lower lip) and the overall rendering is slightly over-smoothed, giving a synthetic look.\"]. Avoid text, labels and complex comparative diagrams if they caused the defect.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Close-up of the lower half of a woman's face in soft natural light, showing a relaxed closed mouth with natural-toned lips and a visible cupid's bow—two peaks with a central dip along the upper lip—plus the nose, philtrum, and chin."
+      }
+    }
+  ]
+}

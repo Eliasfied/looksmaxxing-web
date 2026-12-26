@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A man in his thirties with a neatly groomed short beard and mustache, photographed in three-quarter view in a bright bathroom, with the mustache trimmed cleanly above his upper lip so the lip outline is visible. Natural side lighting, white tiles and a towel in the background, relaxed neutral expression.\",\"alt\":\"Man with a mustache trimmed above the upper lip so his cupid's bow is visible\",\"purpose\":\"Illustrates the grooming tip that keeping facial hair above the vermilion border lets the upper lip outline show.\",\"article\":\"cupids-bow-explained\",\"position\":3},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A man in his thirties with a neatly groomed short beard and mustache, photographed in three-quarter view in a bright bathroom, with the mustache trimmed cleanly above his upper lip so the lip outline is visible. Natural side lighting, white tiles and a towel in the background, relaxed neutral expression.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Man in his thirties with short dark hair and a neatly groomed beard and mustache, shown in three-quarter view in a bright white-tiled bathroom; the mustache is trimmed above the upper lip so the lip outline is visible."
+      }
+    }
+  ]
+}

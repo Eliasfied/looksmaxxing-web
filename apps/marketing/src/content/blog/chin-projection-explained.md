@@ -9,7 +9,7 @@ heroImage: "/blog/chin-projection-explained/1.webp"
 heroImageAlt: "Side profile of a young man with short dark hair and light stubble, wearing a navy sweater, facing right against a plain light grey background, with forehead, nose, lips, chin and neck clearly outlined"
 tags: ["chin projection", "facial profile", "jawline", "looksmaxxing", "grooming"]
 readingTime: 9
-related: [beard-growth-guide, bonesmashing-truth, facial-harmony-guide]
+related: [how-to-get-rid-of-double-chin, beard-growth-guide, bonesmashing-truth]
 faq:
   - q: "What is considered good chin projection?"
     a: "A commonly cited clinical guideline places the chin roughly in line with the lower lip in men and 1 to 2 mm behind it in women. Different measurement methods and populations give different figures, so treat it as a reference range rather than a strict target."

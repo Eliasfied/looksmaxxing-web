@@ -1,13 +1,10 @@
 {
   "slug": "cupids-bow-explained",
-  "reviewedAt": "2026-11-12T21:42:21.548Z",
-  "draft": true,
+  "reviewedAt": "2026-12-26T13:56:37.734Z",
+  "draft": false,
   "review": {
-    "pass": false,
-    "issues": [
-      "Editorial review pending.",
-      "Unexpected non-whitespace character after JSON at position 349 (line 3 column 1)"
-    ]
+    "pass": true,
+    "issues": []
   },
   "textRepair": {
     "status": "started",
@@ -21,16 +18,20 @@
       "url": "https://my.clevelandclinic.org/health/body/lip-anatomy"
     },
     {
-      "title": "The Modified Cupid's Bow Lips: A Dominant Aesthetic Trend in Lip Augmentation-A Clinical and Statistical Analysis - PubMed",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41947347/"
-    },
-    {
       "title": "The Lips",
       "url": "https://plasticsurgerykey.com/the-lips-2/"
     },
     {
       "title": "Cupid - Etymology, Origin & Meaning",
       "url": "https://www.etymonline.com/word/Cupid"
+    },
+    {
+      "title": "Cupid's bow",
+      "url": "https://en.wikipedia.org/wiki/Cupid's_bow"
+    },
+    {
+      "title": "The Modified Cupid's Bow Lips: A Dominant Aesthetic Trend in Lip Augmentation-A Clinical and Statistical Analysis - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41947347/"
     },
     {
       "title": "Secondary Bilateral Cleft Lip Deformity Correction With Modified Double Z-Plasty to Reconstruct Cupid’s Bow",
@@ -42,7 +43,32 @@
     }
   ],
   "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
-  "imageReviews": [],
+  "imageReviews": [
+    {
+      "image": "/blog/cupids-bow-explained/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Close-up of the lower half of a woman's face in soft natural light, showing a relaxed closed mouth with natural-toned lips and a visible cupid's bow—two peaks with a central dip along the upper lip—plus the nose, philtrum, and chin."
+      }
+    },
+    {
+      "image": "/blog/cupids-bow-explained/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Berry-toned lip liner pencil, matching lipstick and a small open tin of lip balm arranged on a light stone vanity beside a round gold-framed mirror, with a vase of small white flowers and a window in soft daylight."
+      }
+    },
+    {
+      "image": "/blog/cupids-bow-explained/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Man in his thirties with short dark hair and a neatly groomed beard and mustache, shown in three-quarter view in a bright white-tiled bathroom; the mustache is trimmed above the upper lip so the lip outline is visible."
+      }
+    }
+  ],
   "imageFailures": [],
   "imageSettings": {
     "width": 1024,
@@ -52,44 +78,141 @@
   "usage": [
     {
       "model": "claude-sonnet-5-5",
-      "stage": "research",
-      "input": 30897,
-      "output": 3006,
-      "estimatedUsd": 0.091854,
-      "searches": 3
-    },
-    {
-      "model": "claude-opus-5-5",
-      "stage": "article",
-      "input": 33545,
-      "output": 7084,
-      "estimatedUsd": 0.27586,
+      "stage": "text-review",
+      "input": 8619,
+      "output": 16,
+      "estimatedUsd": 0.017398,
       "searches": 0
     },
     {
       "model": "claude-sonnet-5-5",
-      "stage": "text-review",
-      "input": 7595,
-      "output": 123,
-      "estimatedUsd": 0.01642,
-      "searches": 0
-    },
-    {
-      "model": "claude-opus-5-5",
-      "stage": "article-repair",
-      "input": 8229,
-      "output": 6244,
-      "estimatedUsd": 0.157796,
+      "stage": "image-review",
+      "input": 1732,
+      "output": 316,
+      "estimatedUsd": 0.006624,
       "searches": 0
     },
     {
       "model": "claude-sonnet-5-5",
-      "stage": "text-review",
-      "input": 7719,
-      "output": 168,
-      "estimatedUsd": 0.017118,
+      "stage": "image-review",
+      "input": 1732,
+      "output": 117,
+      "estimatedUsd": 0.004634,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1738,
+      "output": 96,
+      "estimatedUsd": 0.004436,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1723,
+      "output": 97,
+      "estimatedUsd": 0.004416,
       "searches": 0
     }
   ],
-  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups.",
+  "previousAttempts": [
+    {
+      "slug": "cupids-bow-explained",
+      "reviewedAt": "2026-11-12T21:42:21.548Z",
+      "draft": true,
+      "review": {
+        "pass": false,
+        "issues": [
+          "Editorial review pending.",
+          "Unexpected non-whitespace character after JSON at position 349 (line 3 column 1)"
+        ]
+      },
+      "textRepair": {
+        "status": "started",
+        "issues": [
+          "Trend section: the draft says 62.7% of patients preferred Modified Cupid's bow lips and 73.9% in the 31–40 group, plus 31 patients. The supplied evidence is truncated and confirms only 67 patients and an age correlation. The figures, age range and 31-person group are unverified and may be fabricated."
+        ]
+      },
+      "sources": [
+        {
+          "title": "Lip Anatomy",
+          "url": "https://my.clevelandclinic.org/health/body/lip-anatomy"
+        },
+        {
+          "title": "The Modified Cupid's Bow Lips: A Dominant Aesthetic Trend in Lip Augmentation-A Clinical and Statistical Analysis - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41947347/"
+        },
+        {
+          "title": "The Lips",
+          "url": "https://plasticsurgerykey.com/the-lips-2/"
+        },
+        {
+          "title": "Cupid - Etymology, Origin & Meaning",
+          "url": "https://www.etymonline.com/word/Cupid"
+        },
+        {
+          "title": "Secondary Bilateral Cleft Lip Deformity Correction With Modified Double Z-Plasty to Reconstruct Cupid’s Bow",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12223883/"
+        },
+        {
+          "title": "Cupid's Bow Leveling and Preservation of Lip Height and Width: A Modified Rotation-Advancement Technique - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36727813/"
+        }
+      ],
+      "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+      "imageReviews": [],
+      "imageFailures": [],
+      "imageSettings": {
+        "width": 1024,
+        "height": 1024,
+        "quality": "low"
+      },
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "stage": "research",
+          "input": 30897,
+          "output": 3006,
+          "estimatedUsd": 0.091854,
+          "searches": 3
+        },
+        {
+          "model": "claude-opus-5-5",
+          "stage": "article",
+          "input": 33545,
+          "output": 7084,
+          "estimatedUsd": 0.27586,
+          "searches": 0
+        },
+        {
+          "model": "claude-sonnet-5-5",
+          "stage": "text-review",
+          "input": 7595,
+          "output": 123,
+          "estimatedUsd": 0.01642,
+          "searches": 0
+        },
+        {
+          "model": "claude-opus-5-5",
+          "stage": "article-repair",
+          "input": 8229,
+          "output": 6244,
+          "estimatedUsd": 0.157796,
+          "searches": 0
+        },
+        {
+          "model": "claude-sonnet-5-5",
+          "stage": "text-review",
+          "input": 7719,
+          "output": 168,
+          "estimatedUsd": 0.017118,
+          "searches": 0
+        }
+      ],
+      "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+    }
+  ]
 }

@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A young woman sits at a wooden desk in a bright home office, seen from the side, with her laptop raised on a stand so the screen is at her eye level. Her back is upright and her ears sit roughly over her shoulders, with a plant and a mug on the desk.\",\"alt\":\"Woman working at a laptop raised to eye level to keep a level head position\",\"purpose\":\"Demonstrates step 4: raising screen height so the head stays level instead of tilting down\",\"article\":\"how-to-get-rid-of-double-chin\",\"position\":2},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A young woman sits at a wooden desk in a bright home office, seen from the side, with her laptop raised on a stand so the screen is at her eye level. Her back is upright and her ears sit roughly over her shoulders, with a plant and a mug on the desk.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Woman in a cream knit sweater sits upright in a black office chair at a wooden desk, typing on a laptop raised on an adjustable stand so the screen is at eye level, with a mug and potted plants nearby in a bright home office."
+      }
+    }
+  ]
+}

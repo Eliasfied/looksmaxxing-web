@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A young woman photographed straight on at eye level with her hair pulled back into a low ponytail, forehead and jawline fully visible, neutral expression. Even soft daylight, plain light gray wall, nothing else in the frame.\",\"alt\":\"Straight-on portrait with hair pulled back for checking face shape\",\"purpose\":\"Demonstrates the photo setup from the at-home check: straight-on angle, eye-level camera, hair off the forehead and jaw, neutral expression.\",\"article\":\"oval-face-shape\",\"position\":2},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A young woman photographed straight on at eye level with her hair pulled back into a low ponytail, forehead and jawline fully visible, neutral expression. Even soft daylight, plain light gray wall, nothing else in the frame.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Straight-on, eye-level portrait of a young woman with dark hair pulled back into a low ponytail, forehead, jawline and ears fully visible, neutral expression, wearing a light crew-neck sweater against a plain light gray wall in even soft light."
+      }
+    }
+  ]
+}

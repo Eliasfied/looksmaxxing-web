@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"Head-and-shoulders portrait of a young man with a softly tapered oval face, a textured short crop, and rectangular tortoiseshell glasses, looking toward the camera with a relaxed expression. Warm natural window light, plain muted green wall behind him, clean editorial photo style.\",\"alt\":\"Man with an oval face shape wearing rectangular tortoiseshell glasses\",\"purpose\":\"Shows a real-world example of an oval face paired with the rectangular frames that optometry guidance recommends, as an at-a-glance hero.\",\"article\":\"oval-face-shape\",\"position\":1},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "Head-and-shoulders portrait of a young man with a softly tapered oval face, a textured short crop, and rectangular tortoiseshell glasses, looking toward the camera with a relaxed expression. Warm natural window light, plain muted green wall behind him, clean editorial photo style.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Young man with short textured dark hair and light stubble wearing rectangular tortoiseshell glasses, in a dark green sweater against a muted green wall with a window and plant at left"
+      }
+    }
+  ]
+}
