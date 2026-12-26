@@ -1,0 +1,112 @@
+{
+  "slug": "jawline-before-and-after",
+  "reviewedAt": "2026-12-26T19:17:07.089Z",
+  "draft": true,
+  "review": {
+    "pass": false,
+    "issues": [
+      "Mewing section: the draft says the AAO issued a warning that there is no scientific evidence behind the jawline claims. The evidence only shows a January 2024 AAO warning with a split position (proper tongue posture does matter). The 'no evidence' wording is attributed to the AAO without support. The FAQ repeats this attribution."
+    ]
+  },
+  "textRepair": {
+    "status": "rejected",
+    "issues": [
+      "Kybella and fillers section: the injectables section describes trial efficacy, approved uses and a combination study in detail but gives only brief risks for fillers (no specific risks) and no explicit statement that Kybella is not for appearance. This reads too neutral under the medical-procedure rule and needs the main filler risks added."
+    ],
+    "review": {
+      "pass": false,
+      "issues": [
+        "Mewing section: the draft says the AAO issued a warning that there is no scientific evidence behind the jawline claims. The evidence only shows a January 2024 AAO warning with a split position (proper tongue posture does matter). The 'no evidence' wording is attributed to the AAO without support. The FAQ repeats this attribution."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "HIGHLIGHTS OF PRESCRIBING INFORMATION",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/206333Orig1s000lbl.pdf"
+    },
+    {
+      "title": "Dermal Filler Do's and Don'ts for Wrinkles, Lips and More",
+      "url": "https://www.fda.gov/consumers/consumer-updates/dermal-filler-dos-and-donts-wrinkles-lips-and-more"
+    },
+    {
+      "title": "FDA Clears Deoxycholic Acid (Kybella) for Double Chins",
+      "url": "https://www.medscape.com/viewarticle/843937"
+    },
+    {
+      "title": "FDA Approves Treatment for Fat Below the Chin - American Med Spa Association",
+      "url": "https://www.americanmedspa.org/news/fda-approves-treatment-for-fat-below-the-chin/"
+    },
+    {
+      "title": "A Prospective, Open-Label Study to Evaluate Dual-Modality Treatment With Deoxycholic Acid (ATX-101) and Hyaluronic Acid (VYC-20L) for Overall Improvement in Jawline Contour",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12342753/"
+    },
+    {
+      "title": "Chin and Jawline Filler, Atlanta and Cumming",
+      "url": "https://www.dermclinicmd.com/chin-and-jawline-filler/"
+    },
+    {
+      "title": "Does Mewing Actually Work? A Dentist’s Honest Answer",
+      "url": "https://lasvegasdentistry.com/articles/mewing/"
+    },
+    {
+      "title": "Mewing: Can Tongue Posture Change Your Jaw?",
+      "url": "https://parisdentaltemecula.com/blog/mewing-tongue-posture-jaw-temecula"
+    },
+    {
+      "title": "Does Mewing Work? An Honest, Evidence-Based Answer",
+      "url": "https://learn.thedentalprotocol.com/guide/does-mewing-work"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 32289,
+      "output": 3554,
+      "estimatedUsd": 0.100118,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 35978,
+      "output": 7901,
+      "estimatedUsd": 0.301932,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8524,
+      "output": 118,
+      "estimatedUsd": 0.018228,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 9405,
+      "output": 8008,
+      "estimatedUsd": 0.19778,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 9350,
+      "output": 123,
+      "estimatedUsd": 0.01993,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
