@@ -72,6 +72,7 @@ export default async function SettingsPage() {
   const subscription = subSnap.exists ? subSnap.data() : null
   const displayName = user.email?.split('@')[0] ?? 'there'
   const renewalDate = subscription?.current_period_end ?? null
+  const canCancel = plan.subscribed && !plan.cancelAtPeriodEnd
 
   return (
     <div className="mx-auto w-full max-w-4xl space-y-6">
@@ -116,7 +117,10 @@ export default async function SettingsPage() {
       </div>
 
       {/* Action buttons */}
-      <div className="grid gap-3 sm:grid-cols-3">
+      {/* Only a renewing subscription can be cancelled. The 30-day plan is a
+          one-time payment, and the button sent its buyers to RevenueCat's
+          developer login. */}
+      <div className={`grid gap-3 ${canCancel ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
         <Link
           href="/pricing"
           className="btn-gradient flex items-center justify-center gap-2 rounded-xl py-3 text-sm font-bold text-white transition-opacity hover:opacity-90"
@@ -124,7 +128,7 @@ export default async function SettingsPage() {
           <Zap className="h-4 w-4" />
           {plan.pro ? 'View plan' : 'Get Aura Pro'}
         </Link>
-        <CancelSubscriptionButton />
+        {canCancel && <CancelSubscriptionButton />}
         <a
           href={`mailto:${appConfig.brand.supportEmail}`}
           className="flex items-center justify-center gap-2 rounded-xl border border-[#333333] bg-black py-3 text-sm font-medium text-[#888888] transition-colors hover:border-[#555555] hover:text-white"
