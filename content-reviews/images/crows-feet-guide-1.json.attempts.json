@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A relaxed adult man in his late thirties laughing outdoors in soft late-afternoon light, shown in a three-quarter view from the shoulders up, with natural fine lines fanning from the outer corner of his visible eye. The background is a blurred green park, and the framing is simple enough to read clearly at thumbnail size.\",\"alt\":\"Man laughing outdoors with natural crow's feet at the outer corner of his eye\",\"purpose\":\"Introduces crow's feet as natural expression lines at the outer eye corner that show up most when smiling.\",\"article\":\"crows-feet-guide\",\"position\":1},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A relaxed adult man in his late thirties laughing outdoors in soft late-afternoon light, shown in a three-quarter view from the shoulders up, with natural fine lines fanning from the outer corner of his visible eye. The background is a blurred green park, and the framing is simple enough to read clearly at thumbnail size.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Smiling man with dark wavy hair and light stubble laughing and looking off to the side in a sunlit, blurred green park, with natural fine lines visible at the outer corner of his eye"
+      }
+    }
+  ]
+}

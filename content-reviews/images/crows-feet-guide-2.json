@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "26305963fc34e8a34f14806928bea7a9b90b0d93f3c9f9b8ab72c2fec556dafd",
+  "brief": {
+    "prompt": "A woman in her forties sitting at a sunny outdoor café table, wearing a wide-brimmed straw hat and large dark sunglasses that cover the outer corners of her eyes, with a relaxed expression. The scene is a medium shot, with bright daylight on the street behind her and her face shaded by the hat brim.",
+    "alt": "Woman wearing a wide-brimmed hat and large sunglasses to shade her eye area in bright sun",
+    "purpose": "Shows the sun protection and squint-reduction habit described in the sun protection section: hat plus UV sunglasses covering the outer eye corner.",
+    "article": "crows-feet-guide",
+    "position": 2
+  },
+  "sha256": "12a4376b0f64c367d3beba93a865e1aa405aedffb2a6377fc4af5354680291f7",
+  "reviewedAt": "2026-12-26T13:55:15.137Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Woman in a wide-brimmed straw hat and large dark sunglasses sitting at a marble café table on a sunny street, resting her chin on her hand with a relaxed expression, with a coffee cup and white flowers nearby"
+  }
+}

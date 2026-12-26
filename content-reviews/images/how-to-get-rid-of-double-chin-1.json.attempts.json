@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A relaxed adult man in a plain light grey t-shirt, photographed in side profile against a soft warm neutral wall in natural window light. He stands upright with his head level, looking straight ahead, so his jaw and neck line are clearly visible.\",\"alt\":\"Side profile of a man standing with level head posture, illustrating how to get rid of a double chin\",\"purpose\":\"Hero image showing a natural side profile with level head position, the main angle readers use to assess their own chin and neck\",\"article\":\"how-to-get-rid-of-double-chin\",\"position\":1},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A relaxed adult man in a plain light grey t-shirt, photographed in side profile against a soft warm neutral wall in natural window light. He stands upright with his head level, looking straight ahead, so his jaw and neck line are clearly visible.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Side profile of a man with dark wavy hair and light stubble, wearing a light grey t-shirt and standing upright with his head level against a warm neutral wall in soft window light, with a green potted plant at the lower left."
+      }
+    }
+  ]
+}

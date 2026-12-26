@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "f37c3806e469b90ead7809bc4cf0073f1d328f43ba401fb3b8ab39ab28a75253",
+  "brief": {
+    "prompt": "A tidy bathroom shelf in soft morning window light holding a plain unlabeled white sunscreen tube, a small plain glass moisturizer jar, and a pair of tortoiseshell sunglasses folded beside them. The items are arranged simply with plenty of space between them and no writing on any packaging.",
+    "alt": "Daily eye-area routine items: plain sunscreen tube, moisturizer jar and sunglasses on a bathroom shelf",
+    "purpose": "Illustrates the simple daily routine for the eye area: moisturizer, sunscreen and sunglasses as the core non-medical habits.",
+    "article": "crows-feet-guide",
+    "position": 3
+  },
+  "sha256": "8ea47bed7b0f83d1e6878c462f80030e02ee1f47840140471ab38a07dcffed92",
+  "reviewedAt": "2026-12-26T13:55:33.607Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Plain white unlabeled sunscreen tube, a small glass jar of white moisturizer and tortoiseshell sunglasses on a wooden bathroom shelf in soft window light, with a folded knit towel and a green potted plant nearby"
+  }
+}

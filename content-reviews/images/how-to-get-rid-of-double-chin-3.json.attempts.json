@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A woman in her thirties with shoulder-length wavy hair wears a soft V-neck blouse in a rich teal color, photographed from the front at eye level in a calm indoor setting. Her hair falls past her jaw and the open neckline creates a clear vertical line below her face.\",\"alt\":\"Woman wearing an open V-neckline and wavy shoulder-length hair that frames the jaw\",\"purpose\":\"Shows the styling section's editorial suggestion: open necklines and hair length below the jaw that change how the area under the chin reads\",\"article\":\"how-to-get-rid-of-double-chin\",\"position\":3},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A woman in her thirties with shoulder-length wavy hair wears a soft V-neck blouse in a rich teal color, photographed from the front at eye level in a calm indoor setting. Her hair falls past her jaw and the open neckline creates a clear vertical line below her face.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Smiling woman with shoulder-length wavy dark brown hair wearing a teal V-neck blouse, seated on a light sofa in a calm living room, with the open neckline and hair falling past the jaw framing the chin and neck area"
+      }
+    }
+  ]
+}

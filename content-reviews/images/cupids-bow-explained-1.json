@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "6f5e2a454ab1c10ead4ddc4eaf165a688f584e7a0f623037a42279cc5b4bb12a",
+  "brief": {
+    "prompt": "A close-up portrait of the lower half of an adult woman's face in soft natural window light, showing a clearly visible, naturally defined cupid's bow on her upper lip with no makeup, relaxed closed mouth, and smooth healthy lips. Neutral warm background, gentle shadow along the philtrum, calm and realistic photographic style.",
+    "alt": "Close-up of a natural cupid's bow on the upper lip in soft window light",
+    "purpose": "Shows what a cupid's bow looks like on a real face: the two peaks and central dip at the top of the upper lip.",
+    "article": "cupids-bow-explained",
+    "position": 1
+  },
+  "sha256": "1b84ec8963b81688597a46725202c424f52759aa3a03704937c0c3c38ba07156",
+  "reviewedAt": "2026-12-26T13:56:11.084Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Close-up of the lower half of a woman's face in soft natural light, showing a relaxed closed mouth with natural-toned lips and a visible cupid's bow—two peaks with a central dip along the upper lip—plus the nose, philtrum, and chin."
+  }
+}

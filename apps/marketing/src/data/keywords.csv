@@ -775,14 +775,14 @@ how to get rid of nasolabial folds,2400,2,nasolabial-folds,nasolabial-folds-guid
 forehead wrinkles men,210,0,forehead-wrinkles,forehead-wrinkles-men,review,blog,yes,4
 11 lines between eyebrows,50,0,frown-lines,frown-lines-glabellar,pending,blog,yes,4
 glabellar lines,5400,0,frown-lines,frown-lines-glabellar,pending,blog,no,4
-crows feet,40500,10,crows-feet,crows-feet-guide,review,blog,yes,4
+crows feet,40500,10,crows-feet,crows-feet-guide,generated,blog,yes,4
 how to fix hooded eyes,1000,0,fix-hooded-eyes,how-to-fix-hooded-eyes,generated,blog,yes,4
 sanpaku eyes,90500,0,gloss-sanpaku,sanpaku-eyes,generated,glossary,yes,4
 scleral show,0,0,gloss-scleral-show,scleral-show,pending,glossary,yes,4
 epicanthic fold,40500,9,gloss-epicanthic,epicanthic-fold,generated,glossary,yes,4
 ptosis eyelid,0,42,droopy-eyelid,droopy-eyelid-ptosis,pending,blog,yes,4
-how to get rid of a double chin,12100,12,double-chin,how-to-get-rid-of-double-chin,review,blog,yes,4
-submental fat,1300,3,double-chin,how-to-get-rid-of-double-chin,review,blog,no,4
+how to get rid of a double chin,12100,12,double-chin,how-to-get-rid-of-double-chin,generated,blog,yes,4
+submental fat,1300,3,double-chin,how-to-get-rid-of-double-chin,generated,blog,no,4
 how to minimize pores men,10,,pores-skin-texture,how-to-minimize-pores-men,pending,blog,yes,4
 norwood scale,40500,0,norwood-scale,norwood-scale-explained,generated,blog,yes,4
 hair transplant,60500,40,hair-transplant,hair-transplant-guide,excluded,blog,yes,4
@@ -824,7 +824,7 @@ mandibular plane angle,590,0,mandibular-plane,mandibular-plane-angle,generated,b
 submental cervical angle,170,0,submental-angle,submental-cervical-angle,pending,blog,yes,4
 ricketts e line,390,0,ricketts-e-line,ricketts-e-line,generated,blog,yes,4
 upper to lower lip ratio,20,0,lip-ratio,upper-lower-lip-ratio,pending,blog,yes,4
-cupids bow,22200,0,cupids-bow,cupids-bow-explained,review,blog,yes,4
+cupids bow,22200,0,cupids-bow,cupids-bow-explained,generated,blog,yes,4
 intercanthal distance,260,0,intercanthal-distance,intercanthal-distance,review,blog,yes,4
 mouth width ratio,0,,mouth-width,ideal-mouth-width,pending,blog,yes,4
 chin projection,480,0,chin-projection,chin-projection-explained,generated,blog,yes,4
@@ -877,7 +877,7 @@ face framing layers vs curtain bangs,260,0,women-hair,face-framing-layers-vs-cur
 glow up checklist for women,,,women-glow-up,glow-up-checklist-for-women,generated,blog,yes,4
 how to choose eyebrow shape for your face,10,,women-styling,choose-eyebrow-shape-for-your-face,pending,blog,yes,4
 hairstyle for round face,22200,1,hairstyle-for-round-face,hairstyle-for-round-face,generated,blog,yes,5
-oval face shape,22200,3,oval-face-shape,oval-face-shape,review,blog,yes,5
+oval face shape,22200,3,oval-face-shape,oval-face-shape,generated,blog,yes,5
 lip filler cost,18100,0,lip-filler-cost,lip-filler-cost,excluded,blog,yes,5
 lip filler before and after,18100,0,lip-filler-before-and-after,lip-filler-before-and-after,excluded,blog,yes,5
 buccal fat removal before and after,14800,0,buccal-fat-removal-before-and-after,buccal-fat-removal-before-and-after,excluded,blog,yes,5

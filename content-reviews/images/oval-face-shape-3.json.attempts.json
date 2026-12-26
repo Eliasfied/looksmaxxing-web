@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A woman with an oval face seated in a bright hair salon, seen in a three-quarter view, wearing a freshly styled shoulder-length layered cut with soft curtain bangs framing her cheekbones. Warm salon lighting, blurred mirrors and plants in the background, no stylist or hands in frame.\",\"alt\":\"Woman with an oval face shape wearing curtain bangs and a layered shoulder-length cut\",\"purpose\":\"Illustrates the editorial hairstyle suggestion of layers starting around the cheekbones with curtain bangs on an oval face.\",\"article\":\"oval-face-shape\",\"position\":3},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A woman with an oval face seated in a bright hair salon, seen in a three-quarter view, wearing a freshly styled shoulder-length layered cut with soft curtain bangs framing her cheekbones. Warm salon lighting, blurred mirrors and plants in the background, no stylist or hands in frame.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Smiling woman with an oval face and a shoulder-length layered brown cut with caramel highlights and soft curtain bangs, seated in a bright hair salon with mirrors and plants in the background"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "09d384410763dd82fe2cfaf7ac4be0e668c9569fe2c44e480efd5dd3473a0d77",
+  "brief": {
+    "prompt": "A tidy bathroom vanity countertop seen from a slight overhead angle, with a single uncapped berry-toned lip liner pencil, a matching lipstick, and a small tin of plain lip balm arranged neatly on a light stone surface beside a round mirror. Soft daylight from a window to the side, clean and minimal styling, no hands and no text.",
+    "alt": "Lip liner, lipstick and lip balm on a vanity for defining a cupid's bow",
+    "purpose": "Supports the section on non-medical options by showing the simple tools used for lip care and tracing the natural lip line.",
+    "article": "cupids-bow-explained",
+    "position": 2
+  },
+  "sha256": "75b03340ab60affad5ac0785519a3474faa82f87963d39e7c8f5b69c8ef955ad",
+  "reviewedAt": "2026-12-26T13:56:25.562Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Berry-toned lip liner pencil, matching lipstick and a small open tin of lip balm arranged on a light stone vanity beside a round gold-framed mirror, with a vase of small white flowers and a window in soft daylight."
+  }
+}
