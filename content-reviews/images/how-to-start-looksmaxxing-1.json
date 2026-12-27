@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "fb4a763fdf2c301ee88d4e942698bf590cc0c264f24e5e2bae7995662d83aed3",
+  "brief": {
+    "prompt": "A young man in a plain grey t-shirt stands at a bright bathroom sink in soft morning daylight, looking calmly at his reflection in the mirror. A few unbranded skincare bottles sit neatly on the counter beside him, with no visible text or labels anywhere in the scene.",
+    "alt": "Young man at a bathroom mirror starting a simple looksmaxxing routine",
+    "purpose": "Sets the tone that starting looksmaxxing means calm, ordinary daily habits rather than extreme measures.",
+    "article": "how-to-start-looksmaxxing",
+    "position": 1
+  },
+  "sha256": "ab54592c478aed093e149df30d50e75587c4f6c297379742db2144ad898e2374",
+  "reviewedAt": "2026-12-27T19:23:05.889Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Young man in a grey t-shirt standing at a bright bathroom sink, calmly looking at his reflection in the mirror, with a few unlabeled skincare bottles, a toothbrush holder and small plants on the counter in soft morning light"
+  }
+}

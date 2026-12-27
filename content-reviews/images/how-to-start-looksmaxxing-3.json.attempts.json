@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"In a bright barbershop, a young woman with shoulder-length hair sits in a styling chair while a stylist stands beside her, both looking at her reflection in a large mirror as they discuss her haircut. The scene is warm and natural, with no text, posters or signage visible.\",\"alt\":\"Haircut consultation with a stylist as part of a beginner looksmaxxing plan\",\"purpose\":\"Shows the week-two step of choosing a haircut deliberately through a conversation with a stylist.\",\"article\":\"how-to-start-looksmaxxing\",\"position\":3},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "In a bright barbershop, a young woman with shoulder-length hair sits in a styling chair while a stylist stands beside her, both looking at her reflection in a large mirror as they discuss her haircut. The scene is warm and natural, with no text, posters or signage visible.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "A stylist in a black apron stands beside a seated client in a black cape, touching her shoulder-length brown hair while both look at her reflection in a large mirror in a bright salon, discussing a haircut."
+      }
+    }
+  ]
+}

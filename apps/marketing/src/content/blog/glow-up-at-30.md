@@ -9,7 +9,7 @@ heroImage: "/blog/glow-up-at-30/1.webp"
 heroImageAlt: "Man in his early thirties with styled dark hair and light stubble, wearing a light blue button-up shirt with rolled sleeves and navy trousers, standing with hands in pockets beside a sunny apartment window, with a tidy, softly lit living room behind him."
 tags: ["glow up", "skincare basics", "grooming", "style", "strength training", "self-care routine"]
 readingTime: 9
-related: [softmaxxing-for-women, glow-up-checklist-for-women, glow-up-tips-for-women]
+related: [softmaxxing-for-women, how-to-start-looksmaxxing, glow-up-checklist-for-women]
 faq:
   - q: "Is it too late to glow up at 30?"
     a: "No. At 30 a glow up comes mostly from habits: daily sunscreen, a simple skincare routine, regular strength training, a haircut chosen with intent and clothes that fit. These work at any age, and starting in your 30s gives them years to add up."

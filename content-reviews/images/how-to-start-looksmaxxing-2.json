@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "0774125c756dd9b241d97187347b07471c04436bdab8e6327795fd20f29aef06",
+  "brief": {
+    "prompt": "An overhead view of a minimal grooming kit laid out on a light wooden surface: a plain white cleanser bottle, a small moisturizer jar, a sunscreen tube, a wooden comb and a nail clipper. All products are blank and unbranded, with no writing, logos or labels.",
+    "alt": "Minimal beginner grooming and skincare kit with cleanser, moisturizer and sunscreen",
+    "purpose": "Illustrates that the beginner skin and grooming routine needs only a few basic products, not a large collection.",
+    "article": "how-to-start-looksmaxxing",
+    "position": 2
+  },
+  "sha256": "6d53ed48d3e2fce30a614c781fd1e51d6940ade9be336b53a0339df97be69997",
+  "reviewedAt": "2026-12-27T19:23:18.758Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Overhead view of a minimal grooming kit on a light wooden surface: a white bottle, a small frosted jar with a white lid, a white tube, a wooden comb and a metal nail clipper, all unbranded with no labels or text."
+  }
+}

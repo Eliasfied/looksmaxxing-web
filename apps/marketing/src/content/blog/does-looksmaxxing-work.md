@@ -9,7 +9,7 @@ heroImage: "/blog/does-looksmaxxing-work/1.webp"
 heroImageAlt: "Young man in a white t-shirt seen from behind at a bright bathroom sink, touching his cheek while looking at his reflection in a round wood-framed mirror, with a few plain skincare bottles, a jar, a folded towel and houseplants nearby."
 tags: ["looksmaxxing", "grooming", "skincare", "body image", "self-improvement"]
 readingTime: 9
-related: [how-to-ascend-looksmaxxing, looksmaxxing-for-women, what-is-looksmaxxing]
+related: [how-to-ascend-looksmaxxing, how-to-start-looksmaxxing, looksmaxxing-for-women]
 faq:
   - q: "Does mewing actually change your jawline?"
     a: "We couldn't verify any controlled evidence that mewing changes bone structure in adults. Jawline photos are strongly affected by lighting, angle, head position and body fat. If you have concerns about your bite or jaw, see a dentist or orthodontist."
