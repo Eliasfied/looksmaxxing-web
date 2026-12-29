@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "06898558f47ddd68b5cd8a32659b5e673c2eb4e8c1d86a1800ef9cabcf45ea42",
+  "brief": {
+    "prompt": "A tidy wooden bathroom shelf holds exactly three plain, unlabeled skincare containers that differ obviously in shape: a tall white pump bottle, a short round frosted jar and a slim squeeze tube. A small green plant and a folded grey towel sit beside them in soft daylight, with no writing, logos or labels visible.",
+    "alt": "Minimal men's skincare routine with cleanser, moisturizer and sunscreen on a shelf",
+    "purpose": "Shows the three-product starting routine recommended instead of buying and using many products at once.",
+    "article": "7-skincare-mistakes-men",
+    "position": 3
+  },
+  "sha256": "296d92cb768a722f87553e18fb75dd7ec0bd4fd74932d230a3004fe2e5e3452a",
+  "reviewedAt": "2026-12-29T00:04:41.414Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Three plain white skincare containers — a tall pump bottle, a short frosted round jar and a slim squeeze tube — on a wooden bathroom shelf beside a green potted plant and a folded grey towel in soft daylight."
+  }
+}

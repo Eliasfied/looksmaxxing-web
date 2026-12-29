@@ -1,0 +1,35 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A man with curly dark hair and a lathered jaw shaves his cheek in a bathroom mirror, viewed in a medium profile shot with steam faintly visible on the mirror's edge. He shaves downward in a single smooth stroke using a simple single-blade razor, with a towel over his shoulder and no text or labels anywhere.\",\"alt\":\"Man shaving with the grain using shaving cream and a single-blade razor\",\"purpose\":\"Illustrates the shaving fix: softened hair, shaving cream and shaving in the direction of hair growth to reduce razor bumps.\",\"article\":\"7-skincare-mistakes-men\",\"position\":2},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "rejected",
+      "prompt": "A man with curly dark hair and a lathered jaw shaves his cheek in a bathroom mirror, viewed in a medium profile shot with steam faintly visible on the mirror's edge. He shaves downward in a single smooth stroke using a simple single-blade razor, with a towel over his shoulder and no text or labels anywhere.",
+      "issues": [
+        "The razor is rendered incorrectly: the blade head is held with a flat, skin-colored rectangular panel against the cheek, so it does not read as a plausible single-blade razor and the shaving action looks anatomically/physically odd.",
+        "The shaved patch on the cheek is a sharply defined rectangle with skin-colored fill that blends with the razor head, creating a confusing, artifact-like transformation rather than a natural shaving stroke.",
+        "The image does not clearly show shaving downward 'with the grain' (a single smooth downward stroke); the razor orientation and stroke direction are ambiguous, weakening its purpose of illustrating the shave-with-hair-growth fix.",
+        "The mirror shows no clear reflection of the man (only a smeared silhouette), so the 'shaving in a bathroom mirror' composition is only partially met."
+      ]
+    },
+    {
+      "status": "rejected",
+      "prompt": "A man with curly dark hair and a lathered jaw shaves his cheek in a bathroom mirror, viewed in a medium profile shot with steam faintly visible on the mirror's edge. He shaves downward in a single smooth stroke using a simple single-blade razor, with a towel over his shoulder and no text or labels anywhere.\nEDITORIAL CORRECTION: Regenerate a simpler, accurate illustration of the same purpose. Fix these defects from the rejected image: [\"The razor is rendered incorrectly: the blade head is held with a flat, skin-colored rectangular panel against the cheek, so it does not read as a plausible single-blade razor and the shaving action looks anatomically/physically odd.\",\"The shaved patch on the cheek is a sharply defined rectangle with skin-colored fill that blends with the razor head, creating a confusing, artifact-like transformation rather than a natural shaving stroke.\",\"The image does not clearly show shaving downward 'with the grain' (a single smooth downward stroke); the razor orientation and stroke direction are ambiguous, weakening its purpose of illustrating the shave-with-hair-growth fix.\",\"The mirror shows no clear reflection of the man (only a smeared silhouette), so the 'shaving in a bathroom mirror' composition is only partially met.\"]. Avoid text, labels and complex comparative diagrams if they caused the defect.",
+      "issues": [
+        "The razor blade is rendered as a flat, transparent rectangular plate attached to the handle, so it does not read as a real single-blade razor and misrepresents the tool the article recommends.",
+        "The razor and its blade are positioned in mid-air in front of the cheek and lathered jaw rather than in contact with the skin, so the shaving action looks implausible.",
+        "The image does not clearly show a downward stroke with the grain, so it weakly illustrates the stated purpose of shaving in the direction of hair growth to reduce razor bumps."
+      ]
+    },
+    {
+      "status": "rejected",
+      "prompt": "A single clear, natural editorial photograph for this article point: Illustrates the shaving fix: softened hair, shaving cream and shaving in the direction of hair growth to reduce razor bumps.. One subject, one scene, realistic lighting and accurate anatomy. No text, letters, numbers or labels anywhere. No diagram, no panels, no side-by-side comparison.",
+      "reduced": true,
+      "issues": [
+        "Razor is a multi-blade cartridge razor (visible multiple blades in the head), not the 'simple single-blade razor' specified in the brief",
+        "Razor is held at the cheek/jaw angled up, not clearly in a downward stroke; shaving direction relative to hair growth is not clearly depicted, weakening the 'shave with the grain' purpose",
+        "No mirror or steam visible; the man is not shown shaving in a bathroom mirror as briefed",
+        "Lather is patchy and extends unnaturally over the chin/mouth area while the cheek being shaved is mostly bare, making the technique unclear"
+      ]
+    }
+  ]
+}

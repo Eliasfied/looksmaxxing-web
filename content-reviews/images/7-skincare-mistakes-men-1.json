@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "117bac66d25eeae474297c201975c88fe32d261a37c17048ef9712abe612666c",
+  "brief": {
+    "prompt": "A man in his late twenties with short dark hair and light stubble stands at a clean white bathroom sink in soft morning window light, gently splashing water onto his face with both palms. Medium shot from the side, calm and natural mood, plain unbranded bottles blurred in the background, no text anywhere.",
+    "alt": "Man washing his face at a bathroom sink, avoiding common men's skincare mistakes",
+    "purpose": "Hero image establishing the theme of simple daily skincare habits for men.",
+    "article": "7-skincare-mistakes-men",
+    "position": 1
+  },
+  "sha256": "64d58df7a0e0170e37e9b001154c568d741bd7e44ba86f5877d89b8edb5de097",
+  "reviewedAt": "2026-12-29T00:03:36.776Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Man in a gray t-shirt leans over a white bathroom sink, splashing water on his face with both hands in soft window light, with plain unlabeled bottles and plants in the background."
+  }
+}

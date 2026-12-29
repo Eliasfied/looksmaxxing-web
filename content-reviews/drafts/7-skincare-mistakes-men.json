@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "savedAt": "2026-12-29T00:04:41.415Z",
+  "page": {
+    "slug": "7-skincare-mistakes-men",
+    "cluster": "listicle",
+    "page_type": "blog",
+    "phase": 3,
+    "keywords": [
+      {
+        "keyword": "mens skincare mistakes",
+        "volume": 200,
+        "sd": 30
+      }
+    ],
+    "primary_keyword": "mens skincare mistakes",
+    "primary_volume": 200,
+    "primary_sd": 30
+  },
+  "data": {
+    "_research": {
+      "sources": [
+        {
+          "title": "Men's Attitudes and Behaviors About Skincare and Sunscreen Use Behaviors - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33400407/",
+          "evidence": "Most men (n=612; 83%) reported not using sunscreen daily, and 38% reported using sunscreen weekly.\n\n"
+        },
+        {
+          "title": "Men's Attitudes and Behaviors About Skincare and Sunscreen Use Behaviors - JDDonline - Journal of Drugs in Dermatology",
+          "url": "https://jddonline.com/articles/mens-attitudes-and-behaviors-about-skincare-and-sunscreen-use-behaviors-S1545961621P0088X/",
+          "evidence": "**Main motivators for daily sunscreen use included reducing skin cancer risk (n=575; 82%)** and looking younger (n=299; 42%).  The results suggest that men are most likely to use a sunscreen when the messaging focuses on the risks of skin cancer and when the product characteri..."
+        },
+        {
+          "title": "Men's Attitudes and Behaviors About Skincare and Sunscreen Use Behaviors",
+          "url": "https://www.researchgate.net/publication/348734647_Men's_Attitudes_and_Behaviors_About_Skincare_and_Sunscreen_Use_Behaviors",
+          "evidence": "This study utilized a **cross-sectional survey of 705 men recruited from Amazon Mechanical Turk (MTurk), reporting attitudes and behaviors towards sun..."
+        },
+        {
+          "title": "New AAD Survey Data: Men Face Greater Risk of Skin Cancer",
+          "url": "https://www.newswise.com/articles/new-aad-survey-data-men-face-greater-risk-of-skin-cancer",
+          "evidence": "A **2025 AAD survey shows that men are less likely than women to use sunscreen consistently (19% vs. 32%)** · The same survey shows men are more likel... - A 2025 AAD survey shows that **men are less likely than women to use sunscreen** consistently (19% vs. 32%)\n- The same survey shows men are more lik..."
+        },
+        {
+          "title": "Survey finds men don't use enough sunscreen - Harvard Health",
+          "url": "https://www.health.harvard.edu/skin-and-hair-health/survey-finds-men-dont-use-enough-sunscreen",
+          "evidence": "Analysis of data from a 2013 national survey showed that less than 15% of men, compared with 30% of women, said they regularly used sunscreen on both ... This is just one survey and may not represent the entire U.S. population, but it suggests men may be less likely to slather on sunscreen as advised—a ..."
+        },
+        {
+          "title": "Best Skincare Routine for Men: 3 Steps, 2 Minutes",
+          "url": "https://wildroman.com/blogs/news/the-simple-skin-care-routine-for-men-that-actually-works",
+          "evidence": "If you'll be outdoors, the **American Academy of Dermatology recommends a broad-spectrum, water-resistant sunscreen with SPF 30 or higher as the last ..."
+        },
+        {
+          "title": "Attitudes and Behaviors That Impact Skin Cancer Risk among Men",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8508125/",
+          "evidence": "Men have disproportionately higher rates of skin cancer and typically experience worse outcomes following a skin cancer diagnosis [[9989]].\n\n"
+        },
+        {
+          "title": "Skin care tips for men",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-for-men",
+          "evidence": "Every man’s skin is different, and there is no \"one size fits all\" approach to skin care.  Although there are key differences between men and women’s skin — for example, men’s skin is thicker than women’s — the basic elements of an effective... If you aren’t sure what skin type you have, or if have questions about how to take care of your skin, see a board-certified dermatologist. ** For some men, multi-blade razors can work too well or shave too closely to your skin.\n\n"
+        },
+        {
+          "title": "Men’s Self-Care: Skincare, Grooming & Treatments That Work",
+          "url": "https://skinworksmed.com/blog/looking-handsome/",
+          "evidence": "## Shaving Without Constant Razor Burn\nThe American Academy of Dermatology recommends wetting the skin and hair first, using a shaving cream or gel, s..."
+        },
+        {
+          "title": "Men Skincare Mistakes: The 10 Habits Quietly Wrecking Your Skin",
+          "url": "https://blumy.app/blog/men-skincare-mistakes",
+          "evidence": "Pseudofolliculitis barbae is particularly common in men with naturally curly hair texture, where the hair's curvature makes it more likely to turn bac..."
+        },
+        {
+          "title": "Men’s Skin Care Guide",
+          "url": "https://forefrontdermatology.com/mens-skin-care/",
+          "evidence": "If you have tried basic skincare and the problem keeps coming back, it may be time to see a dermatologist.A dermatologist can help with:Acne that does..."
+        },
+        {
+          "title": "Men's Skincare Routine: 3 Simple Steps (and the Sunscreen Math)",
+          "url": "https://www.readysleek.com/mens-skincare-routine/",
+          "evidence": "Men’s skin is thicker on average, and a 2018 review found sebum, hydration and water loss generally higher in men.\n\n"
+        }
+      ]
+    },
+    "_draft": false,
+    "_review": {
+      "pass": true,
+      "issues": []
+    },
+    "_imageReviews": [
+      {
+        "image": "/blog/7-skincare-mistakes-men/1.webp",
+        "review": {
+          "pass": true,
+          "issues": [],
+          "alt": "Man in a gray t-shirt leans over a white bathroom sink, splashing water on his face with both hands in soft window light, with plain unlabeled bottles and plants in the background."
+        }
+      },
+      {
+        "image": "/blog/7-skincare-mistakes-men/3.webp",
+        "review": {
+          "pass": true,
+          "issues": [],
+          "alt": "Three plain white skincare containers — a tall pump bottle, a short frosted round jar and a slim squeeze tube — on a wooden bathroom shelf beside a green potted plant and a folded grey towel in soft daylight."
+        }
+      }
+    ],
+    "_imageFailures": [
+      {
+        "image": 2,
+        "error": "Image 2 failed validation: Image failed editorial review: [\"Razor is a multi-blade cartridge razor (visible multiple blades in the head), not the 'simple single-blade razor' specified in the brief\",\"Razor is held at the cheek/jaw angled up, not clearly in a downward stroke; shaving direction relative to hair growth is not clearly depicted, weakening the 'shave with the grain' purpose\",\"No mirror or steam visible; the man is not shown shaving in a bathroom mirror as briefed\",\"Lather is patchy and extends unnaturally over the chin/mouth area while the cheek being shaved is mostly bare, making the technique unclear\"]"
+      }
+    ],
+    "_textRepair": {
+      "original": {
+        "title": "7 Men's Skincare Mistakes and How to Fix Them",
+        "description": "Seven common men's skincare mistakes, from skipping sunscreen to rushed shaving, plus simple fixes backed by dermatology guidance and survey data.",
+        "h1_displayed": "7 Men's Skincare Mistakes That Quietly Hold Your Skin Back",
+        "reading_time": 8,
+        "tags": [
+          "men's skincare",
+          "sunscreen",
+          "shaving",
+          "grooming",
+          "skincare routine"
+        ],
+        "tool_slug": "glow-up-planner",
+        "audience": "everyone",
+        "body_markdown": "Most men don't damage their skin with one big mistake. They do it with small, repeated ones. Sunscreen only comes out on vacation. The shave gets rushed at 7 a.m. The body wash does double duty on the face. None of these feels like a problem on any given day, but over years they add up.\n\nThe fixes are mostly boring and cheap. This guide covers seven common **men's skincare mistakes**, what the evidence says about each one and what to do instead. Some points come from studies or dermatology guidance. Where something is our *editorial suggestion* rather than a measured finding, we say so.\n\n## Why the Basics Matter More Than the Products\n\nThere's a popular idea that men's skin is so different that it needs its own product category. The truth is more modest. The [American Academy of Dermatology (AAD)](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-for-men) notes that men's skin is thicker than women's. It also says the basic elements of an effective skin care plan stay the same.\n\nThe AAD's guidance also makes a point many routines ignore: every man's skin is different, and there is no \"one size fits all\" approach. That changes how to think about mistakes. Most of them aren't about missing a product. They're about habits that don't fit your skin.\n\nHere are the seven that come up most.\n\n## Mistake 1: Treating Sunscreen as a Vacation Product\n\nThis is the best-documented mistake on the list, and the numbers are blunt.\n\n- In a peer-reviewed survey of 705 US men published in the *Journal of Drugs in Dermatology*, [83% reported not using sunscreen daily](https://pubmed.ncbi.nlm.nih.gov/33400407/). Only 38% reported using it weekly.\n- An AAD survey found [men were less likely than women to use sunscreen consistently](https://www.newswise.com/articles/new-aad-survey-data-men-face-greater-risk-of-skin-cancer), 19% versus 32%. Men were also more likely to use it only when someone else prompted them, 32% versus 20%.\n- An older national survey reported by Harvard Health found that fewer than 15% of men regularly used sunscreen on both the face and other exposed areas. The figure for women was 30%.\n\nA caveat worth stating: the first study recruited participants online through Amazon Mechanical Turk, so it isn't a perfect snapshot of all men. Harvard Health also noted that its survey may not represent the whole US population. Still, the surveys point the same way.\n\nWhy it matters: researchers describe men as having disproportionately higher rates of skin cancer and typically worse outcomes after a diagnosis. Sunscreen habits are one part of that picture. They aren't the whole explanation.\n\n### The Fix\n\nThe AAD's commonly cited recommendation for time outdoors is a **broad-spectrum, water-resistant sunscreen with SPF 30 or higher**, applied as the last step of your morning routine.\n\nThe practical problem is that most men simply don't like how sunscreen feels. In the same survey, the authors concluded that men are most likely to use sunscreen when the product suits their skin type. Most participants also said skin cancer risk, more than looking younger, would motivate regular use. So:\n\n- **Pick a texture you'll actually wear.** If heavy creams feel greasy, try a lighter lotion or gel. A sunscreen you use daily beats a better-rated one sitting in a drawer.\n- **Make it automatic.** *Editorial suggestion:* keep it next to your toothbrush or moisturizer so it's part of the same motion.\n- **Cover the spots men miss.** Think ears, the back of the neck and along the beard line. If your hair is thinning, add a hat or cover your scalp.\n- **Follow the label.** Reapply as directed, especially after sweating or swimming. Use shade and clothing as backup, not a replacement.\n\n## Mistake 2: Shopping by the Label Instead of Your Skin Type\n\nA bottle that says \"for men\" tells you who the marketing targets, not what's inside. The AAD's first piece of advice for men is to identify your skin type, because that determines which products make sense.\n\nThe common categories are:\n\n- **Oily:** shiny by midday, more prone to clogged pores.\n- **Dry:** tight, rough or flaky, especially after washing.\n- **Combination:** oily through the forehead and nose, normal or dry elsewhere.\n- **Sensitive:** stings, reddens or itches easily, often in reaction to fragrance.\n- **Normal:** none of the above stands out.\n\n### The Fix\n\n*Editorial suggestion:* for a few days, wash with a mild cleanser and nothing else. Notice how your face feels by midday. Shine points to oily skin, and tightness points to dry. Choose from there.\n\nIf your skin reacts easily, check the ingredient list before you look at the branding. Heavily fragranced products can irritate sensitive skin regardless of who they're marketed to. If you still can't tell what type you have, the AAD recommends seeing a board-certified dermatologist.\n\n## Mistake 3: Washing Your Face Like the Rest of Your Body\n\nThis one is our editorial view rather than a study finding, but it's one of the most common habits dermatology clinics describe. Men grab the body wash or bar soap in the shower, use hot water and scrub hard.\n\nThe skin on your face is more exposed than most of your body. It deals with daily shaving, sun and wind. A cleanser built to strip sweat from your back isn't designed for that.\n\n### The Fix\n\n- **Use a mild facial cleanser** and lukewarm water, not hot.\n- **Skip the hard rubbing.** Use your fingertips, rinse and pat dry with a towel.\n- **Watch for the \"squeaky clean\" feeling.** *Editorial suggestion:* if your face feels tight right after washing, your cleanser or method is probably too harsh for your skin.\n- **Moisturize while skin is still slightly damp.** This applies to oily skin too. A lightweight, non-comedogenic moisturizer is a reasonable choice. *Non-comedogenic* means it's formulated to be less likely to clog pores.\n\n## Mistake 4: Shaving Fast, Dry and Too Close\n\nFor many men, shaving is the single biggest source of daily irritation. The AAD tells men to watch their shaving technique. It notes that for some men, multi-blade razors can work too well and shave too closely to the skin.\n\n{{IMAGE_2}}\n\nA very close shave can cut hair below the skin surface. In men with curly or tightly coiled hair, the hair can then curl back into the skin as it grows. Those razor bumps have a medical name, **pseudofolliculitis barbae**. The name describes inflamed bumps around beard hair follicles that look like an infection but come from the hair itself.\n\n### The Fix\n\nA widely recommended shaving routine, which we present as an editorial suggestion:\n\n1. **Soften first.** Shave after a shower, or wet your face and beard with warm water.\n2. **Use a shaving cream or gel.** Give it a moment to soften the hair before you start.\n3. **Shave in the direction your hair grows.** It's less close but far less irritating, especially on the neck.\n4. **Use light pressure** and avoid going over the same patch again and again.\n5. **Rinse the blade often and change it regularly.** A dull blade drags.\n6. **Moisturize afterward** with something fragrance-free if your skin stings.\n\nIf razor bumps keep returning, try fewer blades, a single-blade razor or an electric trimmer that leaves light stubble. *Editorial view:* chasing a glass-smooth finish is often the cause of the problem, not the cure.\n\n## Mistake 5: Shaving Over Breakouts and Digging at Ingrown Hairs\n\nAgain, this is editorial guidance rather than a measured finding. Running a razor across an inflamed pimple or picking at an ingrown hair breaks already irritated skin. It also makes the area harder to settle.\n\n### The Fix\n\n- **Shave around active breakouts** where you can, or trim instead of shaving on bad days.\n- **Use a fresh blade and minimal pressure** near irritated areas.\n- **Leave ingrown hairs alone** rather than digging them out with tweezers or fingernails.\n- **Get persistent acne assessed.** If breakouts keep coming back or leave marks, that's a reason to see a dermatologist, not a reason to scrub harder. Treatment for significant acne is a decision for a doctor, based on your skin.\n\n## Mistake 6: Changing Everything at Once\n\nThe opposite of neglect is overcorrection. A man decides to \"start skincare\" and buys a cleanser, toner, serum, exfoliant, eye cream and mask in one go, then uses them all at once. When his skin turns red or breaks out, he has no idea which product caused it.\n\n### The Fix\n\nThis is our editorial approach, not a clinical protocol:\n\n- **Start with three basics:** a mild cleanser, a moisturizer and sunscreen.\n- **Add one new product at a time,** and give it time before you judge it.\n- **Patch test first.** Try a new product on a small area before using it on your whole face.\n- **Don't exfoliate daily** with scrubs or acids just because your skin feels dull. Over-scrubbing is a common route to redness.\n\nThe hardest part is consistency, not product choice. If you work better with structure, [Aura's 30-Day Glow-Up Planner](https://app.aura-looksmaxxing.com/tools/glow-up-planner?source=%2Fblog%2F7-skincare-mistakes-men) turns grooming goals into a four-week plan. You get three small tasks per week, a daily checklist and a weekly reflection, built around your time budget and preferences. It covers ordinary grooming and self-care, not medical treatment, which suits the \"add one thing at a time\" approach above.\n\n## Mistake 7: Ignoring Changes in Your Skin\n\nThe AAD has pointed out that men are less likely to check their skin for anything suspicious or to see a board-certified dermatologist. That's a quiet mistake, because it doesn't feel like doing anything wrong.\n\nDermatology practices commonly list these reasons to book an appointment:\n\n- Acne that doesn't improve with basic care or leaves scars\n- Razor bumps, ingrown hairs or shaving irritation that keeps returning\n- Eczema, persistent dryness, itching or recurring rashes\n- Ongoing redness, flushing or sensitivity\n- Brown spots, rough texture or other signs of sun damage\n- **A mole, sore, bump or patch that is new, changing, bleeding or not healing**\n\nThe last item matters most. No moisturizer, routine or app replaces a medical skin assessment for a spot that's changing.\n\n### The Fix\n\n*Editorial suggestion:* once in a while, look over your face, neck, ears, scalp, back and shoulders in good light, using a second mirror for the areas you can't see. You aren't diagnosing anything. You're noticing what's new so you can ask a professional about it.\n\n{{IMAGE_3}}\n\n## A Simple Routine That Avoids All Seven\n\nPut together, a low-effort routine looks like this. It's an editorial suggestion, so adjust it for your skin type.\n\n**Morning**\n\n1. Rinse or wash with a mild facial cleanser and lukewarm water.\n2. Apply moisturizer while skin is slightly damp.\n3. Finish with broad-spectrum, water-resistant SPF 30 or higher if you'll be outside.\n\n**Evening**\n\n1. Wash off the day's sunscreen, sweat and oil with the same mild cleanser.\n2. Moisturize.\n\n**Shave days**\n\n1. Soften the hair, use cream or gel, and shave with the grain using light pressure.\n2. Skip any new or strong products on freshly shaved or irritated skin.\n\n**Occasionally**\n\n1. Replace razor blades before they drag.\n2. Do a quick skin check and note anything new or changing.\n3. Review what's working before adding anything else.\n\nThat's it. The men who get the most out of skincare usually aren't the ones with the biggest shelves. They're the ones who wear sunscreen on a cloudy Tuesday, shave with some patience and pay attention when something changes.",
+        "image_prompts": [
+          {
+            "prompt": "A man in his late twenties with short dark hair and light stubble stands at a clean white bathroom sink in soft morning window light, gently splashing water onto his face with both palms. Medium shot from the side, calm and natural mood, plain unbranded bottles blurred in the background, no text anywhere.",
+            "alt": "Man washing his face at a bathroom sink, avoiding common men's skincare mistakes",
+            "purpose": "Hero image establishing the theme of simple daily skincare habits for men."
+          },
+          {
+            "prompt": "A man with curly dark hair and a lathered jaw shaves his cheek in a bathroom mirror, viewed in a medium profile shot with steam faintly visible on the mirror's edge. He shaves downward in a single smooth stroke using a simple single-blade razor, with a towel over his shoulder and no text or labels anywhere.",
+            "alt": "Man shaving with the grain using shaving cream and a single-blade razor",
+            "purpose": "Illustrates the shaving fix: softened hair, shaving cream and shaving in the direction of hair growth to reduce razor bumps."
+          },
+          {
+            "prompt": "A tidy wooden bathroom shelf holds exactly three plain, unlabeled skincare containers that differ obviously in shape: a tall white pump bottle, a short round frosted jar and a slim squeeze tube. A small green plant and a folded grey towel sit beside them in soft daylight, with no writing, logos or labels visible.",
+            "alt": "Minimal men's skincare routine with cleanser, moisturizer and sunscreen on a shelf",
+            "purpose": "Shows the three-product starting routine recommended instead of buying and using many products at once."
+          }
+        ],
+        "faq": [
+          {
+            "q": "What is the most common men's skincare mistake?",
+            "a": "Skipping daily sunscreen is the best-documented one. In a survey of 705 US men, 83% said they did not use sunscreen daily. An AAD survey found men were less likely than women to use it consistently."
+          },
+          {
+            "q": "Do men need different skincare products than women?",
+            "a": "Not necessarily. The AAD notes men's skin is thicker, but the basic elements of a good routine are the same. Choose products by skin type and sensitivity, not by a \"for men\" label."
+          },
+          {
+            "q": "How do I stop getting razor bumps?",
+            "a": "Soften the hair first, use a shaving cream or gel, shave in the direction of growth with light pressure and change blades regularly. If bumps keep returning, try fewer blades or a trimmer that leaves light stubble. See a dermatologist if they persist."
+          },
+          {
+            "q": "How many skincare products does a man actually need?",
+            "a": "As an editorial suggestion, three is a solid start: a mild facial cleanser, a moisturizer and a broad-spectrum sunscreen with SPF 30 or higher for time outdoors. Add anything else one product at a time so you can tell what's working or irritating your skin."
+          },
+          {
+            "q": "When should I see a dermatologist instead of changing my routine?",
+            "a": "See one if acne doesn't improve or leaves scars, if irritation or rashes keep returning, or if a mole, sore or patch is new, changing, bleeding or not healing. The AAD also recommends a board-certified dermatologist if you're unsure of your skin type."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Skin care tips for men",
+            "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-for-men"
+          },
+          {
+            "title": "Men's Attitudes and Behaviors About Skincare and Sunscreen Use Behaviors - PubMed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33400407/"
+          },
+          {
+            "title": "Men's Attitudes and Behaviors About Skincare and Sunscreen Use Behaviors - JDDonline - Journal of Drugs in Dermatology",
+            "url": "https://jddonline.com/articles/mens-attitudes-and-behaviors-about-skincare-and-sunscreen-use-behaviors-S1545961621P0088X/"
+          },
+          {
+            "title": "New AAD Survey Data: Men Face Greater Risk of Skin Cancer",
+            "url": "https://www.newswise.com/articles/new-aad-survey-data-men-face-greater-risk-of-skin-cancer"
+          },
+          {
+            "title": "Attitudes and Behaviors That Impact Skin Cancer Risk among Men",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8508125/"
+          }
+        ],
+        "_research": {
+          "sources": [
+            {
+              "title": "Men's Attitudes and Behaviors About Skincare and Sunscreen Use Behaviors - PubMed",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33400407/",
+              "evidence": "Most men (n=612; 83%) reported not using sunscreen daily, and 38% reported using sunscreen weekly.\n\n"
+            },
+            {
+              "title": "Men's Attitudes and Behaviors About Skincare and Sunscreen Use Behaviors - JDDonline - Journal of Drugs in Dermatology",
+              "url": "https://jddonline.com/articles/mens-attitudes-and-behaviors-about-skincare-and-sunscreen-use-behaviors-S1545961621P0088X/",
+              "evidence": "**Main motivators for daily sunscreen use included reducing skin cancer risk (n=575; 82%)** and looking younger (n=299; 42%).  The results suggest that men are most likely to use a sunscreen when the messaging focuses on the risks of skin cancer and when the product characteri..."
+            },
+            {
+              "title": "Men's Attitudes and Behaviors About Skincare and Sunscreen Use Behaviors",
+              "url": "https://www.researchgate.net/publication/348734647_Men's_Attitudes_and_Behaviors_About_Skincare_and_Sunscreen_Use_Behaviors",
+              "evidence": "This study utilized a **cross-sectional survey of 705 men recruited from Amazon Mechanical Turk (MTurk), reporting attitudes and behaviors towards sun..."
+            },
+            {
+              "title": "New AAD Survey Data: Men Face Greater Risk of Skin Cancer",
+              "url": "https://www.newswise.com/articles/new-aad-survey-data-men-face-greater-risk-of-skin-cancer",
+              "evidence": "A **2025 AAD survey shows that men are less likely than women to use sunscreen consistently (19% vs. 32%)** · The same survey shows men are more likel... - A 2025 AAD survey shows that **men are less likely than women to use sunscreen** consistently (19% vs. 32%)\n- The same survey shows men are more lik..."
+            },
+            {
+              "title": "Survey finds men don't use enough sunscreen - Harvard Health",
+              "url": "https://www.health.harvard.edu/skin-and-hair-health/survey-finds-men-dont-use-enough-sunscreen",
+              "evidence": "Analysis of data from a 2013 national survey showed that less than 15% of men, compared with 30% of women, said they regularly used sunscreen on both ... This is just one survey and may not represent the entire U.S. population, but it suggests men may be less likely to slather on sunscreen as advised—a ..."
+            },
+            {
+              "title": "Best Skincare Routine for Men: 3 Steps, 2 Minutes",
+              "url": "https://wildroman.com/blogs/news/the-simple-skin-care-routine-for-men-that-actually-works",
+              "evidence": "If you'll be outdoors, the **American Academy of Dermatology recommends a broad-spectrum, water-resistant sunscreen with SPF 30 or higher as the last ..."
+            },
+            {
+              "title": "Attitudes and Behaviors That Impact Skin Cancer Risk among Men",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8508125/",
+              "evidence": "Men have disproportionately higher rates of skin cancer and typically experience worse outcomes following a skin cancer diagnosis [[9989]].\n\n"
+            },
+            {
+              "title": "Skin care tips for men",
+              "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-for-men",
+              "evidence": "Every man’s skin is different, and there is no \"one size fits all\" approach to skin care.  Although there are key differences between men and women’s skin — for example, men’s skin is thicker than women’s — the basic elements of an effective... If you aren’t sure what skin type you have, or if have questions about how to take care of your skin, see a board-certified dermatologist. ** For some men, multi-blade razors can work too well or shave too closely to your skin.\n\n"
+            },
+            {
+              "title": "Men’s Self-Care: Skincare, Grooming & Treatments That Work",
+              "url": "https://skinworksmed.com/blog/looking-handsome/",
+              "evidence": "## Shaving Without Constant Razor Burn\nThe American Academy of Dermatology recommends wetting the skin and hair first, using a shaving cream or gel, s..."
+            },
+            {
+              "title": "Men Skincare Mistakes: The 10 Habits Quietly Wrecking Your Skin",
+              "url": "https://blumy.app/blog/men-skincare-mistakes",
+              "evidence": "Pseudofolliculitis barbae is particularly common in men with naturally curly hair texture, where the hair's curvature makes it more likely to turn bac..."
+            },
+            {
+              "title": "Men’s Skin Care Guide",
+              "url": "https://forefrontdermatology.com/mens-skin-care/",
+              "evidence": "If you have tried basic skincare and the problem keeps coming back, it may be time to see a dermatologist.A dermatologist can help with:Acne that does..."
+            },
+            {
+              "title": "Men's Skincare Routine: 3 Simple Steps (and the Sunscreen Math)",
+              "url": "https://www.readysleek.com/mens-skincare-routine/",
+              "evidence": "Men’s skin is thicker on average, and a 2018 review found sebum, hydration and water loss generally higher in men.\n\n"
+            }
+          ]
+        },
+        "_draft": true,
+        "_review": {
+          "pass": false,
+          "issues": [
+            "Editorial review pending."
+          ]
+        },
+        "_imageReviews": [],
+        "_imageFailures": []
+      },
+      "issues": [
+        "Mistake 1 survey claims: the draft says most participants cited skin cancer risk, more than looking younger, as motivation, and cites the 'same survey' for it. The evidence supports this (82% vs 42%) but the draft never states the figures, so the claim is imprecise. Also unsupported: the Harvard Health attribution ('fewer than 15% of men' and '30%') has no supplied evidence and no source in the list."
+      ],
+      "status": "passed",
+      "review": {
+        "pass": true,
+        "issues": []
+      }
+    },
+    "title": "7 Men's Skincare Mistakes and How to Fix Them",
+    "description": "Seven common men's skincare mistakes, from skipping sunscreen to rushed shaving, plus simple fixes backed by dermatology guidance and survey data.",
+    "h1_displayed": "7 Men's Skincare Mistakes That Quietly Hold Your Skin Back",
+    "reading_time": 8,
+    "tags": [
+      "men's skincare",
+      "sunscreen",
+      "shaving",
+      "grooming",
+      "skincare routine"
+    ],
+    "tool_slug": "glow-up-planner",
+    "audience": "everyone",
+    "body_markdown": "Most men don't damage their skin with one big mistake. They do it with small, repeated ones. Sunscreen only comes out on vacation. The shave gets rushed at 7 a.m. The body wash does double duty on the face. None of these feels like a problem on any given day, but over years they add up.\n\nThe fixes are mostly boring and cheap. This guide covers seven common **men's skincare mistakes**, what the evidence says about each one and what to do instead. Some points come from studies or dermatology guidance. Where something is our *editorial suggestion* rather than a measured finding, we say so.\n\n## Why the Basics Matter More Than the Products\n\nThere's a popular idea that men's skin is so different that it needs its own product category. The truth is more modest. The [American Academy of Dermatology (AAD)](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-for-men) notes that men's skin is thicker than women's. It also says the basic elements of an effective skin care plan stay the same.\n\nThe AAD's guidance also makes a point many routines ignore: every man's skin is different, and there is no \"one size fits all\" approach. That changes how to think about mistakes. Most of them aren't about missing a product. They're about habits that don't fit your skin.\n\nHere are the seven that come up most.\n\n## Mistake 1: Treating Sunscreen as a Vacation Product\n\nThis is the best-documented mistake on the list, and the numbers are blunt.\n\n- In a peer-reviewed survey of 705 US men published in the *Journal of Drugs in Dermatology*, [83% reported not using sunscreen daily](https://pubmed.ncbi.nlm.nih.gov/33400407/). Only 38% reported using it weekly.\n- A 2025 AAD survey found [men were less likely than women to use sunscreen consistently](https://www.newswise.com/articles/new-aad-survey-data-men-face-greater-risk-of-skin-cancer), 19% versus 32%.\n- Harvard Health reported that in a [2013 national survey, fewer than 15% of men, compared with 30% of women, said they regularly used sunscreen](https://www.health.harvard.edu/skin-and-hair-health/survey-finds-men-dont-use-enough-sunscreen).\n\nA caveat worth stating: the first study recruited participants online through Amazon Mechanical Turk, so it isn't a perfect snapshot of all men. Harvard Health also noted that its survey may not represent the whole US population. Still, the surveys point the same way.\n\nWhy it matters: researchers describe men as having [disproportionately higher rates of skin cancer and typically worse outcomes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8508125/) after a diagnosis. Sunscreen habits are one part of that picture. They aren't the whole explanation.\n\n### The Fix\n\nThe AAD's commonly cited recommendation for time outdoors is a **broad-spectrum, water-resistant sunscreen with SPF 30 or higher**, applied as the last step of your morning routine.\n\nThe practical problem is that many men simply don't like how sunscreen feels. In the same 705-man survey, [82% named reducing skin cancer risk as a main motivator for daily sunscreen use, compared with 42% who named looking younger](https://jddonline.com/articles/mens-attitudes-and-behaviors-about-skincare-and-sunscreen-use-behaviors-S1545961621P0088X/). The authors concluded that men are most likely to use sunscreen when the messaging focuses on skin cancer risk and when the product's characteristics suit them. So:\n\n- **Pick a texture you'll actually wear.** If heavy creams feel greasy, try a lighter lotion or gel. A sunscreen you use daily beats a better-rated one sitting in a drawer.\n- **Make it automatic.** *Editorial suggestion:* keep it next to your toothbrush or moisturizer so it's part of the same motion.\n- **Cover the spots men miss.** Think ears, the back of the neck and along the beard line. If your hair is thinning, add a hat or cover your scalp.\n- **Follow the label.** Reapply as directed, especially after sweating or swimming. Use shade and clothing as backup, not a replacement.\n\n## Mistake 2: Shopping by the Label Instead of Your Skin Type\n\nA bottle that says \"for men\" tells you who the marketing targets, not what's inside. The AAD's first piece of advice for men is to identify your skin type, because that determines which products make sense.\n\nThe common categories are:\n\n- **Oily:** shiny by midday, more prone to clogged pores.\n- **Dry:** tight, rough or flaky, especially after washing.\n- **Combination:** oily through the forehead and nose, normal or dry elsewhere.\n- **Sensitive:** stings, reddens or itches easily, often in reaction to fragrance.\n- **Normal:** none of the above stands out.\n\n### The Fix\n\n*Editorial suggestion:* for a few days, wash with a mild cleanser and nothing else. Notice how your face feels by midday. Shine points to oily skin, and tightness points to dry. Choose from there.\n\nIf your skin reacts easily, check the ingredient list before you look at the branding. Heavily fragranced products can irritate sensitive skin regardless of who they're marketed to. If you still can't tell what type you have, the AAD recommends seeing a board-certified dermatologist.\n\n## Mistake 3: Washing Your Face Like the Rest of Your Body\n\nThis one is our editorial view rather than a study finding, but it's one of the most common habits dermatology clinics describe. Men grab the body wash or bar soap in the shower, use hot water and scrub hard.\n\nThe skin on your face is more exposed than most of your body. It deals with daily shaving, sun and wind. A cleanser built to strip sweat from your back isn't designed for that.\n\n### The Fix\n\n- **Use a mild facial cleanser** and lukewarm water, not hot.\n- **Skip the hard rubbing.** Use your fingertips, rinse and pat dry with a towel.\n- **Watch for the \"squeaky clean\" feeling.** *Editorial suggestion:* if your face feels tight right after washing, your cleanser or method is probably too harsh for your skin.\n- **Moisturize while skin is still slightly damp.** This applies to oily skin too. A lightweight, non-comedogenic moisturizer is a reasonable choice. *Non-comedogenic* means it's formulated to be less likely to clog pores.\n\n## Mistake 4: Shaving Fast, Dry and Too Close\n\nFor many men, shaving is the single biggest source of daily irritation. The AAD tells men to watch their shaving technique. It notes that for some men, multi-blade razors can work too well and shave too closely to the skin.\n\n{{IMAGE_2}}\n\nA very close shave can cut hair below the skin surface. In men with curly or tightly coiled hair, the hair can then curl back into the skin as it grows. Those razor bumps have a medical name, **pseudofolliculitis barbae**. The name describes inflamed bumps around beard hair follicles that look like an infection but come from the hair itself.\n\n### The Fix\n\nA widely recommended shaving routine, which we present as an editorial suggestion:\n\n1. **Soften first.** Shave after a shower, or wet your face and beard with warm water.\n2. **Use a shaving cream or gel.** Give it a moment to soften the hair before you start.\n3. **Shave in the direction your hair grows.** It's less close but far less irritating, especially on the neck.\n4. **Use light pressure** and avoid going over the same patch again and again.\n5. **Rinse the blade often and change it regularly.** A dull blade drags.\n6. **Moisturize afterward** with something fragrance-free if your skin stings.\n\nIf razor bumps keep returning, try fewer blades, a single-blade razor or an electric trimmer that leaves light stubble. *Editorial view:* chasing a glass-smooth finish is often the cause of the problem, not the cure.\n\n## Mistake 5: Shaving Over Breakouts and Digging at Ingrown Hairs\n\nAgain, this is editorial guidance rather than a measured finding. Running a razor across an inflamed pimple or picking at an ingrown hair breaks already irritated skin. It also makes the area harder to settle.\n\n### The Fix\n\n- **Shave around active breakouts** where you can, or trim instead of shaving on bad days.\n- **Use a fresh blade and minimal pressure** near irritated areas.\n- **Leave ingrown hairs alone** rather than digging them out with tweezers or fingernails.\n- **Get persistent acne assessed.** If breakouts keep coming back or leave marks, that's a reason to see a dermatologist, not a reason to scrub harder. Treatment for significant acne is a decision for a doctor, based on your skin.\n\n## Mistake 6: Changing Everything at Once\n\nThe opposite of neglect is overcorrection. A man decides to \"start skincare\" and buys a cleanser, toner, serum, exfoliant, eye cream and mask in one go, then uses them all at once. When his skin turns red or breaks out, he has no idea which product caused it.\n\n### The Fix\n\nThis is our editorial approach, not a clinical protocol:\n\n- **Start with three basics:** a mild cleanser, a moisturizer and sunscreen.\n- **Add one new product at a time,** and give it time before you judge it.\n- **Patch test first.** Try a new product on a small area before using it on your whole face.\n- **Don't exfoliate daily** with scrubs or acids just because your skin feels dull. Over-scrubbing is a common route to redness.\n\nThe hardest part is consistency, not product choice. If you work better with structure, [Aura's 30-Day Glow-Up Planner](https://app.aura-looksmaxxing.com/tools/glow-up-planner?source=%2Fblog%2F7-skincare-mistakes-men) turns grooming goals into a four-week plan. You get three small tasks per week, a daily checklist and a weekly reflection, built around your time budget and preferences. It covers ordinary grooming and self-care, not medical treatment, which suits the \"add one thing at a time\" approach above.\n\n## Mistake 7: Ignoring Changes in Your Skin\n\nThe AAD has pointed out that men are less likely to check their skin for anything suspicious or to see a board-certified dermatologist. That's a quiet mistake, because it doesn't feel like doing anything wrong.\n\nDermatology practices commonly list these reasons to book an appointment:\n\n- Acne that doesn't improve with basic care or leaves scars\n- Razor bumps, ingrown hairs or shaving irritation that keeps returning\n- Eczema, persistent dryness, itching or recurring rashes\n- Ongoing redness, flushing or sensitivity\n- Brown spots, rough texture or other signs of sun damage\n- **A mole, sore, bump or patch that is new, changing, bleeding or not healing**\n\nThe last item matters most. No moisturizer, routine or app replaces a medical skin assessment for a spot that's changing.\n\n### The Fix\n\n*Editorial suggestion:* once in a while, look over your face, neck, ears, scalp, back and shoulders in good light, using a second mirror for the areas you can't see. You aren't diagnosing anything. You're noticing what's new so you can ask a professional about it.\n\n{{IMAGE_3}}\n\n## A Simple Routine That Avoids All Seven\n\nPut together, a low-effort routine looks like this. It's an editorial suggestion, so adjust it for your skin type.\n\n**Morning**\n\n1. Rinse or wash with a mild facial cleanser and lukewarm water.\n2. Apply moisturizer while skin is slightly damp.\n3. Finish with broad-spectrum, water-resistant SPF 30 or higher if you'll be outside.\n\n**Evening**\n\n1. Wash off the day's sunscreen, sweat and oil with the same mild cleanser.\n2. Moisturize.\n\n**Shave days**\n\n1. Soften the hair, use cream or gel, and shave with the grain using light pressure.\n2. Skip any new or strong products on freshly shaved or irritated skin.\n\n**Occasionally**\n\n1. Replace razor blades before they drag.\n2. Do a quick skin check and note anything new or changing.\n3. Review what's working before adding anything else.\n\nThat's it. The men who get the most out of skincare usually aren't the ones with the biggest shelves. They're the ones who wear sunscreen on a cloudy Tuesday, shave with some patience and pay attention when something changes.",
+    "image_prompts": [
+      {
+        "prompt": "A man in his late twenties with short dark hair and light stubble stands at a clean white bathroom sink in soft morning window light, gently splashing water onto his face with both palms. Medium shot from the side, calm and natural mood, plain unbranded bottles blurred in the background, no text anywhere.",
+        "alt": "Man washing his face at a bathroom sink, avoiding common men's skincare mistakes",
+        "purpose": "Hero image establishing the theme of simple daily skincare habits for men."
+      },
+      {
+        "prompt": "A man with curly dark hair and a lathered jaw shaves his cheek in a bathroom mirror, viewed in a medium profile shot with steam faintly visible on the mirror's edge. He shaves downward in a single smooth stroke using a simple single-blade razor, with a towel over his shoulder and no text or labels anywhere.",
+        "alt": "Man shaving with the grain using shaving cream and a single-blade razor",
+        "purpose": "Illustrates the shaving fix: softened hair, shaving cream and shaving in the direction of hair growth to reduce razor bumps."
+      },
+      {
+        "prompt": "A tidy wooden bathroom shelf holds exactly three plain, unlabeled skincare containers that differ obviously in shape: a tall white pump bottle, a short round frosted jar and a slim squeeze tube. A small green plant and a folded grey towel sit beside them in soft daylight, with no writing, logos or labels visible.",
+        "alt": "Minimal men's skincare routine with cleanser, moisturizer and sunscreen on a shelf",
+        "purpose": "Shows the three-product starting routine recommended instead of buying and using many products at once."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the most common men's skincare mistake?",
+        "a": "Skipping daily sunscreen is the best-documented one. In a survey of 705 US men, 83% said they did not use sunscreen daily. A 2025 AAD survey found men were less likely than women to use it consistently, 19% versus 32%."
+      },
+      {
+        "q": "Do men need different skincare products than women?",
+        "a": "Not necessarily. The AAD notes men's skin is thicker, but the basic elements of a good routine are the same. Choose products by skin type and sensitivity, not by a \"for men\" label."
+      },
+      {
+        "q": "How do I stop getting razor bumps?",
+        "a": "Soften the hair first, use a shaving cream or gel, shave in the direction of growth with light pressure and change blades regularly. If bumps keep returning, try fewer blades or a trimmer that leaves light stubble. See a dermatologist if they persist."
+      },
+      {
+        "q": "How many skincare products does a man actually need?",
+        "a": "As an editorial suggestion, three is a solid start: a mild facial cleanser, a moisturizer and a broad-spectrum sunscreen with SPF 30 or higher for time outdoors. Add anything else one product at a time so you can tell what's working or irritating your skin."
+      },
+      {
+        "q": "When should I see a dermatologist instead of changing my routine?",
+        "a": "See one if acne doesn't improve or leaves scars, if irritation or rashes keep returning, or if a mole, sore or patch is new, changing, bleeding or not healing. The AAD also recommends a board-certified dermatologist if you're unsure of your skin type."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Skin care tips for men",
+        "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-for-men"
+      },
+      {
+        "title": "Men's Attitudes and Behaviors About Skincare and Sunscreen Use Behaviors - PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33400407/"
+      },
+      {
+        "title": "Men's Attitudes and Behaviors About Skincare and Sunscreen Use Behaviors - JDDonline - Journal of Drugs in Dermatology",
+        "url": "https://jddonline.com/articles/mens-attitudes-and-behaviors-about-skincare-and-sunscreen-use-behaviors-S1545961621P0088X/"
+      },
+      {
+        "title": "New AAD Survey Data: Men Face Greater Risk of Skin Cancer",
+        "url": "https://www.newswise.com/articles/new-aad-survey-data-men-face-greater-risk-of-skin-cancer"
+      },
+      {
+        "title": "Survey finds men don't use enough sunscreen - Harvard Health",
+        "url": "https://www.health.harvard.edu/skin-and-hair-health/survey-finds-men-dont-use-enough-sunscreen"
+      },
+      {
+        "title": "Attitudes and Behaviors That Impact Skin Cancer Risk among Men",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8508125/"
+      }
+    ]
+  }
+}

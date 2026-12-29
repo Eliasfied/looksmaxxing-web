@@ -9,7 +9,7 @@ heroImage: "/blog/mandibular-plane-angle/1.webp"
 heroImageAlt: "Lateral cephalometric X-ray of a skull in side profile, showing the jaw, teeth, skull base and cervical spine, clipped to a lightbox in a dental clinic with a dental chair visible at the side."
 tags: ["mandibular plane angle", "jaw anatomy", "cephalometrics", "facial proportions", "orthodontics"]
 readingTime: 9
-related: [7-face-shapes-explained, golden-ratio-face, makeup-for-face-shape]
+related: [golden-ratio-face, makeup-for-face-shape, oval-face-shape]
 faq:
   - q: "What is a normal mandibular plane angle?"
     a: "It depends on the reference line. A classic prosthodontics paper treats an FMA (Frankfort-based) of 25° ± 5° as normal. For SN-based measurements, teaching materials cite an average around 32°. Always check which method was used before comparing numbers."

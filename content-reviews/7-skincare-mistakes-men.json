@@ -1,0 +1,158 @@
+{
+  "slug": "7-skincare-mistakes-men",
+  "reviewedAt": "2026-12-29T00:04:41.416Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": {
+    "status": "passed",
+    "issues": [
+      "Mistake 1 survey claims: the draft says most participants cited skin cancer risk, more than looking younger, as motivation, and cites the 'same survey' for it. The evidence supports this (82% vs 42%) but the draft never states the figures, so the claim is imprecise. Also unsupported: the Harvard Health attribution ('fewer than 15% of men' and '30%') has no supplied evidence and no source in the list."
+    ],
+    "review": {
+      "pass": true,
+      "issues": []
+    }
+  },
+  "sources": [
+    {
+      "title": "Skin care tips for men",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-for-men"
+    },
+    {
+      "title": "Men's Attitudes and Behaviors About Skincare and Sunscreen Use Behaviors - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33400407/"
+    },
+    {
+      "title": "Men's Attitudes and Behaviors About Skincare and Sunscreen Use Behaviors - JDDonline - Journal of Drugs in Dermatology",
+      "url": "https://jddonline.com/articles/mens-attitudes-and-behaviors-about-skincare-and-sunscreen-use-behaviors-S1545961621P0088X/"
+    },
+    {
+      "title": "New AAD Survey Data: Men Face Greater Risk of Skin Cancer",
+      "url": "https://www.newswise.com/articles/new-aad-survey-data-men-face-greater-risk-of-skin-cancer"
+    },
+    {
+      "title": "Survey finds men don't use enough sunscreen - Harvard Health",
+      "url": "https://www.health.harvard.edu/skin-and-hair-health/survey-finds-men-dont-use-enough-sunscreen"
+    },
+    {
+      "title": "Attitudes and Behaviors That Impact Skin Cancer Risk among Men",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8508125/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/7-skincare-mistakes-men/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Man in a gray t-shirt leans over a white bathroom sink, splashing water on his face with both hands in soft window light, with plain unlabeled bottles and plants in the background."
+      }
+    },
+    {
+      "image": "/blog/7-skincare-mistakes-men/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Three plain white skincare containers — a tall pump bottle, a short frosted round jar and a slim squeeze tube — on a wooden bathroom shelf beside a green potted plant and a folded grey towel in soft daylight."
+      }
+    }
+  ],
+  "imageFailures": [
+    {
+      "image": 2,
+      "error": "Image 2 failed validation: Image failed editorial review: [\"Razor is a multi-blade cartridge razor (visible multiple blades in the head), not the 'simple single-blade razor' specified in the brief\",\"Razor is held at the cheek/jaw angled up, not clearly in a downward stroke; shaving direction relative to hair growth is not clearly depicted, weakening the 'shave with the grain' purpose\",\"No mirror or steam visible; the man is not shown shaving in a bathroom mirror as briefed\",\"Lather is patchy and extends unnaturally over the chin/mouth area while the cheek being shaved is mostly bare, making the technique unclear\"]"
+    }
+  ],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 31791,
+      "output": 3413,
+      "estimatedUsd": 0.097712,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 35049,
+      "output": 9865,
+      "estimatedUsd": 0.337496,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8434,
+      "output": 155,
+      "estimatedUsd": 0.018418,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 9024,
+      "output": 7019,
+      "estimatedUsd": 0.176476,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8852,
+      "output": 16,
+      "estimatedUsd": 0.017864,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1707,
+      "output": 79,
+      "estimatedUsd": 0.004204,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1737,
+      "output": 380,
+      "estimatedUsd": 0.007274,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1737,
+      "output": 245,
+      "estimatedUsd": 0.005924,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1737,
+      "output": 270,
+      "estimatedUsd": 0.006174,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1729,
+      "output": 95,
+      "estimatedUsd": 0.004408,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
