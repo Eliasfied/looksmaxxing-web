@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"Overhead flat lay on a folded white cotton towel showing a small pair of curved grooming scissors, a pair of slanted tweezers and a black spoolie brush, spaced apart with nothing touching. Clean bathroom counter in soft daylight, no packaging or brand marks.\",\"alt\":\"Eyebrow grooming tools for men: curved scissors, slanted tweezers and a spoolie brush\",\"purpose\":\"Illustrates the three tools used in the trim-before-tweeze grooming routine.\",\"article\":\"5-eyebrow-shapes-men\",\"position\":2},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "Overhead flat lay on a folded white cotton towel showing a small pair of curved grooming scissors, a pair of slanted tweezers and a black spoolie brush, spaced apart with nothing touching. Clean bathroom counter in soft daylight, no packaging or brand marks.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Overhead view of a folded white towel on a marble bathroom counter with small curved grooming scissors, slanted tweezers and a black spoolie brush laid apart from each other, with a green plant and soap dispenser at the edges"
+      }
+    }
+  ]
+}

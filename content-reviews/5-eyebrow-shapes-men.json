@@ -1,0 +1,133 @@
+{
+  "slug": "5-eyebrow-shapes-men",
+  "reviewedAt": "2026-12-29T21:43:32.792Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": {
+    "status": "passed",
+    "issues": [
+      "Medical procedure mentioned without advising against it: wherever surgery, an implant, filler, Botox or a prescription drug comes up, say \"We don't recommend it for appearance\" and give the main risks"
+    ],
+    "review": {
+      "pass": true,
+      "issues": []
+    }
+  },
+  "sources": [
+    {
+      "title": "The Relative Contribution of Jawbone and Cheekbone Prominence, Eyebrow Thickness, Eye Size, and Face Length to Evaluations of Facial Masculinity and Attractiveness: A Conjoint Data-Driven Approach - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30568613/"
+    },
+    {
+      "title": "The Relative Contribution of Jawbone and Cheekbone Prominence, Eyebrow Thickness, Eye Size, and Face Length to Evaluations of Facial Masculinity and Attractiveness: A Conjoint Data-Driven Approach",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290027/"
+    },
+    {
+      "title": "Facial shape affects self-perceived facial attractiveness",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7857636/"
+    },
+    {
+      "title": "Men eyebrow grooming: Natural, No-Fuss Guide",
+      "url": "https://dapperedchic.com/men-eyebrow-grooming/"
+    },
+    {
+      "title": "Eyebrow threading, waxing or tweezing - Vernal",
+      "url": "https://maisonvernal.com/en/blog/epilation-sourcils-fil-cire-pince/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/5-eyebrow-shapes-men/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Head-and-shoulders portrait of a young man with short dark hair and full, neatly groomed straight dark eyebrows, wearing a navy crew-neck sweater and looking slightly off-camera against a plain warm-grey wall."
+      }
+    },
+    {
+      "image": "/blog/5-eyebrow-shapes-men/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Overhead view of a folded white towel on a marble bathroom counter with small curved grooming scissors, slanted tweezers and a black spoolie brush laid apart from each other, with a green plant and soap dispenser at the edges"
+      }
+    },
+    {
+      "image": "/blog/5-eyebrow-shapes-men/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Man in profile in a bright room standing in front of a smartphone mounted on a tripod at roughly eye level, with a window providing even light, a potted plant and shelving in the background"
+      }
+    }
+  ],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 30859,
+      "output": 3588,
+      "estimatedUsd": 0.097598,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 34788,
+      "output": 7882,
+      "estimatedUsd": 0.296792,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 9278,
+      "output": 7091,
+      "estimatedUsd": 0.178932,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8488,
+      "output": 16,
+      "estimatedUsd": 0.017136,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1737,
+      "output": 98,
+      "estimatedUsd": 0.004454,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1716,
+      "output": 95,
+      "estimatedUsd": 0.004382,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1711,
+      "output": 78,
+      "estimatedUsd": 0.004202,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

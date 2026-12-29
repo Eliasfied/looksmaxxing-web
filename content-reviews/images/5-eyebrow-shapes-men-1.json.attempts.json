@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"Head-and-shoulders portrait of a man in his late twenties with full, dark, neatly groomed straight eyebrows, facing slightly off-camera in soft natural window light against a plain warm-grey wall. Neutral expression, short dark hair, simple navy crew-neck sweater, with the eyebrows clearly visible and in sharp focus.\",\"alt\":\"Man with full, neatly groomed straight eyebrows, one of the best eyebrow shapes for men\",\"purpose\":\"Shows the natural, cleaned-up full brow the article recommends as the default for most men.\",\"article\":\"5-eyebrow-shapes-men\",\"position\":1},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "Head-and-shoulders portrait of a man in his late twenties with full, dark, neatly groomed straight eyebrows, facing slightly off-camera in soft natural window light against a plain warm-grey wall. Neutral expression, short dark hair, simple navy crew-neck sweater, with the eyebrows clearly visible and in sharp focus.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Head-and-shoulders portrait of a young man with short dark hair and full, neatly groomed straight dark eyebrows, wearing a navy crew-neck sweater and looking slightly off-camera against a plain warm-grey wall."
+      }
+    }
+  ]
+}

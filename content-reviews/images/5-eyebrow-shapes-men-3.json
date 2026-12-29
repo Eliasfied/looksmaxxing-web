@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "5d3ab449653604b99c570f16b63042a36e7cadc9cedc85797c14a1688493db20",
+  "brief": {
+    "prompt": "A man in his thirties with naturally soft-arched eyebrows stands facing a smartphone mounted on a small tripod at his eye level, photographed from the side in a bright room with even light from a window in front of him. His head is level and his posture relaxed, showing a consistent setup for photographing the face.",
+    "alt": "Man photographing his eyebrows with a phone on a tripod at eye level",
+    "purpose": "Demonstrates the level-camera, even-light photo setup for judging brows without camera distortion.",
+    "article": "5-eyebrow-shapes-men",
+    "position": 3
+  },
+  "sha256": "d2deaf38eebbf0957cce0dd41c5cf193a5d714e45d75eb5c165093ff55514731",
+  "reviewedAt": "2026-12-29T21:43:32.790Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Man in profile in a bright room standing in front of a smartphone mounted on a tripod at roughly eye level, with a window providing even light, a potted plant and shelving in the background"
+  }
+}
