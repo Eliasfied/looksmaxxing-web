@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "acc191173ad723f58d7ca848f6701e742208f5a495facd93c3eb73ac51dbcac3",
+  "brief": {
+    "prompt": "A young adult with a warm, relaxed, genuine full smile showing healthy natural-looking teeth, photographed head and shoulders in soft daylight from a nearby window. Neutral, softly blurred indoor background with natural skin texture, no heavy makeup and no props.",
+    "alt": "Person with a natural, healthy smile showing what the most attractive teeth look like in daylight",
+    "purpose": "Introduces the article's message that an attractive smile is natural and healthy rather than an extreme bright white template.",
+    "article": "10-dental-features-attractive",
+    "position": 1
+  },
+  "sha256": "4108d158cc3a9e53fc90f2994a83b5b88949fa99c5a59f5a4605446616ca862d",
+  "reviewedAt": "2026-12-30T23:27:21.935Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Smiling young woman with long dark wavy hair and a cream knit sweater, showing natural healthy teeth in soft window daylight against a blurred indoor background"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "d7fd44ee7660501ddaa91f4acc81556d94f7af2cacf6ad99b482cf05201bcf6e",
+  "brief": {
+    "prompt": "Close-up of the lower half of a face smiling naturally, showing evenly aligned upper front teeth, a small amount of pink gum above them, and lips framing the teeth. The light comes softly from the side through a window, and the teeth are a natural light shade rather than stark white.",
+    "alt": "Close-up of aligned front teeth, modest gum display and lips framing a natural smile",
+    "purpose": "Illustrates the features from the list sections: even shade, balanced gum display, aligned front teeth and lips framing the teeth.",
+    "article": "10-dental-features-attractive",
+    "position": 2
+  },
+  "sha256": "0208e9cbe96f3290f3cd88dfe7e61d79a9d71fff2ed77ea3b68df7e141bb7475",
+  "reviewedAt": "2026-12-30T23:27:35.661Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Close-up of the lower half of a smiling face showing evenly aligned upper front teeth in a natural ivory shade, a modest strip of pink gum, and lips framing the smile"
+  }
+}

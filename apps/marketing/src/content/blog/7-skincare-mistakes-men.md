@@ -9,7 +9,7 @@ heroImage: "/blog/7-skincare-mistakes-men/1.webp"
 heroImageAlt: "Man in a gray t-shirt leans over a white bathroom sink, splashing water on his face with both hands in soft window light, with plain unlabeled bottles and plants in the background."
 tags: ["men's skincare", "sunscreen", "shaving", "grooming", "skincare routine"]
 readingTime: 8
-related: [10-mewing-exercises, 7-face-shapes-explained, 8-jawline-exercises]
+related: [10-mewing-exercises, 10-dental-features-attractive, 7-face-shapes-explained]
 faq:
   - q: "What is the most common men's skincare mistake?"
     a: "Skipping daily sunscreen is the best-documented one. In a survey of 705 US men, 83% said they did not use sunscreen daily. A 2025 AAD survey found men were less likely than women to use it consistently, 19% versus 32%."

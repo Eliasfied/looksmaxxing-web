@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"A tidy bathroom counter beside a sunlit window holding a toothbrush in a cup, a small spool of dental floss, a lip balm tube and a glass of water. Clean, calm composition with soft natural light and a plain light background.\",\"alt\":\"Bathroom counter with a toothbrush, floss, lip balm and a glass of water for a daily smile routine\",\"purpose\":\"Supports the practical steps section on daily cleaning, rinsing after staining drinks and lip care as non-procedural ways to improve a smile.\",\"article\":\"10-dental-features-attractive\",\"position\":3},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "A tidy bathroom counter beside a sunlit window holding a toothbrush in a cup, a small spool of dental floss, a lip balm tube and a glass of water. Clean, calm composition with soft natural light and a plain light background.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Bright marble bathroom counter by a sunny window with a blue toothbrush in a ceramic cup, a small white floss dispenser, a lip balm stick and a glass of water, with a potted plant and folded towel nearby"
+      }
+    }
+  ]
+}

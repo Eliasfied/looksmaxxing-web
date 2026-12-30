@@ -1,0 +1,154 @@
+{
+  "slug": "10-dental-features-attractive",
+  "reviewedAt": "2026-12-30T23:27:48.382Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": {
+    "status": "passed",
+    "issues": [
+      "Practical Steps, item 7: whitening is a cosmetic dental procedure, yet it is listed as a neutral 'dental decision' with no risks (sensitivity, gum irritation), and the 'Talk to a qualified professional before considering this' line is a leftover fragment. Risks are needed and non-medical options kept first.",
+      "Practical Steps, item 7 / Section 7: alignment, missing teeth, midline shift and high gum line are presented as dental decisions for appearance (implying orthodontics or surgery) without main risks or advice against doing them for looks alone."
+    ],
+    "review": {
+      "pass": true,
+      "issues": []
+    }
+  },
+  "sources": [
+    {
+      "title": "Influence of tooth color value and gingival display on smile attractiveness rated by laypersons, general dentists, prosthodontists, and orthodontists: a cross-sectional image-based observational study",
+      "url": "https://www.nature.com/articles/s41405-026-00509-x"
+    },
+    {
+      "title": "Influence of Lip Appearances and Tooth Shade on Smile Attractiveness Perception - Krajangta - 2022 - International Journal of Dentistry - Wiley Online Library",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1155/2022/5952643"
+    },
+    {
+      "title": "Effects of L*a*b* color parameters on perceived smile attractiveness - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S002239132500037X"
+    },
+    {
+      "title": "Smile aesthetics as perceived by dental students: a cross-sectional study - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6303883/"
+    },
+    {
+      "title": "Perception of Smile Attractiveness Based on Upper Dental Midline Shift and Gingival Display Among Dental Professionals and General Population: A Questionnaire-Based Study",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12796864/"
+    },
+    {
+      "title": "Assessing the Influence of Skin Color and Tooth Shade Value on Perceived Smile Attractiveness",
+      "url": "https://www.researchgate.net/publication/26261736_Assessing_the_Influence_of_Skin_Color_and_Tooth_Shade_Value_on_Perceived_Smile_Attractiveness"
+    },
+    {
+      "title": "The visual perception of aligned and crowded maxillary lateral incisors when smiling via eye tracking - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37560490"
+    },
+    {
+      "title": "Is Your Smile Unforgettable? - Harford County Living",
+      "url": "https://harfordcountyliving.com/2016/01/is-your-smile-unforgettable/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [
+    {
+      "image": "/blog/10-dental-features-attractive/1.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Smiling young woman with long dark wavy hair and a cream knit sweater, showing natural healthy teeth in soft window daylight against a blurred indoor background"
+      }
+    },
+    {
+      "image": "/blog/10-dental-features-attractive/2.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Close-up of the lower half of a smiling face showing evenly aligned upper front teeth in a natural ivory shade, a modest strip of pink gum, and lips framing the smile"
+      }
+    },
+    {
+      "image": "/blog/10-dental-features-attractive/3.webp",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Bright marble bathroom counter by a sunny window with a blue toothbrush in a ceramic cup, a small white floss dispenser, a lip balm stick and a glass of water, with a potted plant and folded towel nearby"
+      }
+    }
+  ],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 29873,
+      "output": 3516,
+      "estimatedUsd": 0.094906,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 32980,
+      "output": 9710,
+      "estimatedUsd": 0.32612,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 8093,
+      "output": 203,
+      "estimatedUsd": 0.018216,
+      "searches": 0
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article-repair",
+      "input": 8596,
+      "output": 7843,
+      "estimatedUsd": 0.191244,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 9317,
+      "output": 16,
+      "estimatedUsd": 0.018794,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1710,
+      "output": 74,
+      "estimatedUsd": 0.00416,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1715,
+      "output": 80,
+      "estimatedUsd": 0.00423,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "image-review",
+      "input": 1716,
+      "output": 95,
+      "estimatedUsd": 0.004382,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}

@@ -9,7 +9,7 @@ heroImage: "/blog/10-mewing-exercises/1.webp"
 heroImageAlt: "Young woman with dark hair in a loose bun sits upright in side profile on a wooden chair beside a bright window, hands resting on her lap, lips gently closed with a calm, neutral expression against a plain light wall."
 tags: ["mewing", "tongue posture", "oral posture", "jawline", "habits"]
 readingTime: 9
-related: [8-jawline-exercises, mewing-complete-guide, 5-eyebrow-shapes-men]
+related: [8-jawline-exercises, mewing-complete-guide, 10-dental-features-attractive]
 faq:
   - q: "Do mewing exercises change your jawline?"
     a: "There is no controlled evidence that tongue posture training remodels adult facial bones. The American Association of Orthodontists says there is no scientific evidence for the jawline claims. The cues in this guide are for comfort and habit awareness, not for reshaping your face."
