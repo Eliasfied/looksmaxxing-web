@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "b64a6c3aa6763010dbb108463efb21c46a0e5167675d453d216b4b79e8c981f4",
+  "brief": {
+    "prompt": "Full-body shot of a shorter man in his late twenties standing on a quiet city sidewalk in a well-fitted head-to-toe navy outfit: slim navy chinos hemmed with no break, a tucked-in navy knit polo and dark brown leather shoes. Soft daylight and a plain stone wall behind him make the single continuous color easy to read at thumbnail size.",
+    "alt": "Style tips for shorter men: a man in a fitted head-to-toe navy outfit on a city sidewalk",
+    "purpose": "Shows the low-contrast monochrome column from Tip 5 together with clean fit and hems.",
+    "article": "7-style-tips-shorter-men",
+    "position": 1
+  },
+  "sha256": "a6e06f3fcb1ed07d9c8c766ffc3a74be19996f3ee06c76b3af8a4342b245250f",
+  "reviewedAt": "2026-12-31T21:11:14.347Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "A man with short dark hair stands on a stone-paved sidewalk against a plain stone wall, wearing a fitted navy knit polo, slim navy chinos hemmed at the ankle, and dark brown leather loafers, with his hands in his pockets."
+  }
+}

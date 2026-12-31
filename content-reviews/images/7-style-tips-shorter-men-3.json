@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "fingerprint": "abf6c786530c0f8f2fc8d21f44016a09700ae8a033331d88ed065567df0d5d31",
+  "brief": {
+    "prompt": "Head-and-shoulders portrait of a man with a neat short textured haircut and a closely trimmed beard, wearing a light blue oxford shirt with a modest collar under a navy blazer with narrow notch lapels. Neutral studio backdrop, natural window light and a calm expression.",
+    "alt": "Man with a neat haircut and trimmed beard wearing a modest collar and narrow-lapel navy blazer",
+    "purpose": "Illustrates proportional details near the face, such as collar size, lapel width and grooming, from Tip 7.",
+    "article": "7-style-tips-shorter-men",
+    "position": 3
+  },
+  "sha256": "0588e1321e9ddab2250fd94fec97ee41d3b6da74d5a1651c6c3eb5dfc0428f60",
+  "reviewedAt": "2026-12-31T21:11:44.641Z",
+  "review": {
+    "pass": true,
+    "issues": [],
+    "alt": "Man with short textured dark hair and a closely trimmed beard wearing a light blue button-down oxford shirt under a navy blazer with narrow notch lapels, against a neutral gray studio backdrop"
+  }
+}

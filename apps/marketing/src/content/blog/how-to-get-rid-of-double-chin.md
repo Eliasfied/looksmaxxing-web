@@ -9,7 +9,7 @@ heroImage: "/blog/how-to-get-rid-of-double-chin/1.webp"
 heroImageAlt: "Side profile of a man with dark wavy hair and light stubble, wearing a light grey t-shirt and standing upright with his head level against a warm neutral wall in soft window light, with a green potted plant at the lower left."
 tags: ["double chin", "submental fat", "jawline", "posture", "grooming", "looksmaxxing"]
 readingTime: 9
-related: [chin-projection-explained, short-vs-long-ramus, bonesmashing-truth]
+related: [chin-projection-explained, short-vs-long-ramus, 8-jawline-exercises]
 faq:
   - q: "Can exercises get rid of a double chin?"
     a: "There is no good evidence that chin exercises, jaw exercisers or chewing gum remove fat from under the chin. Jaw devices mainly work the chewing muscles, which don't directly affect submental fat or skin elasticity. If you like facial exercises, treat them as optional, but don't expect them to replace overall fat loss."

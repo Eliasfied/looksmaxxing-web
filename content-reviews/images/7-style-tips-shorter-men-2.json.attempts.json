@@ -1,0 +1,14 @@
+{
+  "key": "{\"brief\":{\"prompt\":\"Side view of a man in a tailor's fitting room wearing a charcoal single-breasted suit whose jacket hem ends around the middle of his seat, with trousers falling straight to his shoes without bunching. He stands relaxed beside a full-length mirror in warm soft lighting, with no tape measures or pins in view.\",\"alt\":\"Side view of a man in a charcoal suit with a jacket ending around mid-seat and cleanly hemmed trousers\",\"purpose\":\"Demonstrates correct jacket length and a clean trouser line from Tips 3 and 4.\",\"article\":\"7-style-tips-shorter-men\",\"position\":2},\"model\":\"openai/gpt-image-2.5/flare/text-to-image\"}",
+  "attempts": [
+    {
+      "status": "passed",
+      "prompt": "Side view of a man in a tailor's fitting room wearing a charcoal single-breasted suit whose jacket hem ends around the middle of his seat, with trousers falling straight to his shoes without bunching. He stands relaxed beside a full-length mirror in warm soft lighting, with no tape measures or pins in view.",
+      "review": {
+        "pass": true,
+        "issues": [],
+        "alt": "Side view of a man in a charcoal single-breasted suit standing beside a full-length mirror in a warmly lit fitting room, with the jacket ending around mid-seat and trousers falling straight to black dress shoes"
+      }
+    }
+  ]
+}
