@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "savedAt": "2027-01-01T21:32:26.985Z",
+  "page": {
+    "slug": "fraudmaxxing",
+    "cluster": "gloss-fraudmax",
+    "page_type": "glossary",
+    "phase": 3,
+    "keywords": [
+      {
+        "keyword": "fraudmaxxing",
+        "volume": 200,
+        "sd": 30
+      }
+    ],
+    "primary_keyword": "fraudmaxxing",
+    "primary_volume": 200,
+    "primary_sd": 30
+  },
+  "data": {
+    "term": "Fraudmaxxing",
+    "abbreviation": "",
+    "title": "Fraudmaxxing Meaning - Looksmaxxing Glossary",
+    "description": "Fraudmaxxing is looksmaxxing slang for looking better through presentation tricks like angles, lighting, lifts and makeup rather than lasting change.",
+    "short_definition": "Fraudmaxxing is looksmaxxing slang for improving how you look with presentation tricks, such as camera angles, lighting, shoe lifts, makeup and styling, rather than lasting change.",
+    "body_markdown": "## What does fraudmaxxing mean\n\nFraudmaxxing is slang for improving your appearance through presentation tricks rather than permanent change. One looksmaxxing glossary lists shoe lifts, flattering camera angles, lighting, concealer or makeup, hair fibers and structured clothing as typical examples ([Maxilla](https://www.getmaxilla.com/blog/looksmaxxing-glossary)). Another defines it more narrowly as looking better in photos than in person, and calls lifts or BB cream \"mild fraudmaxxing\" ([Looksmaxxing Club](https://looksmaxxingclub.com/en/looksmaxxing-dictionary/)).\n\nThe word can be an insult, a tip or a joke. Said about someone else, it is usually an accusation that they look different from how they present themselves ([Amiaten](https://amiaten.com/guides/looksmaxxing-terms/)). Said about yourself, it often introduces a how-to. TikTok creators post fraudmaxxing videos about shoulder pads, shoe lifts, strategic lighting and hairstyling ([TikTok](https://www.tiktok.com/discover/fraudmax-explained)). Other users mock the idea and reply that being confident and yourself works too ([TikTok](https://www.tiktok.com/discover/fraud-maxing-tutorial)). Women use the tag as well, not only men ([TikTok](https://www.tiktok.com/@jojoloranne/video/7602736695590522125)).\n\nMost of the toolkit is ordinary grooming and styling. One glossary notes it is the same toolkit actors and models use, and that it only becomes a problem when the gap between your photos and real life gets large ([Maxilla](https://www.getmaxilla.com/blog/looksmaxxing-glossary)). We share that view as an editorial judgment.\n\n## Origin\n\nThe \"fraud\" in fraudmaxxing means a faker. It does not refer to legal or financial fraud. The suffix -maxxing comes from the gaming slang \"max,\" short for maximize. It caught on in online communities in the mid-2010s through words like looksmaxxing ([Merriam-Webster](https://www.merriam-webster.com/slang/-maxing)). The suffix started in the incelosphere and later spread into mainstream social media ([Wikipedia](https://en.wikipedia.org/wiki/-maxxing)). No source we found documents who first used \"fraudmaxxing\" or when.\n\n## How it relates to looksmaxxing\n\nLooksmaxxing slang often sorts changes by how deep they go. Softmaxxing covers non-invasive habits like skincare, fitness and sleep ([Maxilla](https://www.getmaxilla.com/blog/looksmaxxing-glossary)). Fraudmaxxing is shallower still: it changes how you are seen, not your underlying features. That is why the word carries a slightly mocking edge.\n\nThe practical takeaway is simple. A better haircut, good light and well-fitting clothes are legitimate presentation choices, not deception. To find a starting point, an [AI face analysis](https://app.aura-looksmaxxing.com/tools/ai-face-rating?source=%2Fglossary%2Ffraudmaxxing) gives you a facial profile, a feature breakdown and personal styling suggestions. Treat any score as a subjective estimate based on one photo, not an objective measure of attractiveness.",
+    "examples": [
+      "His dating profile photos were pure fraudmaxxing: low camera angle, golden-hour light and a jacket with structured shoulders.",
+      "Calling tinted sunscreen and a decent haircut fraudmaxxing is a stretch. That's just grooming.",
+      "She joked that her off-duty look was fraudmaxxing, but it was mostly good lighting and a new hairstyle."
+    ],
+    "related_terms": [
+      "looksmaxxing",
+      "softmaxxing",
+      "hardmaxxing",
+      "mogging",
+      "ascension"
+    ],
+    "sources": [
+      {
+        "title": "-MAXXING Slang Meaning",
+        "url": "https://www.merriam-webster.com/slang/-maxing"
+      },
+      {
+        "title": "-maxxing",
+        "url": "https://en.wikipedia.org/wiki/-maxxing"
+      },
+      {
+        "title": "Looksmaxxing Terms: 40-Word Glossary From Mogging to Mewing",
+        "url": "https://www.getmaxilla.com/blog/looksmaxxing-glossary"
+      },
+      {
+        "title": "Looksmaxxing Dictionary: All the Slang Explained",
+        "url": "https://looksmaxxingclub.com/en/looksmaxxing-dictionary/"
+      },
+      {
+        "title": "Looksmaxxing Terms: Plain Meanings For The Slang",
+        "url": "https://amiaten.com/guides/looksmaxxing-terms/"
+      },
+      {
+        "title": "Fraudmax Explained",
+        "url": "https://www.tiktok.com/discover/fraudmax-explained"
+      },
+      {
+        "title": "Fraud Maxing Tutorial",
+        "url": "https://www.tiktok.com/discover/fraud-maxing-tutorial"
+      },
+      {
+        "title": "Off duty baddie thanks to fraudmaxxing  #clavicular #looksmaxxer #alternative #fraudmaxxing #coolgirl",
+        "url": "https://www.tiktok.com/@jojoloranne/video/7602736695590522125"
+      }
+    ],
+    "tool_slug": "ai-face-rating",
+    "audience": "everyone",
+    "image_prompts": [
+      {
+        "prompt": "A young adult taking a selfie beside a large window in soft, diffused daylight, phone held slightly above eye level, relaxed natural expression, simple neutral clothing, calm home interior softly blurred in the background, realistic photographic style, no text or graphics.",
+        "alt": "Person taking a selfie in soft window light",
+        "purpose": "Shows the most common fraudmaxxing tactic from the 'What does fraudmaxxing mean' section: flattering light and camera angle change how a face looks in photos without changing the face itself."
+      },
+      {
+        "prompt": "A tidy flat lay on a light wooden surface with everyday presentation items: a comb, a small jar of hair styling clay, a tube of tinted sunscreen and a folded structured jacket, natural daylight, realistic photographic style, no brand names, no text or labels.",
+        "alt": "Everyday grooming and styling items laid out on a table",
+        "purpose": "Illustrates the point in the 'What does fraudmaxxing mean' section that most fraudmaxxing tools are ordinary grooming and styling items, not deception."
+      }
+    ],
+    "_research": {
+      "sources": [
+        {
+          "title": "-MAXXING Slang Meaning",
+          "url": "https://www.merriam-webster.com/slang/-maxing",
+          "evidence": "-*Maxxing* (sometimes spelled -*maxing*) refers to the practice of optimizing a particular aspect of one's life, often to an extreme degree.  -*Maxxing* comes from gaming slang *max*, a shortening of *maximize*.  Its use gained traction in online communities (especially those composed mostly of young men) in the mid-2010s, where it was used in words such as *lo..."
+        },
+        {
+          "title": "-maxxing",
+          "url": "https://en.wikipedia.org/wiki/-maxxing",
+          "evidence": "[[1]](./-maxxing#cite_note-Abebe-2025-1) The spelling -maxxing originated from the [incelosphere](https://en.wiktionary.org/wiki/incelosphere) in the ... [[2]](./-maxxing#cite_note-wiredsource-2) [[3]](./-maxxing#cite_note-3) The suffix's use subsequently spread beyond the incelosphere, entering mainstr..."
+        },
+        {
+          "title": "Looksmaxxing Terms: 40-Word Glossary From Mogging to Mewing",
+          "url": "https://www.getmaxilla.com/blog/looksmaxxing-glossary",
+          "evidence": "## Habits and Methods\n### Fraudmaxxing\nFraudmaxxing is slang for improving appearance with tricks rather than permanent change: shoe lifts, flattering... Forums use the word mockingly, but most of it is ordinary presentation, the same toolkit actors and models use.  The core terms: softmaxxing means non-invasive habits like skin care, fitness, and sleep; hardmaxxing means surgery; mogging means outshining someone;... It only becomes a problem when the gap between your photos and real life gets large.\n\n"
+        },
+        {
+          "title": "Looksmaxxing Dictionary: All the Slang Explained",
+          "url": "https://looksmaxxingclub.com/en/looksmaxxing-dictionary/",
+          "evidence": "It sticks to any word: gymmaxxing, sleepmaxxing…\n\n### Frauding / fraudmaxxing\nLooking better in photos than in person: angles, light, filters.  Lifts or BB cream are mild fraudmaxxing."
+        },
+        {
+          "title": "Looksmaxxing Terms Glossary: Slang, Meanings and Risks",
+          "url": "https://glowupface.com/articles/looksmaxxing-terms-glossary",
+          "evidence": "| Fraud or fraudmaxxing | Using styling, angles, makeup, facial hair, shoe lifts or other presentation changes.\n\n"
+        },
+        {
+          "title": "GitHub - andy8052/maxrotting · GitHub",
+          "url": "https://github.com/andy8052/maxrotting",
+          "evidence": "| Term | Meaning |\n| --- | --- |\n| Looksmaxxing | Optimizing physical appearance through any means |\n| Gymmaxxing | Maximizing gym/fitness efforts |\n|..."
+        },
+        {
+          "title": "Looksmaxxing Terms: Plain Meanings For The Slang",
+          "url": "https://amiaten.com/guides/looksmaxxing-terms/",
+          "evidence": "## Looksmaxxing Terms From A To Z\n| Term | Plain meaning | Type |\n| --- | --- | --- |\n| Adam, Adamlite, True Adam | Chart names for men near the top; ..."
+        },
+        {
+          "title": "Fraudmaxxing Tutorial",
+          "url": "https://www.tiktok.com/discover/fraudmaxxing-tutorial",
+          "evidence": "**How to fraudmaxx to get girls #larping #appeal #fraudmaxxing #barclayahmed**\n\nDiscover videos related to Fraudmaxxing Tutorial on TikTok.\n\n TikTok video from Barclay (@barclayahmed): **Learn how to navigate fraudmaxxing safely and avoid getting caught**.\n\n"
+        },
+        {
+          "title": "Fraud Maxing Tutorial",
+          "url": "https://www.tiktok.com/discover/fraud-maxing-tutorial",
+          "evidence": "TikTok video from BluntWizardGym (@thebluntdwiznard): \"Or just be confident and be yourself I’ve heard that works too #fraudmaxxing\"\n\nOr just be confi... TikTok video from BluntWizardGym (@thebluntdwiznard): \"Or just be confident and be yourself I’ve heard that works too #fraudmaxxing\"\n\nOr just be confi..."
+        },
+        {
+          "title": "Fraudmax Explained",
+          "url": "https://www.tiktok.com/discover/fraudmax-explained",
+          "evidence": "TikTok video from Gabriel Dridi (@hyperiddaren): **Learn how to fraudmaxx with practical tips on shoulder pads for a wider look, shoe lifts for added ... TikTok video from chezerand (@chezerand): Learn the best fraud maxing techniques, including the hoodie method, strategic lighting, and the 3/4 rule fo... TikTok video from Gabriel Dridi (@hyperiddaren): Step-by-step fraudmaxx part 2: hairline enhancements, under-eye elixir to brighten eye area, and tann..."
+        },
+        {
+          "title": "Fraudmax Meaning",
+          "url": "https://www.tiktok.com/discover/fraudmax-meaning",
+          "evidence": "# Fraudmax Meaning\n\nLast updated 2026-09-07\n\nTikTok video from jack neel podcast (@jackneelpodcast): \"Men Must Start Fraudmaxxing @Clavicular #podcast..."
+        },
+        {
+          "title": "Looksmaxxing",
+          "url": "https://en.wikipedia.org/wiki/Looksmaxxing",
+          "evidence": "[[12]](./Looksmaxxing#cite_note-Usborne-2024-12) [[28]](./Looksmaxxing#cite_note-Sharma-2023-28) [[29]](./Looksmaxxing#cite_note-Nejam-2023-29) A noti..."
+        },
+        {
+          "title": "#fraudmaxx",
+          "url": "https://www.tiktok.com/tag/fraudmaxx",
+          "evidence": "**#bones** **#ascension** **#iqmaxx** **#fraudmaxxing** **#лтн**\n\n#fraudmaxxing created by shadowsz with moshimo sound design’s Chopin Nocturne No.\n\n"
+        },
+        {
+          "title": "What is looksmaxxing? How parents can talk to their sons about it : NPR",
+          "url": "https://www.npr.org/2026/05/01/nx-s1-5795549/looksmaxxing-teen-boys-clavicular",
+          "evidence": "The concept of looksmaxxing emerged from the incel — or \"involuntary celibate\" — community.\n\n Once hidden in the fringes of the online world, the concept of looksmaxxing has made its way to the mainstream.\n\n But looksmaxxing is pushing boys and young men to take extreme and dangerous measures — like taking steroids or getting elective surgery — to achieve ..."
+        },
+        {
+          "title": "Off duty baddie thanks to fraudmaxxing  #clavicular #looksmaxxer #alternative #fraudmaxxing #coolgirl",
+          "url": "https://www.tiktok.com/@jojoloranne/video/7602736695590522125",
+          "evidence": "168 Likes, TikTok video from CRYBXBY❤️ (@jojoloranne): “**Off duty baddie thanks to fraudmaxxing** #clavicular #looksmaxxer #alternative #fraudmaxxing..."
+        }
+      ]
+    },
+    "_draft": true,
+    "_review": {
+      "pass": false,
+      "issues": [
+        "Editorial review pending.",
+        "Unexpected token 'P', \"Potential \"... is not valid JSON"
+      ]
+    }
+  }
+}

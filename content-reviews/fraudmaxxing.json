@@ -1,0 +1,82 @@
+{
+  "slug": "fraudmaxxing",
+  "reviewedAt": "2027-01-01T21:32:26.986Z",
+  "draft": true,
+  "review": {
+    "pass": false,
+    "issues": [
+      "Editorial review pending.",
+      "Unexpected token 'P', \"Potential \"... is not valid JSON"
+    ]
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "-MAXXING Slang Meaning",
+      "url": "https://www.merriam-webster.com/slang/-maxing"
+    },
+    {
+      "title": "-maxxing",
+      "url": "https://en.wikipedia.org/wiki/-maxxing"
+    },
+    {
+      "title": "Looksmaxxing Terms: 40-Word Glossary From Mogging to Mewing",
+      "url": "https://www.getmaxilla.com/blog/looksmaxxing-glossary"
+    },
+    {
+      "title": "Looksmaxxing Dictionary: All the Slang Explained",
+      "url": "https://looksmaxxingclub.com/en/looksmaxxing-dictionary/"
+    },
+    {
+      "title": "Looksmaxxing Terms: Plain Meanings For The Slang",
+      "url": "https://amiaten.com/guides/looksmaxxing-terms/"
+    },
+    {
+      "title": "Fraudmax Explained",
+      "url": "https://www.tiktok.com/discover/fraudmax-explained"
+    },
+    {
+      "title": "Fraud Maxing Tutorial",
+      "url": "https://www.tiktok.com/discover/fraud-maxing-tutorial"
+    },
+    {
+      "title": "Off duty baddie thanks to fraudmaxxing  #clavicular #looksmaxxer #alternative #fraudmaxxing #coolgirl",
+      "url": "https://www.tiktok.com/@jojoloranne/video/7602736695590522125"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 47293,
+      "output": 3494,
+      "estimatedUsd": 0.129526,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 31856,
+      "output": 4820,
+      "estimatedUsd": 0.223824,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 5404,
+      "output": 443,
+      "estimatedUsd": 0.015238,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
