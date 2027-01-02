@@ -1,0 +1,95 @@
+{
+  "slug": "halo-effect",
+  "reviewedAt": "2027-01-02T19:48:34.697Z",
+  "draft": false,
+  "review": {
+    "pass": true,
+    "issues": []
+  },
+  "textRepair": null,
+  "sources": [
+    {
+      "title": "Halo Effect Bias In Psychology: Definition & Examples",
+      "url": "https://www.simplypsychology.org/halo-effect.html"
+    },
+    {
+      "title": "Halo Effect: How One Good Trait Colours Every Other Judgement",
+      "url": "https://www.simplypsychology.com/articles/halo-effect"
+    },
+    {
+      "title": "Halo Effect: Definition, Examples & Psychology",
+      "url": "https://www.behavioraleconomicslab.com/biases/halo-effect"
+    },
+    {
+      "title": "Stereotype Directionality and Attractiveness Stereotyping: Is Beauty Good or is Ugly Bad?",
+      "url": "https://guilfordjournals.com/doi/10.1521/soco.2006.24.2.187"
+    },
+    {
+      "title": "Halos and Failos: Facial Traits and Your PSL Score",
+      "url": "https://pslrank.app/halos-and-failos"
+    },
+    {
+      "title": "Looksmaxxing Glossary: 100+ Terms Explained",
+      "url": "https://overchat.ai/ai-hub/looksmaxxing-glossary"
+    },
+    {
+      "title": "Looksmax AI: Free Looksmax Test for Halo and Failo",
+      "url": "https://skinpalai.app/tools/looksmax-ai"
+    },
+    {
+      "title": "Horn effect",
+      "url": "https://en.wikipedia.org/wiki/Horn_effect"
+    },
+    {
+      "title": "Halo Effect: Thorndike's Constant Error in Ratings",
+      "url": "https://www.cogn-iq.org/learn/theory/halo-effect/"
+    },
+    {
+      "title": "[PDF] What is beautiful is good.",
+      "url": "https://www.semanticscholar.org/paper/What-is-beautiful-is-good.-Dion-Berscheid/69b2ced345ed15d75620aa70512c5a4126afc9c3"
+    },
+    {
+      "title": "What Is Beautiful Is Good, But…: A Meta-Analytic Review of Research on the Physical Attractiveness Stereotype",
+      "url": "https://www.researchgate.net/publication/232523491_What_Is_Beautiful_Is_Good_But_A_Meta-Analytic_Review_of_Research_on_the_Physical_Attractiveness_Stereotype"
+    },
+    {
+      "title": "Physical attractiveness stereotype — replicated",
+      "url": "https://conyso.com/biases/bias/physical-attractiveness-stereotype/"
+    }
+  ],
+  "imageModel": "openai/gpt-image-2.5/flare/text-to-image",
+  "imageReviews": [],
+  "imageFailures": [],
+  "imageSettings": {
+    "width": 1024,
+    "height": 1024,
+    "quality": "low"
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "research",
+      "input": 31978,
+      "output": 3624,
+      "estimatedUsd": 0.100196,
+      "searches": 3
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stage": "article",
+      "input": 34184,
+      "output": 4840,
+      "estimatedUsd": 0.233536,
+      "searches": 0
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "text-review",
+      "input": 5852,
+      "output": 16,
+      "estimatedUsd": 0.011864,
+      "searches": 0
+    }
+  ],
+  "note": "Token estimates exclude web-search charges, images, tax and provider markups."
+}
